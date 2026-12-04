@@ -1,0 +1,3 @@
+# Claude Code — görev protokolü
+
+Önce `docs/DEVIR.md` ve mevcut referansları incele. Kararları değiştirme. GitHub ve Python tabanlı, minimum AI tüketimli iki şehir radar motoru hedeflenmektedir. Kaynak envanteri, veri toplama/kanıt, şemalı veri, tekilleştirme, Yıldızlar geçmişi, sabit PDF şablonu ve testler ayrı katmanlar olsun. Mümkün olan tüm işlemleri deterministik kodla yürüt; AI yalnızca gerekli araştırma/yorum için. Ek ücretli API, harcama, erişim engellerini aşma veya izinsiz Actions kurma. İlk görev: erişilebilirlik analizi, sade mimari, dosya yapısı ve aşamalı uygulama planı. Henüz kodlama yapma; kullanıcı onayı bekle. Görsel referans dosyaları eksikse bunu bildir; tasarımı tahmin ederek değiştirme. Gerçek pilot ve kabul testleri olmadan tamamlandı deme.
