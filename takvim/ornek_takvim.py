@@ -31,9 +31,7 @@ ANKARA = f"""
 29|20.00|k|Yeni Yıl Konseri|CSO Ada||{KB}yeni-yil-konseri-cso-ada-ankara-bankkart-mavi-salon-2026-12-29-biletinial
 31|21.00|k|Redd: Yılbaşı Özel|Jolly Joker|₺1.425+|{KB}redd-yilbasi-ozel-jolly-joker-ankara-2026-12-31-biletix
 19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi|₺900+|{V.BN}tiyatro/soyka-benim-hikayem
-18||f|Dune, Avengers ve Her Defa vizyona giriyor|Ankara sinemaları||https://www.fragman.net/bu-hafta-vizyona-giren-filmler-18-aralik-2026.html
 20|10.00|f|Japon Filmleri Festivali, son gün|Kült Kavaklıdere|Ücretsiz|{V.BN}mekan/kavaklidere-sinemasi-klt
-25||f|Rafadan Tayfa: Gordion vizyona giriyor|Ankara sinemaları||https://boxofficeturkiye.com/haber/aralik-2026-vizyon-filmleri-ayin-one-cikan-14-filmi--8322
 20||g|Inside Out, son gün|CerModern||https://www.cermodern.org/sinasi-bozatli-inside-out
 25||g|Okan Koparan sergisi, son gün|Fikret Otyam SM|Ücretsiz|{V.CK}okan-koparan-bir-kiyi-gezintisi
 26||g|Gönül Bağı, son gün|Galeri Nev||https://galerinev.art/tr/gonul-bagi
@@ -44,7 +42,6 @@ ISTANBUL = f"""
 18|21.00|k|Ebru Gündeş|Volkswagen Arena|₺990+|{KB}ebru-gundes-beraber-soyluyoruz-volkswagen-arena-2026-12-18-biletix
 18|21.00|k|Jakuzi|Blind İstanbul||{OG}jakuzi
 18|19.00|g|Bir Yerin Resmi: atölye|Pera Müzesi||https://peramuzesi.org.tr/pera-ogrenme/atolye/bir-yerin-resmi/8296
-18||f|Dune, Avengers ve Her Defa vizyona giriyor|İstanbul sinemaları||https://www.fragman.net/bu-hafta-vizyona-giren-filmler-18-aralik-2026.html
 19|20.30|k|Resa Saffa Park|Zorlu PSM %100 Studio|₺1.165+|https://organizone.com.tr/mekan/zorlu-psm-100-studio-istanbul-avrupa
 19|21.00|k|Yıldız Tilbe|Jolly Joker Vadistanbul|₺2.280+|{KB}yildiz-tilbe-jolly-joker-vadistanbul-2026-12-19-biletix
 19|22.00|k|Cem Adrian|IF Beşiktaş|₺1.100+|{KB}cem-adrian-konseri-if-performance-hall-besiktas-2026-12-19-bubilet
@@ -73,7 +70,6 @@ ISTANBUL = f"""
 25|21.00|k|Kıraç|Jolly Joker Atakent|₺2.850+|{KB}kirac-jolly-joker-atakent-tema-2026-12-25-biletix
 25|20.30|s|Kapıyı Açma|Trump Sahne||{OG}kapiyi-acma-tiyatro-oyunu
 25|20.30|s|Bir Kadının Kavgaları ve Dönüşümleri|Moda Sahnesi||https://onedio.com/haber/aralik-2026-istanbul-tiyatro-rehberi-bu-ay-izleyebileceginiz-15-oyun-1399402
-25||f|Rafadan Tayfa: Gordion vizyona giriyor|İstanbul sinemaları||https://boxofficeturkiye.com/haber/aralik-2026-vizyon-filmleri-ayin-one-cikan-14-filmi--8322
 26|21.00|k|Fazıl Say: Yıl Sonu Konseri|Volkswagen Arena|₺1.100+|{KB}fazil-say-geleneksel-yil-sonu-konseri-volkswagen-arena-2026-12-26-biletix
 26|21.00|k|Pinhani|IF Beşiktaş|₺2.000+|{KB}pinhani-konseri-if-performance-hall-besiktas-2026-12-26-bubilet-bubilet-id-276202
 26|20.30|s|12 Numaralı Adam|Kadıköy Eğitim Sahnesi||{OG}12-numarali-adam
@@ -103,11 +99,6 @@ SUREN = [  # ay boyunca: (şehir, tür, ad, yer, son, fiyat, bağlantı)
     ("istanbul", "g", "Jawshing Arthur Liou: Kora", "Arter", "15 Mayıs’a kadar", "", "https://www.arter.org.tr/sergi/jawshing-arthur-liou-kora/22525"),
     ("istanbul", "g", "Akıp Giden Şehir", "İstanbul Modern", "27 Haziran’a kadar", "", IM + "akip-giden-sehir"),
 ]
-for s in ("ankara", "istanbul"):
-    SUREN += [(s, "f", "Dune: Çöl Gezegeni Bölüm Üç", "Bilim kurgu", "Vizyonda", "", BP + "film-324508/"),
-              (s, "f", "Avengers: Doomsday", "Aksiyon", "Vizyonda", "", BP + "film-269068/"),
-              (s, "f", "Her Defa", "Dram", "Vizyonda", "", "https://televizyongazetesi.com/18-aralik-2026-cuma-sinema-vizyonu-filmleri/266353")]
-
 out = []
 def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url):
     out.append(dict(sehir=sehir, tarih=tarih, saat=saat or "", tur=tur, ad=ad, yer=yer, fiyat=fiyat or "", url=url))
@@ -139,6 +130,14 @@ for y in V.YILDIZ:
          y["ad"] + (" (20 Mart’a kadar)" if "–" in g else ""), y["yer"], y["fiyat"], y["url"])
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 suren = [dict(zip(("sehir", "tur", "ad", "yer", "son", "fiyat", "url"), x), tarih="") for x in SUREN]
+for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "filmler.txt"), encoding="utf-8"):
+    if ln.startswith("#") or not ln.strip():
+        continue
+    u, ad, ank, ist, bas, bit = ln.rstrip("\n").split("|")
+    for s, f in (("ankara", ank), ("istanbul", ist)):
+        if f != "-":
+            suren.append(dict(sehir=s, tur="f", ad=ad, yer="Seanslar bağlantıda", son="Vizyonda" if bas else "Günleri bağlantıda", fiyat=f"₺{f}+",
+                              url=V.BN + "sinema/" + u, tarih="", bas=bas and "2026-" + bas, bit=bit and "2026-" + bit))
 meta = dict(guncelleme="2026-12-18", aylar=["2026-12", "2027-01", "2027-02", "2027-03", "2027-04"])
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "etkinlikler.json"), "w", encoding="utf-8") as f:

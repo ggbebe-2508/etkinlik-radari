@@ -77,6 +77,10 @@ header h1{font-size:19px;color:var(--altin)}
 #pano small{grid-column:2/4;font-size:15px;color:var(--gri)}
 #pano p{margin:0;padding:0 18px 18px;color:var(--gri)}
 #bos{margin:14px 0 0;color:var(--acik)}
+.say{display:flex;flex-wrap:wrap;gap:2px;padding:0 10px 8px}
+.say button{display:flex;align-items:center;gap:7px;min-height:40px;padding:0 9px;border-radius:20px;font-size:15px}
+.say button:hover,.say [aria-pressed=true]{background:var(--soluk)}.say [aria-pressed=true]{font-weight:700}
+#pano .say .n{margin:0}
 .dar #pano{margin-top:14px}.dar #kapat{visibility:hidden}
 .genis #pano{position:absolute;z-index:5;width:370px;max-height:min(440px,90vh);overflow:auto;box-shadow:0 14px 40px rgba(10,4,16,.45)}
 .genis #pano[hidden]{display:none}
@@ -98,6 +102,7 @@ header h1{font-size:19px;color:var(--altin)}
 .ikili a{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #d5cbd4;color:inherit;text-decoration:none}
 .ikili a:hover strong{text-decoration:underline}
 .ikili small{display:block;font-size:15px;color:var(--gri)}.ikili a>span:last-child{flex:none;color:var(--gri);text-align:right;font-size:15px}
+.ikili summary{cursor:pointer;padding:12px 0;color:var(--ana);font-weight:700}
 #not{font-size:15px;color:var(--gri);margin:26px 0 0;max-width:70ch}
 </style>
 <section id="ay"><div class="ic"><h2>Ay boyunca</h2>
@@ -117,6 +122,7 @@ if(/^#(ankara|istanbul)$/.test(location.hash))sehir=location.hash.slice(1);
 if(sehir!=='istanbul')sehir='ankara';
 const guvenli=u=>/^https:\/\//.test(u)?u:'#';
 const gunun=t=>veri.filter(e=>e.sehir===sehir&&e.tarih===t&&acik.has(e.tur));
+const filmler=t=>acik.has('f')?suren.filter(e=>e.sehir===sehir&&e.bas&&e.bas<=t&&t<=e.bit):[];  // vizyondakiler her gün görünür
 const uzun=t=>{const[y,m,g]=t.split('-').map(Number);return`${g} ${AY[m-1]}, ${GUN[new Date(y,m-1,g).getDay()]}`};
 const nokta=t=>{const n=el('span','n');n.dataset.t=t;return n};
 
@@ -125,10 +131,11 @@ function koltuk(yanan){const W=460,H=190,y=[];for(let r=44;r<=212;r+=17){const n
  $('koltuk').setAttribute('viewBox',`0 0 ${W} ${H}`);$('koltuk').setAttribute('preserveAspectRatio','xMaxYMax meet');
  $('koltuk').innerHTML=y.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${s.has(i)?4.2:3.4}" fill="var(${s.has(i)?'--altin':'--kutu2'})"/>`).join('')}
 
-function pano(t,dugme){const L=gunun(t),p=$('pano');secili=t;p.replaceChildren();
+function pano(t,dugme,tur=''){const G=gunun(t),T=[...G.filter(e=>e.saat),...filmler(t),...G.filter(e=>!e.saat)],L=tur?T.filter(e=>e.tur===tur):T,p=$('pano');secili=t;p.replaceChildren();
  const h=el('header');h.append(el('h3','',uzun(t)));const k=el('button','','×');k.id='kapat';k.setAttribute('aria-label','Kapat');k.onclick=kapat;h.append(k);p.append(h);
+ if(T.length>8){const z=el('div','say');for(const x in TUR){const n=T.filter(e=>e.tur===x).length;if(!n)continue;const b=el('button');b.setAttribute('aria-pressed',x===tur);b.append(nokta(x),`${{k:'Konser',s:'Sahne',f:'Sinema',g:'Sergi'}[x]} ${n}`);b.onclick=e=>{e.stopPropagation();clearTimeout(zaman);sabit=genis.matches;pano(t,dugme,x===tur?'':x)};z.append(b)}p.append(z)}
  if(L.length){const u=el('ul');for(const e of L){const li=el('li'),a=el('a');a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';
-  a.append(nokta(e.tur),el('strong','',e.ad),el('em',e.fiyat?'':'yok',e.fiyat||'Fiyat —'),el('small','',(/son gün|vizyona/.test(e.ad)&&!e.saat?'':(e.saat||'Saat teyitsiz')+', ')+e.yer));li.append(a);u.append(li)}p.append(u)}
+  a.append(nokta(e.tur),el('strong','',e.ad),el('em',e.fiyat?'':'yok',e.fiyat||'Fiyat —'),el('small','',e.bas?'Vizyonda, seanslar bağlantıda':(/son gün|vizyona/.test(e.ad)&&!e.saat?'':(e.saat||'Saat teyitsiz')+', ')+e.yer));li.append(a);u.append(li)}p.append(u)}
  else p.append(el('p','','Bu gün için kayıtlı etkinlik yok.'));
  p.hidden=false;document.querySelectorAll('.gun.acik').forEach(x=>x.classList.remove('acik'));dugme?.classList.add('acik');
  if(genis.matches&&dugme){const s=$('sahne').getBoundingClientRect(),b=dugme.getBoundingClientRect(),w=p.offsetWidth,hh=p.offsetHeight;
@@ -143,15 +150,15 @@ function ciz(){document.documentElement.dataset.sehir=sehir;$('sahne').className
  const[y,m]=ay.split('-').map(Number),ilk=(new Date(y,m-1,1).getDay()+6)%7,son=new Date(y,m,0).getDate(),iz=$('izgara');
  $('ayadi').textContent=`${AY[m-1]} ${y}`;$('geri').disabled=aylar.indexOf(ay)<1;$('ileri').disabled=aylar.indexOf(ay)>=aylar.length-1;
  iz.replaceChildren();for(let i=0;i<ilk;i++)iz.append(el('span'));let top=0;
- for(let g=1;g<=son;g++){const t=`${ay}-${iki(g)}`,L=gunun(t),b=el('button','gun'+(t===bugun?' bugun':''));top+=L.length;b.dataset.gun=t;b.append(el('b','',g));
-  b.setAttribute('aria-label',`${uzun(t)}: ${L.length?L.length+' etkinlik':'etkinlik yok'}`);b.disabled=!L.length;
-  if(L.length){const n=el('span','nok');const c=innerWidth>640?12:9;(L.length>c?Array.from({length:c},(_,i)=>L[Math.floor(i*L.length/c)]):L).forEach(e=>n.append(nokta(e.tur)));b.append(n);const s=el('span','ilk');L.slice(0,2).forEach(e=>s.append(el('span','',e.ad)));if(L.length>2)s.append(el('i','',`ve ${L.length-2} etkinlik daha`));b.append(s)}
+ for(let g=1;g<=son;g++){const t=`${ay}-${iki(g)}`,L=gunun(t),F=filmler(t),b=el('button','gun'+(t===bugun?' bugun':''));top+=L.length;b.dataset.gun=t;b.append(el('b','',g));
+  b.setAttribute('aria-label',`${uzun(t)}: ${L.length?L.length+' etkinlik':'etkinlik yok'}${F.length?', '+F.length+' film':''}`);b.disabled=!(L.length+F.length);
+  if(L.length+F.length){const n=el('span','nok'),D=F.length?[...L,F[0]]:L,c=innerWidth>640?12:9;(D.length>c?Array.from({length:c},(_,i)=>D[Math.floor(i*(D.length-1)/(c-1))]):D).forEach(e=>n.append(nokta(e.tur)));b.append(n);const s=el('span','ilk');L.slice(0,2).forEach(e=>s.append(el('span','',e.ad)));if(L.length>2)s.append(el('i','',`ve ${L.length-2} etkinlik daha`));else if(F.length)s.append(el('i','',`${F.length} film vizyonda`));b.append(s)}
   iz.append(b)}
- koltuk(top);$('bos').hidden=top>0;
- if(!top)$('bos').textContent=acik.size?'Bu ay için henüz etkinlik eklenmedi.':'Yukarıdan en az bir tür seç.';
- for(const[id,t]of[['sergi','g'],['film','f']]){$(id).replaceChildren(...suren.filter(e=>e.sehir===sehir&&e.tur===t).map(e=>{const li=el('li'),a=el('a'),s=el('span');a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';s.append(el('strong','',e.ad),el('small','',e.yer));a.append(s,el('span','',e.son+(e.fiyat?', '+e.fiyat.toLocaleLowerCase('tr'):'')));li.append(a);return li}))}
+ koltuk(top);const dolu=!!iz.querySelector('.gun:not(:disabled)');$('bos').hidden=dolu;
+ if(!dolu)$('bos').textContent=acik.size?'Bu ay için henüz etkinlik eklenmedi.':'Yukarıdan en az bir tür seç.';
+ for(const[id,t]of[['sergi','g'],['film','f']]){const R=suren.filter(e=>e.sehir===sehir&&e.tur===t).map(e=>{const li=el('li'),a=el('a'),s=el('span');a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';s.append(el('strong','',e.ad),el('small','',e.yer));a.append(s,el('span','',e.son+(e.fiyat?', '+e.fiyat.toLocaleLowerCase('tr'):'')));li.append(a);return li});$(id).replaceChildren(...R.slice(0,8));if(R.length>8){const x=el('li'),q=el('details'),u=el('ul');u.append(...R.slice(8));q.append(el('summary','',`${R.length-8} film daha`),u);x.append(q);$(id).append(x)}}
  sabit=false;$('pano').hidden=true;
- if(!genis.matches&&top){const gl=[...iz.querySelectorAll('.gun:not(:disabled)')],b=gl.find(x=>x.dataset.gun===secili)||gl.find(x=>x.dataset.gun>=bugun)||gl[0];pano(b.dataset.gun,b)}}
+ if(!genis.matches&&dolu){const gl=[...iz.querySelectorAll('.gun:not(:disabled)')],b=gl.find(x=>x.dataset.gun===secili)||gl.find(x=>x.dataset.gun>=bugun)||gl[0];pano(b.dataset.gun,b)}}
 
 for(const[t,a]of Object.entries(TUR)){const b=el('button');b.id='tur-'+t;b.setAttribute('aria-pressed','true');b.append(nokta(t),a);b.onclick=()=>{acik.has(t)?acik.delete(t):acik.add(t);b.setAttribute('aria-pressed',acik.has(t));ciz()};$('tur').append(b)}
 const sec=s=>{sehir=s;try{localStorage.setItem('radar-sehir',s)}catch{}ciz()};
@@ -164,7 +171,7 @@ iz.addEventListener('pointerleave',sonra);$('pano').addEventListener('pointerent
 iz.addEventListener('click',e=>{const b=gunu(e);if(!b)return;clearTimeout(zaman);pano(b.dataset.gun,b);sabit=true;if(!genis.matches)$('pano').scrollIntoView({block:'nearest',behavior:'smooth'})});
 addEventListener('click',e=>{if(sabit&&genis.matches&&!e.target.closest('#pano,.gun'))kapat()});
 addEventListener('keydown',e=>{if(e.key==='Escape')kapat()});genis.addEventListener('change',ciz);
-addEventListener('claude:export',e=>e.detail.setRows('#izgara',veri.map(x=>({Şehir:x.sehir,Tarih:x.tarih,Saat:x.saat||'Saat teyitsiz',Tür:TUR[x.tur],Etkinlik:x.ad,Yer:x.yer,Fiyat:x.fiyat||'Fiyat —',Bağlantı:x.url}))));
+addEventListener('claude:export',e=>e.detail.setRows('#izgara',[...veri,...suren].map(x=>({Şehir:x.sehir,Tarih:x.tarih||x.son,Saat:x.saat||'Saat teyitsiz',Tür:TUR[x.tur],Etkinlik:x.ad,Yer:x.yer,Fiyat:x.fiyat||'Fiyat —',Bağlantı:x.url}))));
 document.documentElement.dataset.sehir=sehir;koltuk(0);
 fetch('etkinlikler.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(L=>{const m=L[0];aylar=m.aylar;veri=L.slice(1).filter(e=>e.tarih);suren=L.slice(1).filter(e=>!e.tarih);
  const bu=bugun.slice(0,7);ay=aylar.includes(bu)?bu:aylar[0];

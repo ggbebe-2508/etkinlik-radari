@@ -131,11 +131,19 @@ Bu siteler arama sonuçlarıyla bulundu; erişim ve robots.txt kontrolü Aşama 
 | boxofficeturkiye.com | Haftanın yeni filmleri (iki şehir) | Vizyon takvimi |
 | beyazperde.com | Film sayfası, sinema seansları | Büyülü Fener Kızılay için yalnızca o günün seansları okundu |
 | biletinial.com (sinema ve mekân sayfaları) | Seans, fiyat, festival gösterimi | 18 Aralık'ta web okuma aracıyla açılmadı, arama sonucunda göründü |
+| Paribu Cineverse (paribucineverse.com) | İki şehir: en büyük zincirin seansları | Biletinial'ın seans listesinde görünmedi; bu yüzden ayrı okunmalı. Adres Aşama 2'de doğrulanacak |
+| Cinema Pink (cinemapinkbymaximum.com.tr) | Ankara 365 ve Forum AVM seansları | Arama sonucunda seans listesi göründü |
+| World CineZone (worldcinezone.com.tr) | Ankara Gordion, IMAX seansları | Gün gün seans listesi arama sonucunda göründü |
+| sinemalar.com | İki şehir: bütün salonların seansları | Tamamlayıcı ve karşılaştırma için |
 | Büyülü Fener, Kült Kavaklıdere | Ankara: film, festival, özel gösterim | Biletinial mekân sayfaları üzerinden |
 | klemensart.com, jollin.com.tr | Özel gösterim keşfi | Yalnızca keşif; kayıt asıl kaynaktan doğrulanır |
 | Atlas 1948, Kadıköy Sineması, İstanbul Modern, Pera Müzesi | İstanbul: film, festival, özel gösterim | İlk ikisi yeni |
 
-İlk sürüme boxofficeturkiye.com ve Biletinial sinema sayfaları eklenir.
+**Biletinial sinema sayfaları (bulut tarayıcısıyla ölçüldü, 18 Aralık):** `/tr-tr/sinema/ankara` 20 film, `/tr-tr/sinema/istanbul-avrupa` 35 film gösterdi. Film sayfasında şehir seçilince gün gün salon ve seans saatleri çıkıyor. İstanbul Anadolu listesi ayrıdır, henüz okunmadı.
+
+**Genel keşif (etkinlik ve bilet karşılaştırma siteleri):** konserbilet.com (şehir ve ay takvimi okundu), biletsirasi.com, konserebilet.com, organizone.com.tr, oggusto.com, onedio.com haftalık rehberleri. Yalnızca keşif ve eksik kontrolü içindir; kayıt asıl bilet ya da mekân sayfasından doğrulanır.
+
+İlk sürüme boxofficeturkiye.com, Biletinial sinema sayfaları ve Paribu Cineverse eklenir.
 
 ## 7. Ekleme sırası
 
