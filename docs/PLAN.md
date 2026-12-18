@@ -14,6 +14,11 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 - Öneri (onay bekliyor): şehir başına yaklaşık 20 seçilmiş etkinlik ve 4 Yıldız; tek sütun; hafta sonunun üç seçimi listede altın noktayla işaretlenir; "Kısa liste" ve "Bu hafta 0 ₺" kutuları kalkar, ücretsiz etkinlikler listede "Ücretsiz" yazısıyla görünür.
 - Seçme kuralı Aşama 3'te yazılı ve koda bağlı olacak.
 
+**Takvim sayfası (kullanıcı fikri, 18 Aralık 2026; örnek hazır, onay bekliyor)**
+- PDF'lerin yanında tek bir artifact: `takvim/`, https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX (slug `d2f9a405-cbfb-4cd5-b3e3-3eeebd70c128`, yalnızca sahibine açık).
+- PDF ve takvim aynı veriden beslenir. Güncellemede yalnızca `etkinlikler.json` değişir; sayfanın kodu ve adresi aynı kalır.
+- Öneri: her cuma PDF'lerle birlikte güncellenir, ayın son haftasında sonraki ay açılır. Zamanlama Aşama 5'te kurulur.
+
 **v3 — tasarım kararı (kullanıcı, 18 Aralık 2026)**
 - Kullanıcı yeni tasarım yapılmasına izin verdi; ölçüt zarif görünüm. Kasım görünümüne birebir bağlılık kalktı.
 - Bu karar yalnızca görünümü değiştirir (renk, yazı tipi, kart biçimi, kapak). İki ayrı PDF, A4, en fazla 3 sayfa, bölümler, Yıldızlar, tıklanabilir kartlar ve doğruluk kuralları aynen geçerlidir.
