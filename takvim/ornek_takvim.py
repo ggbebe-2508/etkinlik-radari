@@ -30,7 +30,7 @@ ANKARA = f"""
 28|20.00|k|Hans Zimmer’in Müziği: Lords of the Sound|MEB Şura Salonu|₺1.580+|{KB}zimmerin-muzigi-lords-of-the-sound-meb-sura-salonu-2026-12-28-bubilet
 29|20.00|k|Yeni Yıl Konseri|CSO Ada||{KB}yeni-yil-konseri-cso-ada-ankara-bankkart-mavi-salon-2026-12-29-biletinial
 31|21.00|k|Redd: Yılbaşı Özel|Jolly Joker|₺1.425+|{KB}redd-yilbasi-ozel-jolly-joker-ankara-2026-12-31-biletix
-19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi||https://www.oggusto.com/lifestyle/etkinlik/istanbul-etkinlikleri
+19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi|₺900+|{V.BN}tiyatro/soyka-benim-hikayem
 18||f|Dune, Avengers ve Her Defa vizyona giriyor|Ankara sinemaları||https://www.fragman.net/bu-hafta-vizyona-giren-filmler-18-aralik-2026.html
 20|10.00|f|Japon Filmleri Festivali, son gün|Kült Kavaklıdere|Ücretsiz|{V.BN}mekan/kavaklidere-sinemasi-klt
 25||f|Rafadan Tayfa: Gordion vizyona giriyor|Ankara sinemaları||https://boxofficeturkiye.com/haber/aralik-2026-vizyon-filmleri-ayin-one-cikan-14-filmi--8322
@@ -123,6 +123,15 @@ for tur, liste in (("k", V.POP[2:3] + V.TURK + V.KLASIK), ("s", V.TIYATRO + V.BA
         t = f"2026-12-{k['gun']}"
         if (t, k["ad"]) not in var:
             ekle("ankara", t, (k["saat"] or "").replace("İlk film ", ""), tur, k["ad"], k["yer"].split(",")[0], k["fiyat"], k["url"])
+TB = V.BN + "tiyatro/"
+for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sahne_ankara.txt"), encoding="utf-8"):
+    if ln.startswith("#") or not ln.strip():
+        continue
+    gunler, saat, ad, yer, fiyat, u = ln.rstrip("\n").split("|")
+    gunler, _, kadar = gunler.partition(">")
+    f = fiyat if not fiyat or fiyat == "Ücretsiz" else f"₺{int(fiyat):,}+".replace(",", ".")
+    for g in ([gunler] if kadar else gunler.split()):
+        ekle("ankara", ("2026-" if g.startswith("12") else "2027-") + g, saat, "s", ad, yer + (f", {kadar} kadar çeşitli günler" if kadar else ""), f, TB + (u or "ankara"))
 AY = {"Ocak": "2027-01", "Şubat": "2027-02", "Mart": "2027-03"}
 for y in V.YILDIZ:
     p = y["tarih"].split(", "); g, ay = p[0].split(" ")
@@ -130,7 +139,7 @@ for y in V.YILDIZ:
          y["ad"] + (" (20 Mart’a kadar)" if "–" in g else ""), y["yer"], y["fiyat"], y["url"])
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 suren = [dict(zip(("sehir", "tur", "ad", "yer", "son", "fiyat", "url"), x), tarih="") for x in SUREN]
-meta = dict(guncelleme="2026-12-18", aylar=["2026-12", "2027-01", "2027-02", "2027-03"])
+meta = dict(guncelleme="2026-12-18", aylar=["2026-12", "2027-01", "2027-02", "2027-03", "2027-04"])
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")
