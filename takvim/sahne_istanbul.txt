@@ -1,0 +1,83 @@
+# Biletinial İstanbul Avrupa ve Anadolu tiyatro listeleri, 18.12.2026 (her yakada ilk yüklenen bölüm; liste devam ediyor).
+# Biçim sahne_ankara.txt ile aynı.
+12-19 12-20||Fındıkkıran: Imperial Russian Ballet|Lütfi Kırdar|1700|the-imperial-russian-ballet-company-the-nutcracker-findikkiran-balesi
+12-24 12-25 12-26||Fındıkkıran: State Ballet of Georgia|Zorlu PSM|1603|the-nutcracker-findikkiran
+12-19|20.30|Her Şey Biraz Yalan|Fişekhane||her-sey-biraz-yalan
+12-22|20.30|Ali Poyrazoğlu: Şıngır Şıngır Beyoğlu|Zorlu PSM Platinum|1750|ali-poyrazoglu-singir-singir-beyoglu
+12-27|13.00|Küçük Kara Balık (çocuk)|Caddebostan KM||kucuk-kara-balik-bkt
+12-18>01-30||Metot|Semaver Kumpanya|1650|metot-tiyatro-oyunu
+12-20>01-17||Cimri|Birden fazla sahne|1450|cimri-fskhne
+12-20>04-11||Amadeus: Veda Turnesi|Birden fazla sahne|1781|amadeus-piu
+01-14 03-22||Amadeus: Veda Turnesi|Zorlu PSM|1695|amadeus-piu
+12-20||Kanlı Nigar Müzikali|İstanbul Kongre Merkezi|1250|kanli-nigar-muzikali
+01-20||Kanlı Nigar Müzikali|Bostancı Gösteri Merkezi|1500|kanli-nigar-muzikali
+12-21 12-22||Baba|Leyla Gencer Sahnesi|2250|baba-oyunu
+12-23>01-27||Baba|Anadolu yakası, birden fazla sahne|2500|baba-oyunu
+01-18||Baba|Zorlu PSM Platinum|1500|baba-oyunu
+12-21|20.30|Özgür Turhan: Yepyenisi|Trump Sahne|1120|ozgur-turhan-yepyenisi
+12-22|20.30|Özgür Turhan: Yepyenisi|Hoca Ahmet Yesevi KM|1120|ozgur-turhan-yepyenisi
+12-24|20.30|Özgür Turhan: Yepyenisi|Sancaktepe Eyüp Sultan KM|1120|ozgur-turhan-yepyenisi
+12-27|20.30|Özgür Turhan: Yepyenisi|Sahne Dragos|1120|ozgur-turhan-yepyenisi
+01-06|20.30|Özgür Turhan: Yepyenisi|Kozzy|1120|ozgur-turhan-yepyenisi
+01-07|20.30|Özgür Turhan: Yepyenisi|Cemil Candaş KM|1232|ozgur-turhan-yepyenisi
+01-08|20.30|Özgür Turhan: Yepyenisi|Kadıköy Eğitim Sahnesi|1120|ozgur-turhan-yepyenisi
+01-09|20.30|Özgür Turhan: Yepyenisi|Cennet KSM|1120|ozgur-turhan-yepyenisi
+01-19|20.30|Özgür Turhan: Yepyenisi|Dr. Enver Ören KM|1232|ozgur-turhan-yepyenisi
+12-24 12-25 01-09 01-15 01-18||Evlilikte Ufak Tefek Cinayetler|Birden fazla sahne|1100|evlilikte-ufak-tefek-cinayetler-aysa
+01-04|20.30|Afife|Zorlu PSM|1250|afife-tiyatro-oyunu
+02-20||Afife|Zorlu PSM|1950|afife-tiyatro-oyunu
+01-05||Okan Çabalar|Trump Sahne|1000|okan-cabalar
+12-25||Okan Çabalar|Duru Ataşehir|1000|okan-cabalar
+01-06|20.30|Profesyonel|Zorlu PSM|1605|profesyonel
+02-24 02-26 02-28 03-24||Profesyonel|Birden fazla sahne|1500|profesyonel
+01-08|20.30|7 Kocalı Hürmüz Müzikali|Zorlu PSM|1350|7-kocali-hurmuz-muzikali
+01-15||7 Kocalı Hürmüz Müzikali|Bostancı Gösteri Merkezi|1350|7-kocali-hurmuz-muzikali
+01-10 01-15 01-25 01-27||Devlerin Savaşı|Birden fazla sahne|1500|devlerin-savasi
+12-22||Bir Baba Hamlet|Sancaktepe Kongre Merkezi|1250|bir-baba-hamlet
+01-11 02-11 02-17||Bir Baba Hamlet|Birden fazla sahne|1178|bir-baba-hamlet
+01-11 01-12||Satıcının Ölümü|Zorlu PSM|1750|saticinin-olumu-tiyatro-oyunu
+01-13||Bulaşıkçılar|Leyla Gencer Sahnesi|1500|bulasikcilar
+12-18>03-03||Doğu Ekspresinde Cinayet|Birden fazla sahne|1000|dogu-ekspresinde-cinayet-
+12-20>02-25||Düş Payı|Birden fazla sahne|1000|dus-payi
+01-13 01-14||Babamı Kim Öldürdü|Moda Sahnesi|650|babami-kim-oldurdu-tyndn
+01-16||Babamı Kim Öldürdü|Fişekhane|750|babami-kim-oldurdu-tyndn
+12-22 01-20 01-21||Veda Yemeği|Birden fazla sahne|1000|veda-yemegi
+01-10 01-15 01-22 02-26 04-04||Kirli Sepeti|Birden fazla sahne|900|kirli-sepeti
+01-22||Still Standing: Uraz Kaygılaroğlu|Zorlu PSM|1500|still-standing-uraz-kaygilaroglu
+12-22>04-04||Ali Congun: Adliye Çayı|Birden fazla sahne|1000|ali-congun-adliye-cayi-stand-up
+01-16 01-24 02-21||Çok Güzel Hareketler 2|Birden fazla sahne|1600|cok-guzel-hareketler
+01-18 01-27 02-16||Alevli Günler|Birden fazla sahne|1310|alevli-gunler-
+12-22>02-25||İki Bekar|Birden fazla sahne|1250|iki-bekar-es
+01-20 01-31 02-07 02-27 04-17||Ballı Süt|Birden fazla sahne|1100|balli-sut
+01-14||Sesler: Salih Bademci|Maximum Uniq Hall|1500|sesler-salih-bademci-bkm
+01-18||Sesler: Salih Bademci|DasDas|1150|sesler-salih-bademci
+03-15||Sesler: Salih Bademci|Leyla Gencer Sahnesi|900|sesler-salih-bademci
+12-21 01-14 04-22||Ölü Ozanlar Derneği|Birden fazla sahne|600|olu-ozanlar-dernegi-bsmkt
+12-20 12-23 01-10 01-27 01-31 02-23||Miray Akovalıgil: Ya Bende Bir Şey Yoksa?|Birden fazla sahne|800|miray-akovaligil-ya-bende-bir-sey-yoksa
+12-24 01-20 01-25||Eşyanın Tabiatı|Birden fazla sahne|1250|esyanin-tabiati
+12-24 01-20 02-25||Koku|Trump Sahne|750|koku
+12-25 01-16||Güzel Son|Semaver Kumpanya|1000|guzel-son-
+12-27||Doğu Demirkol|Beşiktaş Kültür Merkezi|1500|dogu-demirkol-stand-up-gosterisi
+01-06 02-24 02-28||Ahududu|Birden fazla sahne|1250|ahududu-ss
+01-09 01-10||Kuğu Gölü: Imperial Russian Ballet|Zorlu PSM|1500|the-imperial-russian-ballet-company-swan-lake-kugu-golu-balesi
+01-15 01-16|20.00|Kuğu Gölü: State Ballet of Georgia|Zorlu PSM|1495|swan-lake-kugu-golu-balesi-state-ballet-of-georgia
+12-18>01-20||Konken Partisi|Birden fazla sahne|1250|konken-partisi
+01-14 02-26||Herkes Kocama Benziyor|Birden fazla sahne|800|herkes-kocama-benziyor
+01-15||12 Numaralı Adam|Barış Manço KM|1690|12-numarali-adam
+01-15||Seda Yüz Stand Up|Şişli Tiyatrosu|850|seda-yuz-stand-up-
+12-18>02-16||Kaç Baba Kaç|Birden fazla sahne|1100|kac-baba-kac-tiyatro-oyunu
+02-01||Süt Kardeşler|Trump Sahne|1000|sut-kardesler
+12-19||İte Kaka|Birden fazla sahne|1200|ite-kaka-ss
+12-18>04-02||Morkomedyen|Birden fazla sahne|1299|morkomedyen
+02-17||Şebbaz|Birden fazla sahne|2000|sebbaz
+12-19>03-27||Mahşer-i Cümbüş|Trump Sahne|1000|mahseri-cumbus-sanart
+12-18>02-14||Sevgili Arsız Ölüm: Dirmit|Birden fazla sahne|850|sevgili-arsiz-olum-dirmit-moda
+01-10||Kötü Bir Gün|Kozzy|1000|kotu-bir-gun-soldoutevent
+01-15 01-16 01-17||Şirreti Evcilleştirmek|Moda Sahnesi|650|sirreti-evcillestirmek
+01-19||Dıkşın: Büyük Şans|Moda Sahnesi|600|diksin-buyuk-sans
+01-20||Bengi İdil Uras: Beng Beng Show|Kadıköy Eğitim Sahnesi|1150|bengi-idil-uras-ile-beng-beng-show
+01-20||Macbeth|Moda Sahnesi|650|macbeth-trajedi-tiyatro-oyunu
+01-25||Kel Diva|Caddebostan KM|2500|kel-diva
+02-10||Cristina Mariani|DasDas|1500|cristina-mariani-stand-up
+01-10||Gözbağcı|Birden fazla sahne|800|gozbagci
+02-09 02-10|20.30|Dorian Gray’in Portresi|Zorlu PSM Platinum|1500|

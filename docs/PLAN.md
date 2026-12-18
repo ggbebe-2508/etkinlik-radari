@@ -1,6 +1,7 @@
 # Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v4)
 
 Durum: **Plan onaylandı (18 Aralık 2026). Aşama 1 sürüyor: 2 sayfalık sade Ankara tasarımı kullanıcı onayını bekliyor.**
+Kararların güncel listesi: `docs/KARARLAR.md`
 Tarih: 18 Aralık 2026 · Önceki sürüm: 4 Aralık 2026 (bu dalın geçmişinde)
 Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
