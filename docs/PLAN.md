@@ -54,6 +54,8 @@ Kurulumu durduran eksik dosya yok. Kasım PDF'leri ve 6 Kasım Word dosyası gel
 
 ## 3. Kaynak erişilebilirliği — 18 Aralık 2026 ölçümü
 
+**Tam liste:** Genişletilmiş kaynak envanteri `docs/KAYNAKLAR.md` dosyasındadır. Aşağıdaki tablolar ilk ölçümün özetidir; farklılıkta envanter geçerlidir.
+
 **Nasıl ölçüldü:** Bulut tarayıcısı ve web okuma aracıyla, az sayıda sayfa açılarak. Giriş yapılmadı, hiçbir engel aşılmadı. Bu oturumun komut satırı bu sitelere kapalı olduğu için **sistemin kendi kodu henüz hiçbir siteye bağlanmadı**. Aşama 2 bunu gerçek çalışma yerinde doğrular.
 
 ### 3.1 Bilet platformları
@@ -76,9 +78,9 @@ Kurulumu durduran eksik dosya yok. Kasım PDF'leri ve 6 Kasım Word dosyası gel
 | **Devlet Tiyatroları** | Site açılıyor ama ana sayfada program yok; `/api/` yasak | Program sayfası ölçülecek. Biletinial'deki kayıtlar yedek |
 | **Devlet Opera ve Balesi** | Site açılıyor, robots.txt yok | Program sayfası ölçülecek |
 | **İKSV** | Serbest, ama ana site haritasındaki kayıtlar 2018 tarihli | Başka giriş sayfası gerekli |
-| **CSO Ada Ankara** | Denenen iki adres açılmadı; resmî adres doğrulanmadı | Adres bulunacak. Haberlere göre biletler Biletinial'de |
+| **CSO Ada Ankara** | Resmî adres bulundu: csoadaankara.gov.tr. Ad, tarih, saat ve salon listede görünüyor | Kodla toplanması bekleniyor |
 
-**Henüz ölçülmedi:** ABB, Çankaya, Yenimahalle, CerModern, Erimtan, Devlet Resim ve Heykel Müzesi, Jolly Joker, IF, Holly Stone, 6:45, Şehir Tiyatroları, AKM, CRR, Babylon, İstanbul Modern, Pera, Sakıp Sabancı Müzesi, ilçe belediyeleri, üniversiteler, galeriler, bağımsız sahneler. Bunlar taranmış sayılmaz.
+**Diğer kurumlar:** Belediyeler, müzeler, sahneler ve henüz adresi bulunmayanlar `docs/KAYNAKLAR.md` içinde. Açılmayan veya okunmayan kaynak taranmış sayılmaz.
 
 ### 3.3 Ölçümün tasarıma etkisi
 
@@ -182,7 +184,7 @@ Her aşamanın sonunda kullanıcı onayı alınır.
 **Aşama 2 — Bağlantı testi.** Küçük bir test programı, seçilen çalışma yerinden bütün kaynakları dener. Tasarımı beklemez.
 *Biter:* Her kaynağın durumu ölçülmüş, çalışma yeri kesinleşmiş olduğunda.
 
-**Aşama 3 — Veri.** Önce Biletix, Bubilet, Biletinial ve Passo; sonra Zorlu PSM, kultur.istanbul ve erişilebilen diğer kurumlar. Doğrulama, tekilleştirme ve Yıldızlar geçmişi.
+**Aşama 3 — Veri.** Kaynaklar `docs/KAYNAKLAR.md` bölüm 7'deki sırayla eklenir; ilk sürüm 11 kaynakla çalışır. Doğrulama, tekilleştirme ve Yıldızlar geçmişi.
 *Biter:* İki şehrin gerçek haftalık listesi çıktığında ve şehir başına rastgele 20 kayıt kaynağıyla birebir uyuştuğunda.
 
 **Aşama 4 — İki haftalık gerçek deneme.** İlk hafta kapsam ve görünüm, ikinci hafta Yıldızlar karşılaştırması sınanır. 5–11 Aralık sorunları kabul testidir: genel takvime giden kart, eksik fiyat karşılaştırması, yıldızlarla dolan 3. sayfa, onaylı tasarımdan sapma, yarım kalan üretim. Kullanıcı PDF'leri iPhone'da açar.
