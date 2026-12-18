@@ -1,4 +1,4 @@
-"""İki tasarımın ortak çizim yardımcıları."""
+"""Şablonun çizim yardımcıları."""
 import os
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
@@ -8,9 +8,9 @@ from reportlab.pdfbase.ttfonts import TTFont
 W, H = A4
 F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts")
 for ad, dosya in dict(Mar="Marcellus_400Regular", AS="RadarSans_400Regular", ASM="RadarSans_500Medium",
-                      ASB="RadarSans_700Bold", J="Jost_400Regular", JM="Jost_500Medium", JS="Jost_600SemiBold").items():
+                      ASB="RadarSans_700Bold").items():
     pdfmetrics.registerFont(TTFont(ad, f"{F}/{dosya}.ttf"))
-YEDEK = {"J": "AS", "JM": "ASM", "JS": "ASB", "Mar": "AS"}  # ₺ simgesi olmayan yazı tipleri için
+YEDEK = {"Mar": "AS"}  # ₺ simgesi olmayan yazı tipleri için
 _c = {}
 
 

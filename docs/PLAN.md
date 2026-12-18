@@ -1,10 +1,16 @@
-# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v3)
+# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v4)
 
-Durum: **Plan onaylandı (18 Aralık 2026). Aşama 1 sürüyor: iki Ankara tasarımı hazır, kullanıcı seçimi bekleniyor.**
+Durum: **Plan onaylandı (18 Aralık 2026). Aşama 1 sürüyor: 2 sayfalık sade Ankara tasarımı kullanıcı onayını bekliyor.**
 Tarih: 18 Aralık 2026 · Önceki sürüm: 4 Aralık 2026 (bu dalın geçmişinde)
 Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
 Öncelik sırası: güncel kullanıcı talimatı > DEVİR > 3–9 Kasım görsel referansları > bu plandaki öneriler. Çelişkide DEVİR kazanır.
+
+**v4 — sadeleştirme kararı (kullanıcı, 18 Aralık 2026)**
+- Kullanıcı mor tasarımı seçti; İstanbul aynı tasarımın mavisi olacak. 3 sayfalık sürümü sıkışık ve karışık buldu.
+- Her PDF en fazla **2 sayfa**. s.1: Hafta sonunun üç seçimi, Müzik. s.2: Sahne, Keşif, Yıldızlar, araştırma notu.
+- Öneri (onay bekliyor): şehir başına yaklaşık 20 seçilmiş etkinlik ve 4 Yıldız; tek sütun; "Kısa liste" ve "Bu hafta 0 ₺" kutuları kalkar, ücretsiz etkinlikler listede "Ücretsiz" yazısıyla görünür.
+- Seçme kuralı Aşama 3'te yazılı ve koda bağlı olacak.
 
 **v3 — tasarım kararı (kullanıcı, 18 Aralık 2026)**
 - Kullanıcı yeni tasarım yapılmasına izin verdi; ölçüt zarif görünüm. Kasım görünümüne birebir bağlılık kalktı.
@@ -22,12 +28,12 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 | # | Kural | Kaynak |
 |---|---|---|
 | K1 | Her cuma 09.00 (Europe/Istanbul). Dönem: ertesi cumartesi–cuma. Başka gün çalışırsa yaklaşan ilk cumartesi–cuma. Özel istenen dönem önceliklidir | DEVİR s.1 |
-| K2 | Ankara ve İstanbul için iki ayrı PDF: A4 dikey, en fazla 3 sayfa, vektörel, seçilebilir Türkçe metin, küçük dosya | DEVİR s.1, 3 |
+| K2 | Ankara ve İstanbul için iki ayrı PDF: A4 dikey, en fazla 2 sayfa, vektörel, seçilebilir Türkçe metin, küçük dosya | Kullanıcı (18 Aralık), DEVİR s.1, 3 |
 | K3 | Kartın tamamı doğru etkinlik sayfasına tıklanır. Doğrudan sayfa yoksa kartta açıkça yazılır veya kart çıkarılır | DEVİR s.2 |
-| K4 | 01 Müzik · 02 Sahne · 03 Keşif + Yıldızlar. Yıldızlar alt yarıda, 4–6 kart; sayfayı tek başına kaplamaz | DEVİR s.3 |
-| K5 | Sabit kutular: s.1 "Hafta sonunun üç seçimi", s.2 "Hafta sonu / Kısa liste", s.3 "Bu hafta 0 ₺" ve araştırma notu | TASARIM §4 |
+| K4 | s.1 Müzik; s.2 Sahne, Keşif ve altta Yıldızlar (4 kayıt) | v4 kararı |
+| K5 | Sabit kutular: s.1 "Hafta sonunun üç seçimi", s.2 araştırma notu | v4 önerisi |
 | K6 | Yeni ve zarif bir tasarım yapılır. Kullanıcı onaylayınca sabitlenir, her hafta yeniden tasarlanmaz | Kullanıcı (18 Aralık), DEVİR s.3 |
-| K7 | Uygun veri varsa şehir başına 35–55 tekrarsız etkinlik. Zorunlu kota değildir | DEVİR s.1, TASARIM §5 |
+| K7 | Şehir başına yaklaşık 20 seçilmiş, tekrarsız etkinlik. Zorunlu kota değildir (eski hedef 35–55) | v4 önerisi |
 | K8 | ÜCRETSİZ / TÜKENDİ / İPTAL / ERTELENDİ yalnızca kaynak açıkça yazıyorsa. Eksikler görünür: "Fiyat —", "Saat teyitsiz", "Stok teyitsiz". `+` başlangıç fiyatı, `*` özel koşul | DEVİR s.2 |
 | K9 | Her kaynağın durumu kaydedilir: tarandı / sonuç yok / erişim engeli / kısmi erişim | DEVİR s.2 |
 | K10 | Yıldızlar'da 7 gün sınırı yoktur; resmî kesin tarih, şehir ve mekân şarttır. Değişim notları yalnızca tarihli resmî kanıtla yazılır | DEVİR s.4 |
@@ -170,7 +176,7 @@ Her şehir ayrı denetlenir. Geçen şehir teslim edilir, geçmeyen için neden 
 4. Aynı seans iki kez yok.
 5. Ücretsiz, tükendi, iptal ve ertelendi etiketlerinin kanıtı var.
 6. Yıldızlar'da tarih, şehir, mekân ve resmî bağlantı kesin; değişim notlarının kanıtı var.
-7. PDF açılıyor, A4, en fazla 3 sayfa, yazı tipleri gömülü, Türkçe harfler doğru, tıklanabilir alan sayısı kart sayısına eşit.
+7. PDF açılıyor, A4, en fazla 2 sayfa, yazı tipleri gömülü, Türkçe harfler doğru, tıklanabilir alan sayısı kart sayısına eşit.
 8. Hiçbir yazı karttan veya sayfadan taşmıyor; yerleşim kullanıcının onayladığı yeni şablonla uyuşuyor; sayfada büyük boşluk kalmıyor.
 9. Son sayfada araştırma tarihi, erişilemeyen kaynaklar ve fiyat uyarısı var.
 

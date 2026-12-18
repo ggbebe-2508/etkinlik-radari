@@ -99,3 +99,12 @@ KISA = [(TIYATRO[0], "Küçük sahnede tiyatro"), (KOMEDI[0], "Haftanın ilk sta
 NOT = ("Araştırma: 18.12.2026. + başlangıç fiyatı, * indirim ya da kampanya koşulu var. “Fiyat —” ve “Saat teyitsiz”: bilgi "
        "listede görülmedi. Fiyat ve yer durumu değişebilir; almadan önce etkinlik sayfasına bakın. CerModern’e sınırlı erişildi.")
 ORNEK = "Tasarım örneği: bilgiler tek tek doğrulanmadı"
+
+# İki sayfalık sade sürüm için seçki: (kayıt, tür). Üç seçimdeki etkinlikler listelerde tekrarlanmaz.
+S_MUZIK = [(POP[0], "Pop"), (POP[1], "Rock"), (TURK[0], "Tasavvuf"), (TURK[1], "Türk müziği"),
+           (POP[2], "Pop"), (KLASIK[6], "Klasik"), (POP[4], "Pop")]
+S_SAHNE = [(COCUK[0], "Çocuk"), (KOMEDI[0], "Stand-up"), (TIYATRO[3], "Tiyatro"), (KOMEDI[2], "Stand-up"), (TIYATRO[7], "Tiyatro")]
+S_KESIF = [(ATOLYE[0], "Atölye"), (SERGI[0], "Sergi"), (ATOLYE[3], "Pazar"), (SERGI[1], "Sergi")]
+S_YILDIZ = [YILDIZ[0], YILDIZ[2], YILDIZ[3], YILDIZ[5]]
+S_NOT = ("+ başlangıç fiyatı, * koşullu fiyat. Fiyat ve yer durumu değişebilir. Araştırma: 18.12.2026; CerModern’e sınırlı "
+         "erişildi. Geçen haftanın kaydı olmadığı için Yıldızlar’da yeni duyuru karşılaştırması yapılamadı.")
