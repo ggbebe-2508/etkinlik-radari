@@ -8,8 +8,10 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
 **v4 — sadeleştirme kararı (kullanıcı, 18 Aralık 2026)**
 - Kullanıcı mor tasarımı seçti; İstanbul aynı tasarımın mavisi olacak. 3 sayfalık sürümü sıkışık ve karışık buldu.
-- Her PDF en fazla **2 sayfa**. s.1: Hafta sonunun üç seçimi, Müzik. s.2: Sahne, Keşif, Yıldızlar, araştırma notu.
-- Öneri (onay bekliyor): şehir başına yaklaşık 20 seçilmiş etkinlik ve 4 Yıldız; tek sütun; "Kısa liste" ve "Bu hafta 0 ₺" kutuları kalkar, ücretsiz etkinlikler listede "Ücretsiz" yazısıyla görünür.
+- Her PDF en fazla **2 sayfa**.
+- Kullanıcı kararı: konser, tiyatro ve sinema her zaman bulunur; sergi ve diğer sanat etkinlikleri de eklenir. s.1: Konserler, Tiyatro ve sahne. s.2: Sinema, Sergi ve sanat, Yıldızlar, araştırma notu.
+- Vizyondaki filmler "Vizyonda" diye yazılır; festival ve özel gösterimler tarih ve saatle önce gelir.
+- Öneri (onay bekliyor): şehir başına yaklaşık 20 seçilmiş etkinlik ve 4 Yıldız; tek sütun; hafta sonunun üç seçimi listede altın noktayla işaretlenir; "Kısa liste" ve "Bu hafta 0 ₺" kutuları kalkar, ücretsiz etkinlikler listede "Ücretsiz" yazısıyla görünür.
 - Seçme kuralı Aşama 3'te yazılı ve koda bağlı olacak.
 
 **v3 — tasarım kararı (kullanıcı, 18 Aralık 2026)**
@@ -30,8 +32,8 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 | K1 | Her cuma 09.00 (Europe/Istanbul). Dönem: ertesi cumartesi–cuma. Başka gün çalışırsa yaklaşan ilk cumartesi–cuma. Özel istenen dönem önceliklidir | DEVİR s.1 |
 | K2 | Ankara ve İstanbul için iki ayrı PDF: A4 dikey, en fazla 2 sayfa, vektörel, seçilebilir Türkçe metin, küçük dosya | Kullanıcı (18 Aralık), DEVİR s.1, 3 |
 | K3 | Kartın tamamı doğru etkinlik sayfasına tıklanır. Doğrudan sayfa yoksa kartta açıkça yazılır veya kart çıkarılır | DEVİR s.2 |
-| K4 | s.1 Müzik; s.2 Sahne, Keşif ve altta Yıldızlar (4 kayıt) | v4 kararı |
-| K5 | Sabit kutular: s.1 "Hafta sonunun üç seçimi", s.2 araştırma notu | v4 önerisi |
+| K4 | s.1 Konserler, Tiyatro ve sahne; s.2 Sinema, Sergi ve sanat, altta Yıldızlar (4 kayıt) | v4 kararı |
+| K5 | Hafta sonunun üç seçimi altın noktayla işaretlenir; s.2 sonunda araştırma notu | v4 önerisi |
 | K6 | Yeni ve zarif bir tasarım yapılır. Kullanıcı onaylayınca sabitlenir, her hafta yeniden tasarlanmaz | Kullanıcı (18 Aralık), DEVİR s.3 |
 | K7 | Şehir başına yaklaşık 20 seçilmiş, tekrarsız etkinlik. Zorunlu kota değildir (eski hedef 35–55) | v4 önerisi |
 | K8 | ÜCRETSİZ / TÜKENDİ / İPTAL / ERTELENDİ yalnızca kaynak açıkça yazıyorsa. Eksikler görünür: "Fiyat —", "Saat teyitsiz", "Stok teyitsiz". `+` başlangıç fiyatı, `*` özel koşul | DEVİR s.2 |

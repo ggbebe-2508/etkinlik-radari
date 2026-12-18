@@ -44,7 +44,9 @@ def liste(c, T, ust, ad, kayitlar, sat):
     c.line(M, ust - 30, W - M, ust - 30)
     y, onceki = ust - 30, "yok"
     for i, (k, tur) in enumerate(kayitlar):
-        yeni = k["gun"] != onceki
+        seans = k.get("seans")  # vizyondaki film
+        kume = k["gun"] or ("Vizyonda" if seans else "Sürüyor")
+        yeni = kume != onceki
         if i:
             c.setStrokeColor(renk(CIZGI)); c.setLineWidth(0.6)
             c.line(M if yeni else M + TARIH, y, W - M, y)
@@ -53,37 +55,24 @@ def liste(c, T, ust, ad, kayitlar, sat):
             yaz(c, M, o - 7.5, str(k["gun"]), "Mar", 24, T["ana"])
             yaz(c, M + 34, o - 7.5, V.GUN[k["gun"]], "AS", 11, GRI)
         elif yeni:
-            yaz(c, M, o - 4, "Sürüyor", "AS", 11, GRI)
-        onceki = k["gun"]
+            yaz(c, M, o - 4, kume, "AS", 11.5, GRI)
+        onceki = kume
         f = k["fiyat"] or "Fiyat —"
         yaz(c, W - M, o + 3, f, "ASB" if k["fiyat"] else "AS", 13.5 if k["fiyat"] else 12,
             GRI if not k["fiyat"] else T["kvurgu"] if f == "Ücretsiz" else T["ana"], "sag")
         yaz(c, W - M, o - 12, tur, "AS", 11, GRI, "sag")
         gen = G - TARIH - 92
-        yaz(c, M + TARIH, o + 3, k["ad"], "ASB", sigdir(k["ad"], "ASB", 15.5, gen, 13), METIN)
+        b = sigdir(k["ad"], "ASB", 15.5, gen - 14, 13)
+        g = yaz(c, M + TARIH, o + 3, k["ad"], "ASB", b, METIN)
+        if k in V.S_ONERI:
+            c.setFillColor(renk(T["vurgu"])); c.circle(M + TARIH + g + 9, o + 7.5, 3.8, stroke=0, fill=1)
         z = [k["saat"]] if k["saat"] else []
         z += [k["bitis"]] if k["bitis"] else []
-        d = ", ".join((z or ["Saat teyitsiz"]) + [k["yer"]])
+        d = ", ".join((z or ([] if seans else ["Saat teyitsiz"])) + [k["yer"]])
         yaz(c, M + TARIH, o - 12, d, "AS", sigdir(d, "AS", 12, gen, 10.5), GRI)
         bag(c, k["url"], M, y - sat, W - M, y)
         y -= sat
     return y
-
-
-def secki(c, T, ust, h, kayitlar):
-    c.setFillColor(renk(T["soluk"])); c.rect(0, ust - h, W, h, stroke=0, fill=1)
-    yaz(c, M, ust - 34, "Hafta sonunun üç seçimi", "Mar", 23, T["ana"])
-    ar = 26
-    g = (G - 2 * ar) / 3
-    for i, (k, _) in enumerate(kayitlar):
-        x, y = M + i * (g + ar), ust - 61
-        yaz(c, x, y, f'{k["gun"]} {V.GUN[k["gun"]]}, {k["saat"] or "saat teyitsiz"}', "ASM", 12, T["kvurgu"])
-        y -= 18
-        for ln in satirla(k["ad"], "ASB", 15, g):
-            yaz(c, x, y, ln, "ASB", 15, METIN); y -= 16.5
-        d = k["yer"].split(",")[0] + (", " + k["fiyat"] if k["fiyat"] else ", fiyat —")
-        yaz(c, x, y - 1, d, "AS", sigdir(d, "AS", 12, g, 10.5), GRI)
-        bag(c, k["url"], x - 6, ust - h + 6, x + g + 6, ust - 44)
 
 
 def yildizlar(c, T, ust, h, kayitlar):
@@ -107,41 +96,46 @@ def alt_bilgi(c, sehir, s):
     yaz(c, W - M, 22, f"{s} / 2", "ASM", 9.5, GRI, "sag")
 
 
-K = 212  # kapak yüksekliği
+K = 172  # kapak yüksekliği
 
 
-def kapak(c, sehir, yanan, alt):
+def kapak(c, sehir, yanan, aciklama=True):
     T = TEMA[sehir]
     c.setFillColor(renk(T["ana"])); c.rect(0, H - K, W, K, stroke=0, fill=1)
-    koltuklar(c, W - 172, H - K + 2, 48, 202, 17, yanan, T["sonuk"], T["vurgu"], M + en(sehir, "Mar", 58) + 14)
-    yaz(c, M - 2, H - 108, sehir, "Mar", 58, BEYAZ)
-    yaz(c, M, H - 140, V.DONEM, "Mar", 18, T["vurgu"])
-    yaz(c, M, H - 163, alt, "AS", 13.5, T["alt"])
+    koltuklar(c, W - 150, H - K + 2, 38, 160, 15.5, yanan, T["sonuk"], T["vurgu"], M + en(sehir, "Mar", 54) + 18)
+    yaz(c, M - 2, H - 76, sehir, "Mar", 54, BEYAZ)
+    yaz(c, M, H - 105, V.DONEM, "Mar", 18, T["vurgu"])
+    yaz(c, M, H - 127, "Konser, tiyatro, sinema, sergi", "AS", 13, T["alt"])
+    if aciklama:
+        c.setFillColor(renk(T["vurgu"])); c.circle(M + 4, H - 143, 3.8, stroke=0, fill=1)
+        yaz(c, M + 13, H - 147, "Hafta sonunun üç seçimi", "AS", 13, T["alt"])
 
 
 def ciz(yol, sehir="Ankara"):
     T = TEMA[sehir]
-    top = len(V.SECIM) + len(V.S_MUZIK) + len(V.S_SAHNE) + len(V.S_KESIF)
+    top = len(V.S_KONSER) + len(V.S_SAHNE) + len(V.S_SINEMA) + len(V.S_SERGI)
     c = canvas.Canvas(yol, pagesize=A4)
     c.setTitle(f"{sehir} Etkinlik Radarı, {V.DONEM}"); c.setAuthor("Etkinlik Radarı")
-    # 1 — kapak, üç seçim, müzik
-    kapak(c, sehir, top, f"Haftadan seçilen {top} etkinlik")
-    S = 142
-    secki(c, T, H - K, S, V.SECIM)
-    ust = H - K - S - 26
-    liste(c, T, ust, "Müzik", V.S_MUZIK, min(50, (ust - 30 - 48) / len(V.S_MUZIK)))
+    BAS, ARA = 30, 28
+    # 1 — konserler, tiyatro ve sahne
+    kapak(c, sehir, top)
+    ust = H - K - 26
+    sat1 = min(50, (ust - 46 - ARA - 2 * BAS) / (len(V.S_KONSER) + len(V.S_SAHNE)))
+    y = liste(c, T, ust, "Konserler", V.S_KONSER, sat1)
+    liste(c, T, y - ARA, "Tiyatro ve sahne", V.S_SAHNE, sat1)
     alt_bilgi(c, sehir, 1); c.showPage()
-    # 2 — sahne, keşif, Yıldızlar
-    YH, YALT, ust, ara = 186, 78, H - 44, 28
-    n = len(V.S_SAHNE) + len(V.S_KESIF)
-    sat = min(50, (ust - YALT - YH - 18 - ara - 60) / n)
-    y = liste(c, T, ust, "Sahne", V.S_SAHNE, sat)
-    liste(c, T, y - ara, "Keşif", V.S_KESIF, sat)
+    # 2 — sinema, sergi ve sanat, Yıldızlar
+    YH, YALT, ust = 168, 72, H - 40
+    sat2 = min(50, (ust - YALT - YH - 16 - ARA - 2 * BAS) / (len(V.S_SINEMA) + len(V.S_SERGI)))
+    y = liste(c, T, ust, "Sinema", V.S_SINEMA, sat2)
+    liste(c, T, y - ARA, "Sergi ve sanat", V.S_SERGI, sat2)
     yildizlar(c, T, YALT + YH, YH, V.S_YILDIZ)
-    paragraf(c, M, YALT - 18, V.S_NOT, "AS", 10, GRI, G, 12.5)
+    paragraf(c, M, YALT - 17, V.S_NOT, "AS", 10, GRI, G, 12.5)
     alt_bilgi(c, sehir, 2); c.showPage()
     c.save()
-    print(f"satır yüksekliği s.2: {sat:.1f}, etkinlik: {top}")
+    print(f"satır yüksekliği: {sat1:.1f} / {sat2:.1f}, etkinlik: {top}")
+    if min(sat1, sat2) < 42:
+        raise ValueError("Sayfa sıkışıyor: etkinlik sayısını azalt")
 
 
 if __name__ == "__main__":

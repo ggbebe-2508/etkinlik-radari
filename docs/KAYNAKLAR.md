@@ -122,6 +122,21 @@ Etimesgut'taki oyunlar Biletinial'de de satılıyor; bilet satışı olan etkinl
 
 Yeni Ankara, 24 Saat Gazetesi (Ankara Sanat Bülteni), Haber Gazetesi (İstanbul günlük listeleri), Gazete Oksijen, Diken. Arama sonuçlarında görüldüler; robots.txt kuralları henüz kontrol edilmedi.
 
+## Sinema kaynakları (18 Aralık 2026'da eklendi)
+
+Bu siteler arama sonuçlarıyla bulundu; erişim ve robots.txt kontrolü Aşama 2'de yapılacak.
+
+| Kaynak | Ne için | Not |
+|---|---|---|
+| boxofficeturkiye.com | Haftanın yeni filmleri (iki şehir) | Vizyon takvimi |
+| beyazperde.com | Film sayfası, sinema seansları | Büyülü Fener Kızılay için yalnızca o günün seansları okundu |
+| biletinial.com (sinema ve mekân sayfaları) | Seans, fiyat, festival gösterimi | 18 Aralık'ta web okuma aracıyla açılmadı, arama sonucunda göründü |
+| Büyülü Fener, Kült Kavaklıdere | Ankara: film, festival, özel gösterim | Biletinial mekân sayfaları üzerinden |
+| klemensart.com, jollin.com.tr | Özel gösterim keşfi | Yalnızca keşif; kayıt asıl kaynaktan doğrulanır |
+| Atlas 1948, Kadıköy Sineması, İstanbul Modern, Pera Müzesi | İstanbul: film, festival, özel gösterim | İlk ikisi yeni |
+
+İlk sürüme boxofficeturkiye.com ve Biletinial sinema sayfaları eklenir.
+
 ## 7. Ekleme sırası
 
 Her site için ayrı küçük bir okuyucu yazılır. Hepsini birden eklemek sistemi kırılgan yapar, bu yüzden sırayla gidilir.
