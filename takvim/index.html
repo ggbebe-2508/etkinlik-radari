@@ -68,7 +68,7 @@ header h1{font-size:19px;color:var(--altin)}
 .ilk i{font-style:normal;color:var(--acik)}
 @media(min-width:860px){.ilk{display:block;margin-top:auto}}
 #pano{background:#fff;color:var(--ink);border-radius:6px}
-#pano header{display:flex;justify-content:space-between;align-items:center;padding:14px 10px 8px 18px;overflow:visible}
+#pano header{display:flex;justify-content:space-between;align-items:center;padding:14px 10px 8px 18px;overflow:visible;position:sticky;top:0;z-index:1;background:#fff;border-radius:6px 6px 0 0}
 #pano h3{font-size:23px;color:var(--ana)}
 #kapat{width:44px;height:44px;font-size:24px;border-radius:50%}#kapat:hover{background:var(--soluk)}
 #pano ul{list-style:none;margin:0;padding:0 18px 10px}
@@ -80,8 +80,13 @@ header h1{font-size:19px;color:var(--altin)}
 #pano em.yok{font-weight:400;color:var(--gri)}
 #pano small{grid-column:2/4;font-size:15px;color:var(--gri)}
 #pano .y{color:#B27A17;font-size:18px;margin-left:5px}
-.hepsi{margin:0 8px 12px;min-height:44px;padding:0 10px;border-radius:22px;font-weight:700;color:var(--ana)}.hepsi:hover{background:var(--soluk)}
-#pano h4{display:flex;align-items:center;gap:9px;margin:0;padding:14px 18px 8px;font:700 16px/1.2 "Alegreya Sans",system-ui,sans-serif;color:var(--ana)}
+#pano summary,#ay summary{cursor:pointer;list-style:none;display:flex;align-items:center}
+#pano summary::-webkit-details-marker,#ay summary::-webkit-details-marker{display:none}
+#pano summary{gap:9px;min-height:48px;padding:0 20px 0 18px;border-top:1px solid #ddd5db;font-weight:700;font-size:16px;color:var(--ana)}
+#pano summary:hover{background:var(--soluk)}
+#pano summary:focus-visible{outline-offset:-3px}
+.ok{margin-left:auto;flex:none;width:10px;height:10px;border:solid var(--ana);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .15s}
+[open]>summary .ok{transform:translateY(2px) rotate(225deg)}
 .cizgi{display:inline-block;width:26px;height:5px;border-radius:3px;background:var(--z);flex:none}
 .say .cizgi{width:15px}
 #pano p{margin:0;padding:0 18px 18px;color:var(--gri)}
@@ -90,7 +95,12 @@ header h1{font-size:19px;color:var(--altin)}
 .say button{display:flex;align-items:center;gap:7px;min-height:40px;padding:0 9px;border-radius:20px;font-size:15px}
 .say button:hover,.say [aria-pressed=true]{background:var(--soluk)}.say [aria-pressed=true]{font-weight:700}
 #pano .say .n{margin:0}
-.dar #pano{margin-top:14px}.dar #kapat{visibility:hidden}
+#pano:focus{outline:none}
+#perde{position:fixed;inset:0;z-index:19;background:rgba(10,4,16,.62);cursor:pointer;touch-action:none}
+.dar #pano{position:fixed;z-index:20;inset:0;margin:auto;width:min(420px,calc(100vw - 32px));height:fit-content;max-height:74vh;max-height:74dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 14px 40px rgba(10,4,16,.5);animation:ac .16s ease-out}
+.dar #pano[hidden],#perde[hidden]{display:none}
+@keyframes ac{from{opacity:0;transform:scale(.97)}}
+:root.kilit,:root.kilit body{overflow:hidden}
 .genis #pano{position:absolute;z-index:5;width:370px;max-height:min(440px,90vh);overflow:auto;box-shadow:0 14px 40px rgba(10,4,16,.45)}
 .genis #pano[hidden]{display:none}
 @media(max-width:640px){#koltuk{display:none}#tur{margin-left:-12px}.hafta,#izgara{gap:3px}.hafta{padding-left:6px}.gun{padding:6px 6px}.nok{gap:3px}.nok .n{width:7px;height:7px}.gun b .y{font-size:13px;top:7px;right:4px}}
@@ -99,13 +109,16 @@ header h1{font-size:19px;color:var(--altin)}
 <div class="hafta" aria-hidden="true"><span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span></div>
 <div id="izgara"></div>
 <p id="bos" role="status">Etkinlikler yükleniyor…</p>
-<section id="pano" aria-live="polite" hidden></section>
+<div id="perde" hidden></div>
+<section id="pano" role="dialog" aria-live="polite" tabindex="-1" hidden></section>
 </main>
 
 <style>
 #ay{background:var(--soluk);color:var(--ink);padding-block:clamp(28px,4vw,48px)}
 #ay h2{font-size:29px;color:var(--ana);margin-bottom:4px}
-#ay h2+p{display:flex;align-items:center;gap:10px;margin:0 0 20px;color:var(--gri)}
+#ay summary{gap:16px;padding-bottom:4px}#ay summary .ok{width:13px;height:13px;margin-right:6px}
+#ay summary small{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--gri)}
+#ay .ikili{margin-top:20px}
 .ikili>[hidden]{display:none}
 .ikili{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:26px 40px}
 .ikili h3{font-size:20px;padding-bottom:8px;border-bottom:2px solid #C9A25B;color:var(--ana)}
@@ -116,9 +129,9 @@ header h1{font-size:19px;color:var(--altin)}
 .ikili summary{cursor:pointer;padding:12px 0;color:var(--ana);font-weight:700}
 #not{font-size:15px;color:var(--gri);margin:26px 0 0;max-width:70ch}
 </style>
-<section id="ay"><div class="ic"><h2>Ay boyunca</h2>
-<p><span class="cizgi"></span>Takvimde bu renkteki çizgi, o gün süren sergi, film ve oyunları gösterir.</p>
-<div class="ikili"><div><h3>Sergiler</h3><ul id="sergi"></ul></div><div><h3>Vizyondaki filmler</h3><ul id="film"></ul></div><div><h3>Sahnede devam edenler</h3><ul id="oyun"></ul></div></div>
+<section id="ay"><div class="ic"><details id="suren"><summary><span><h2>Ay boyunca</h2>
+<small><span class="cizgi"></span>Takvimde bu renkteki çizgi, o gün süren sergi, film ve oyunları gösterir.</small></span><span class="ok"></span></summary>
+<div class="ikili"><div><h3>Sergiler</h3><ul id="sergi"></ul></div><div><h3>Vizyondaki filmler</h3><ul id="film"></ul></div><div><h3>Sahnede devam edenler</h3><ul id="oyun"></ul></div></div></details>
 <p id="not"></p></div></section>
 
 <script>
@@ -129,7 +142,7 @@ const TUR={k:'Konser',s:'Tiyatro ve sahne',f:'Sinema',g:'Sergi ve sanat'};
 const iki=n=>String(n).padStart(2,'0'),gunYaz=d=>`${d.getFullYear()}-${iki(d.getMonth()+1)}-${iki(d.getDate())}`;
 let bugun=gunYaz(new Date()),yalnizYildiz=false;
 const genis=matchMedia('(hover:hover) and (min-width:641px)');
-let veri=[],suren=[],tumAy=['2026-12'],aylar=tumAy,veriAyi='',ay='2026-12',sehir='ankara',sabit=false,secili='',zaman,acik=new Set(Object.keys(TUR));
+let veri=[],suren=[],tumAy=['2026-12'],aylar=tumAy,veriAyi='',ay='2026-12',sehir='ankara',sabit=false,zaman,acik=new Set(Object.keys(TUR));
 try{sehir=localStorage.getItem('radar-sehir')||sehir}catch{}
 if(/^#(ankara|istanbul)$/.test(location.hash))sehir=location.hash.slice(1);
 if(sehir!=='istanbul')sehir='ankara';
@@ -147,23 +160,27 @@ function koltuk(yanan){const W=460,H=190,y=[];for(let r=44;r<=212;r+=17){const n
  $('koltuk').setAttribute('viewBox',`0 0 ${W} ${H}`);$('koltuk').setAttribute('preserveAspectRatio','xMaxYMax meet');
  $('koltuk').innerHTML=y.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${s.has(i)?4.2:3.4}" fill="var(${s.has(i)?'--altin':'--kutu2'})"/>`).join('')}
 
-function pano(t,dugme,sz=''){const G=gunun(t),S=surenler(t),p=$('pano'),gec=e=>!sz||(sz==='y'?e.yildiz:e.tur===sz);secili=t;p.replaceChildren();p.scrollTop=0;
+function pano(t,dugme,sz=''){const G=gunun(t),S=surenler(t),p=$('pano'),gec=e=>!sz||(sz==='y'?e.yildiz:e.tur===sz);p.replaceChildren();p.setAttribute('aria-label',uzun(t));p.scrollTop=0;
  const h=el('header');h.append(el('h3','',uzun(t)));const k=el('button','','×');k.id='kapat';k.setAttribute('aria-label','Kapat');k.onclick=kapat;h.append(k);p.append(h);
- if(G.length+S.length>8){const z=el('div','say'),T=[...G,...S],ekle=(x,im,ad,n)=>{if(!n)return;const b=el('button');b.setAttribute('aria-pressed',x===sz);b.append(im,`${ad} ${n}`);b.onclick=e=>{e.stopPropagation();clearTimeout(zaman);sabit=genis.matches;pano(t,dugme,x===sz?'':x)};z.append(b)};
+ if(G.length+S.length>8){const z=el('div','say'),T=[...G,...S],ekle=(x,im,ad,n)=>{if(!n)return;const b=el('button');b.setAttribute('aria-pressed',x===sz);b.append(im,`${ad} ${n}`);b.onclick=e=>{e.stopPropagation();clearTimeout(zaman);sabit=true;pano(t,dugme,x===sz?'':x)};z.append(b)};
   ekle('y',yildiz(),'Yıldız',T.filter(e=>e.yildiz).length);for(const x in TUR)ekle(x,nokta(x),{k:'Konser',s:'Sahne',f:'Sinema',g:'Sergi'}[x],T.filter(e=>e.tur===x).length);ekle('z',cizgi(),'Süren',S.length);p.append(z)}
- const dok=L=>{const u=el('ul');for(const e of L){const li=el('li'),a=el('a'),s=el('strong','',e.ad);a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';if(e.yildiz)s.append(yildiz());
+ const dok=(L,yer=p)=>{const u=el('ul');for(const e of L){const li=el('li'),a=el('a'),s=el('strong','',e.ad);a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';if(e.yildiz)s.append(yildiz());
   const alt=e.bas?(e.tur==='f'?'Vizyonda, seanslar bağlantıda':`${e.son}, ${e.yer}`):(/vizyona/.test(e.ad)?'':(e.saat||'Saat teyitsiz')+', ')+e.yer;
-  a.append(nokta(e.tur),s,el('em',e.fiyat?'':'yok',e.fiyat||'Fiyat —'),el('small','',alt));li.append(a);u.append(li)}p.append(u)};
+  a.append(nokta(e.tur),s,el('em',e.fiyat?'':'yok',e.fiyat||'Fiyat —'),el('small','',alt));li.append(a);u.append(li)}yer.append(u)};
  const g=sz==='z'?[]:G.filter(gec),s=sz==='z'?S:S.filter(gec);
- if(g.length)dok(g);if(s.length){const b=el('h4');b.append(cizgi(),'Ay boyunca sürenler');p.append(b);const az=!sz&&s.length>6;dok(az?s.slice(0,5):s);if(az){const d=el('button','hepsi',`${s.length-5} tane daha göster`);d.onclick=e=>{e.stopPropagation();clearTimeout(zaman);sabit=genis.matches;pano(t,dugme,'z')};p.append(d)}}
- if(!g.length&&!s.length)p.append(el('p','','Bu gün için kayıtlı etkinlik yok.'));
- p.hidden=false;document.querySelectorAll('.gun.acik').forEach(x=>x.classList.remove('acik'));dugme?.classList.add('acik');
- if(genis.matches&&dugme){const s=$('sahne').getBoundingClientRect(),b=dugme.getBoundingClientRect(),w=p.offsetWidth,hh=p.offsetHeight;
-  let x=b.right-s.left-8;if(x+w>s.width-8)x=b.left-s.left-w+8;x=Math.max(8,Math.min(x,s.width-w-8));
-  let y=b.top-s.top-6;y=Math.min(y,innerHeight-s.top-hh-10);y=Math.max(y,8-s.top,0);p.style.left=x+'px';p.style.top=y+'px'}
- else p.style.left=p.style.top=''}
-function kapat(){sabit=false;if(genis.matches){$('pano').hidden=true;document.querySelectorAll('.gun.acik').forEach(x=>x.classList.remove('acik'))}}
-const sonra=()=>{clearTimeout(zaman);if(!sabit)zaman=setTimeout(()=>{if(!sabit)kapat()},220)};
+ if(g.length)dok(g);else p.append(el('p','',s.length?'Bu güne özel etkinlik yok, sürenler aşağıda.':'Bu gün için kayıtlı etkinlik yok.'));
+ // Sürenler kapalı gelir; yalnızca başlığına ya da üstteki düğmelere basınca açılır
+ if(s.length){const d=el('details'),b=el('summary');b.append(cizgi(),`Ay boyunca sürenler (${s.length})`,el('span','ok'));d.append(b);dok(s,d);d.open=!!sz;d.ontoggle=()=>yerles(dugme);p.append(d)}
+ const yeni=p.hidden;p.hidden=false;document.querySelectorAll('.gun.acik').forEach(x=>x.classList.remove('acik'));dugme?.classList.add('acik');yerles(dugme);
+ if(!genis.matches&&yeni){kilit(true);p.focus({preventScroll:true})}}
+function yerles(dugme){const p=$('pano');if(!genis.matches||!dugme){p.style.left=p.style.top='';return}
+ const s=$('sahne').getBoundingClientRect(),b=dugme.getBoundingClientRect(),w=p.offsetWidth,hh=p.offsetHeight;
+ let x=b.right-s.left-8;if(x+w>s.width-8)x=b.left-s.left-w+8;x=Math.max(8,Math.min(x,s.width-w-8));
+ let y=b.top-s.top-6;y=Math.min(y,innerHeight-s.top-hh-10);y=Math.max(y,8-s.top,0);p.style.left=x+'px';p.style.top=y+'px'}
+// Dar ekranda gün penceresi takvimin üstünde açılır, arkası kilitlenir
+function kilit(a){$('perde').hidden=!a;document.documentElement.classList.toggle('kilit',a);document.querySelectorAll('body>header,.cubuk,#izgara,#ay').forEach(x=>x.inert=a)}
+function kapat(){const b=document.querySelector('.gun.acik'),dar=!$('perde').hidden;sabit=false;clearTimeout(zaman);$('pano').hidden=true;kilit(false);b?.classList.remove('acik');if(dar)b?.focus({preventScroll:true})}
+const sonra=()=>{if(!genis.matches)return;clearTimeout(zaman);if(!sabit)zaman=setTimeout(()=>{if(!sabit)kapat()},220)};
 
 function ciz(){document.documentElement.dataset.sehir=sehir;$('sahne').className='ic '+(genis.matches?'genis':'dar');
  document.querySelectorAll('#sehir button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===sehir));
@@ -181,9 +198,7 @@ function ciz(){document.documentElement.dataset.sehir=sehir;$('sahne').className
  const ilkGun=ay+'-01'<bugun?bugun:ay+'-01',sonGun=`${ay}-${iki(son)}`;let bolum=0;
  for(const[id,tr]of[['sergi','g'],['film','f'],['oyun','s']]){const R=suren.filter(e=>e.sehir===sehir&&e.tur===tr&&(!yalnizYildiz||e.yildiz)&&(e.bas?e.bas<=sonGun&&e.bit>=ilkGun:ay===aylar[0]&&ay===veriAyi)).map(e=>{const li=el('li'),a=el('a'),s=el('span'),ad=el('strong','',e.ad);if(e.yildiz){const y=yildiz();y.style.color='#B27A17';ad.append(' ',y)}a.href=guvenli(e.url);a.target='_blank';a.rel='noopener';s.append(ad,el('small','',e.yer));a.append(s,el('span','',e.son.replace(', çeşitli günler','')+(e.fiyat?', '+e.fiyat.toLocaleLowerCase('tr'):'')));li.append(a);return li});
   $(id).parentElement.hidden=!R.length;bolum+=R.length;$(id).replaceChildren(...R.slice(0,8));if(R.length>8){const x=el('li'),q=el('details'),u=el('ul');u.append(...R.slice(8));q.append(el('summary','',`${R.length-8} tane daha`),u);x.append(q);$(id).append(x)}}
- document.querySelector('#ay h2').hidden=document.querySelector('#ay h2+p').hidden=!bolum;document.querySelector('#ay h2+p').style.display=bolum?'':'none';
- sabit=false;$('pano').hidden=true;
- if(!genis.matches&&dolu){const gl=[...iz.querySelectorAll('.gun:not(:disabled)')],b=gl.find(x=>x.dataset.gun===secili)||gl.find(x=>x.dataset.gun>=bugun)||gl[0];pano(b.dataset.gun,b)}}
+ $('suren').hidden=!bolum;kapat()}
 
 for(const[t,a]of Object.entries(TUR)){const b=el('button');b.id='tur-'+t;b.setAttribute('aria-pressed','true');b.append(nokta(t),a);b.onclick=()=>{acik.has(t)?acik.delete(t):acik.add(t);b.setAttribute('aria-pressed',acik.has(t));ciz()};$('tur').append(b)}
 {const b=el('button');b.id='tur-y';b.setAttribute('aria-pressed','false');b.title='Yalnızca en çok ilgi görenleri göster';b.append(yildiz(),'Yıldızlar');b.onclick=()=>{yalnizYildiz=!yalnizYildiz;b.setAttribute('aria-pressed',yalnizYildiz);ciz()};$('tur').append(b)}
@@ -197,7 +212,8 @@ const git=n=>{ay=aylar[aylar.indexOf(ay)+n]||ay;ciz()};$('geri').onclick=()=>git
 const iz=$('izgara'),gunu=e=>e.target.closest('.gun:not(:disabled)');
 iz.addEventListener('pointerover',e=>{const b=gunu(e);if(!genis.matches||e.pointerType==='touch'||sabit)return;clearTimeout(zaman);if(b)zaman=setTimeout(()=>pano(b.dataset.gun,b),$('pano').hidden?60:130);else sonra()});
 iz.addEventListener('pointerleave',sonra);$('pano').addEventListener('pointerenter',()=>clearTimeout(zaman));$('pano').addEventListener('pointerleave',sonra);
-iz.addEventListener('click',e=>{const b=gunu(e);if(!b)return;clearTimeout(zaman);pano(b.dataset.gun,b);sabit=true;if(!genis.matches)$('pano').scrollIntoView({block:'nearest',behavior:'smooth'})});
+iz.addEventListener('click',e=>{const b=gunu(e);if(!b)return;clearTimeout(zaman);pano(b.dataset.gun,b);sabit=true});
+$('perde').onclick=kapat;
 addEventListener('click',e=>{if(sabit&&genis.matches&&!e.target.closest('#pano,.gun'))kapat()});
 addEventListener('keydown',e=>{if(e.key==='Escape')kapat()});genis.addEventListener('change',ciz);
 addEventListener('claude:export',e=>e.detail.setRows('#izgara',[...veri,...suren].map(x=>({Şehir:x.sehir,Tarih:x.tarih||x.son,Saat:x.saat||'Saat teyitsiz',Tür:TUR[x.tur],Yıldız:x.yildiz?'★':'',Etkinlik:x.ad,Yer:x.yer,Fiyat:x.fiyat||'Fiyat —',Bağlantı:x.url}))));

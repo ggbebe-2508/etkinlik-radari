@@ -9,7 +9,7 @@ Bu dosya kullanıcının onayladığı ya da açıkça istediği kararları topl
 
 ## Takvim (artifact)
 4. Tasarım sabittir; görünüm değiştirilmez.
-5. Şehir seçilir: Ankara ya da İstanbul. Günün üstüne gelince (telefonda dokununca) o günün etkinlikleri açılır.
+5. Şehir seçilir: Ankara ya da İstanbul. Günün üstüne gelince (telefonda dokununca) o günün etkinlikleri açılır. Telefonda liste takvimin üstünde pencere olarak açılır, sayfa kaymaz; boşluğa dokununca kapanır.
 6. Türler: Konser, Tiyatro ve sahne, Sinema, Sergi ve sanat ve **Yıldızlar**.
 7. **Yıldızlar**, her türden en çok ilgi gören etkinliklerdir. Koddaki kural:
    - konser: şehrin en büyük salonları ve açık hava sahneleri;
@@ -18,7 +18,7 @@ Bu dosya kullanıcının onayladığı ya da açıkça istediği kararları topl
    - sergi: öne çıkan müze sergileri (elle işaretlenir).
 8. Aylar önceden duyurulan etkinlikler kendi ayına ve gününe yazılır.
 9. **Geçen günlerin etkinlikleri gösterilmez.** Gün değişince dünkü kayıtlar kendiliğinden kalkar.
-10. Süren sergi, film ve oyunlar "Ay boyunca" bölümünde durur; takvimde sürdükleri her günün altında ayrı renkte (mercan) bir çizgi vardır. Günler boş görünmez.
+10. Süren sergi, film ve oyunlar "Ay boyunca" bölümünde durur; takvimde sürdükleri her günün altında ayrı renkte (mercan) bir çizgi vardır. Günler boş görünmez. "Ay boyunca" hem sayfada hem gün penceresinde kapalı gelir, yalnızca başlığına basınca açılır.
 11. Liste sayfaları sonuna kadar okunur; eksik etkinlik kalmaması hedeflenir. Biletinial ve benzeri bilet siteleri ile sinema siteleri kaynak listesindedir.
 
 ## Açık işler
