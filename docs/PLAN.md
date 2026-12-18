@@ -1,10 +1,15 @@
-# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v2)
+# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v3)
 
 Durum: **TASLAK — kullanıcı onayı bekliyor. Kodlama başlamadı.**
 Tarih: 18 Aralık 2026 · Önceki sürüm: 4 Aralık 2026 (bu dalın geçmişinde)
 Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
 Öncelik sırası: güncel kullanıcı talimatı > DEVİR > 3–9 Kasım görsel referansları > bu plandaki öneriler. Çelişkide DEVİR kazanır.
+
+**v3 — tasarım kararı (kullanıcı, 18 Aralık 2026)**
+- Kullanıcı yeni tasarım yapılmasına izin verdi; ölçüt zarif görünüm. Kasım görünümüne birebir bağlılık kalktı.
+- Bu karar yalnızca görünümü değiştirir (renk, yazı tipi, kart biçimi, kapak). İki ayrı PDF, A4, en fazla 3 sayfa, bölümler, Yıldızlar, tıklanabilir kartlar ve doğruluk kuralları aynen geçerlidir.
+- Referans dosyaları artık zorunlu değil.
 
 **v2'de değişenler**
 - Kaynaklar ilk kez ölçüldü (bölüm 3). v1'deki "büyük bilet platformları kapalı olabilir" varsayımı desteklenmedi.
@@ -21,7 +26,7 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 | K3 | Kartın tamamı doğru etkinlik sayfasına tıklanır. Doğrudan sayfa yoksa kartta açıkça yazılır veya kart çıkarılır | DEVİR s.2 |
 | K4 | 01 Müzik · 02 Sahne · 03 Keşif + Yıldızlar. Yıldızlar alt yarıda, 4–6 kart; sayfayı tek başına kaplamaz | DEVİR s.3 |
 | K5 | Sabit kutular: s.1 "Hafta sonunun üç seçimi", s.2 "Hafta sonu / Kısa liste", s.3 "Bu hafta 0 ₺" ve araştırma notu | TASARIM §4 |
-| K6 | Tasarım kodu sabittir, her hafta yeniden tasarlanmaz | DEVİR s.3 |
+| K6 | Yeni ve zarif bir tasarım yapılır. Kullanıcı onaylayınca sabitlenir, her hafta yeniden tasarlanmaz | Kullanıcı (18 Aralık), DEVİR s.3 |
 | K7 | Uygun veri varsa şehir başına 35–55 tekrarsız etkinlik. Zorunlu kota değildir | DEVİR s.1, TASARIM §5 |
 | K8 | ÜCRETSİZ / TÜKENDİ / İPTAL / ERTELENDİ yalnızca kaynak açıkça yazıyorsa. Eksikler görünür: "Fiyat —", "Saat teyitsiz", "Stok teyitsiz". `+` başlangıç fiyatı, `*` özel koşul | DEVİR s.2 |
 | K9 | Her kaynağın durumu kaydedilir: tarandı / sonuç yok / erişim engeli / kısmi erişim | DEVİR s.2 |
@@ -33,21 +38,23 @@ Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
 Dosya adı: `Ankara_Etkinlik_Radari_[BASLANGIC]-[BITIS]_[YIL].pdf`; İstanbul için aynı kalıp. Yıl değişen haftada başlangıç yılı kullanılır, PDF içinde tarih açık yazılır (öneri).
 
-## 2. Eksikler
+## 2. Eksikler ve tasarım yönü
 
-| Eksik | Neyi durdurur | Çözüm |
-|---|---|---|
-| Ankara ve İstanbul 3–9 Kasım onaylı PDF'leri | PDF şablonu ve görsel karşılaştırma | Kullanıcı yükler |
-| 6 Kasım Ankara üretim promptu (DOCX, görselli) | Yıldızlar yerleşimi | Kullanıcı yükler |
-| 5–11 Aralık son iki PDF | Kabul testleri | Kullanıcı yükler |
-| İstanbul renk kodları | İstanbul şablonu | Yüklenen İstanbul PDF'inden okunur, uydurulmaz |
-| Eski Yıldızlar kayıtları | İlk hafta karşılaştırması | İlk raporda "karşılaştırma yapılamadı" yazılır |
+Kurulumu durduran eksik dosya yok. Kasım PDF'leri ve 6 Kasım Word dosyası gelirse yalnızca esin kaynağı olur. Eski Yıldızlar kayıtları bulunmadığı için ilk raporda "karşılaştırma yapılamadı" yazılır.
 
-**Lato sorunu çözüldü.** Lato 2.015 paket deposunda var. Heavy, Bold, Regular ve Light kesimlerinde Türkçe harfler ve ₺ simgesi eksiksiz. Lisansı açık (OFL), ücretsiz.
+**Yeni tasarımın çözeceği sorunlar** (12–18 Aralık Ankara PDF'inin ilk iki sayfasının ekran görüntüsünden)
+- 1. sayfada yalnızca 10 etkinlik var ve sayfanın yaklaşık üçte biri boş. Yeni şablon, etkinlik sayısına göre sayfayı dengeli doldurur.
+- Saat, mekân ve fiyat çok küçük. Yazılar telefonda okunacak boyuta çıkar.
+- Bütün kartlar aynı ağırlıkta. Haftanın öne çıkanları daha büyük gösterilir.
+- Her kartta tekrar eden "Kaynak" yazısı kalkar; kartın tamamı bağlantıdır.
+
+İki şehir aynı yerleşimi, farklı renk kimliğini kullanır.
+
+**Yazı tipi:** Ücretsiz, Türkçe harfleri tam ve PDF'e gömülebilen bir yazı tipi kullanılır. Hazır seçenek Lato: Lato 2.015 paket deposunda var. Heavy, Bold, Regular ve Light kesimlerinde Türkçe harfler ve ₺ simgesi eksiksiz. Lisansı açık (OFL), ücretsiz.
 
 ## 3. Kaynak erişilebilirliği — 18 Aralık 2026 ölçümü
 
-**Nasıl ölçüldü:** Bulut tarayıcısı ve web okuma aracıyla, az sayıda sayfa açılarak. Giriş yapılmadı, hiçbir engel aşılmadı. Bu oturumun komut satırı bu sitelere kapalı olduğu için **sistemin kendi kodu henüz hiçbir siteye bağlanmadı**. Aşama 1 bunu gerçek çalışma yerinde doğrular.
+**Nasıl ölçüldü:** Bulut tarayıcısı ve web okuma aracıyla, az sayıda sayfa açılarak. Giriş yapılmadı, hiçbir engel aşılmadı. Bu oturumun komut satırı bu sitelere kapalı olduğu için **sistemin kendi kodu henüz hiçbir siteye bağlanmadı**. Aşama 2 bunu gerçek çalışma yerinde doğrular.
 
 ### 3.1 Bilet platformları
 
@@ -108,7 +115,7 @@ config/
   sources.yml      kaynaklar: şehir, giriş adresi, yöntem, izin notu
   venues.yml       mekân sözlüğü: yazımlar, ilçe, şehir
   rules.yml        kategori, seçki ve Yıldızlar kuralları
-  design.yml       onaylı renk, ölçü ve punto
+  design.yml       onaylanan renk, ölçü ve punto
 radar/
   collect/         ortak indirici + kaynak başına küçük okuyucu
   data.py          dönem, veri şeması, düzenleme, tekilleştirme
@@ -120,7 +127,6 @@ run_week.py        tek komut
 data/weekly/YYYY-MM-DD/   ankara.json, istanbul.json, scan_log.json, gate_report.json
 data/stars.json    kalıcı geçmiş
 assets/fonts/      Lato
-references/        onaylı örnekler
 tests/
 output/
 ```
@@ -139,7 +145,7 @@ Akış: **tara → düzenle ve doğrula → tekilleştir → Yıldızlar'ı kar�
 - Aday seçimi yazılı kurallarla yapılır: büyük salonlar ve düzenlenebilir bir isim listesi. Listede adı olması konseri olduğu anlamına gelmez.
 - **"Satış açıldı" / "durum değişti":** Aynı resmî sayfanın iki farklı haftadaki tarihli kaydı kanıt sayılır (öneri).
 - **"Bu hafta yeni duyuruldu":** Tarihli resmî duyuru şarttır. Sistemin kaydı ilk kez görmesi tek başına yetmez.
-- Geçmiş bu nedenle Aşama 2'den itibaren, PDF hazır olmadan biriktirilir.
+- Geçmiş bu nedenle Aşama 3'te, ilk deneme raporundan önce birikmeye başlar.
 
 ## 6. Nerede çalışacak?
 
@@ -148,7 +154,7 @@ Akış: **tara → düzenle ve doğrula → tekilleştir → Yıldızlar'ı kar�
 | **A. Claude'da zamanlanmış görev (önerilen)** | Bilgisayarın açık olması gerekmez; PDF'ler sohbete gelir, telefondan açılır; kullanıcı her hafta bir şey yapmaz | Abonelik kullanım hakkından az miktar harcar; kaynak sitelere ağ izni verilmesi gerekir (ücretli planda ayarlardan) |
 | **B. Kendi bilgisayarı** | Yapay zekâ kullanımı sıfır; ağ ayarı gerekmez | Cuma 09.00'da açık ve internete bağlı olmalı; PDF'i telefona ayrıca göndermek gerekir |
 
-Öneri: **A**. Görevdeki yapay zekâ yalnızca `run_week.py` komutunu çalıştırır ve iki PDF'i gönderir. Aşama 1'de siteler buluttan engel çıkarırsa **B**'ye geçilir. Program iki yerde de aynıdır.
+Öneri: **A**. Görevdeki yapay zekâ yalnızca `run_week.py` komutunu çalıştırır ve iki PDF'i gönderir. Aşama 2'de siteler buluttan engel çıkarırsa **B**'ye geçilir. Program iki yerde de aynıdır.
 
 Geçmişin kaybolmaması için haftalık veri depoya kaydedilir. Zamanlama, kullanıcı onayı olmadan kurulmaz.
 
@@ -163,23 +169,23 @@ Her şehir ayrı denetlenir. Geçen şehir teslim edilir, geçmeyen için neden 
 5. Ücretsiz, tükendi, iptal ve ertelendi etiketlerinin kanıtı var.
 6. Yıldızlar'da tarih, şehir, mekân ve resmî bağlantı kesin; değişim notlarının kanıtı var.
 7. PDF açılıyor, A4, en fazla 3 sayfa, yazı tipleri gömülü, Türkçe harfler doğru, tıklanabilir alan sayısı kart sayısına eşit.
-8. Hiçbir yazı karttan veya sayfadan taşmıyor; yerleşim onaylı Kasım örneğiyle uyuşuyor.
+8. Hiçbir yazı karttan veya sayfadan taşmıyor; yerleşim kullanıcının onayladığı yeni şablonla uyuşuyor; sayfada büyük boşluk kalmıyor.
 9. Son sayfada araştırma tarihi, erişilemeyen kaynaklar ve fiyat uyarısı var.
 
 ## 8. Kurulum aşamaları
 
 Her aşamanın sonunda kullanıcı onayı alınır.
 
-**Aşama 1 — Bağlantı testi.** Küçük bir test programı, seçilen çalışma yerinden bütün kaynakları dener.
+**Aşama 1 — Yeni tasarım.** Ankara için iki farklı zarif tasarım, örnek içerikle 3'er sayfa PDF olarak hazırlanır. Kullanıcı birini seçer; İstanbul aynı tasarımın kendi renkleriyle üretilir.
+*Biter:* Kullanıcı iki şehrin tasarımını onayladığında. Tasarım o gün sabitlenir.
+
+**Aşama 2 — Bağlantı testi.** Küçük bir test programı, seçilen çalışma yerinden bütün kaynakları dener. Tasarımı beklemez.
 *Biter:* Her kaynağın durumu ölçülmüş, çalışma yeri kesinleşmiş olduğunda.
 
-**Aşama 2 — Veri.** Önce Biletix, Bubilet, Biletinial ve Passo; sonra Zorlu PSM, kultur.istanbul ve erişilebilen diğer kurumlar. Doğrulama, tekilleştirme ve Yıldızlar geçmişi.
+**Aşama 3 — Veri.** Önce Biletix, Bubilet, Biletinial ve Passo; sonra Zorlu PSM, kultur.istanbul ve erişilebilen diğer kurumlar. Doğrulama, tekilleştirme ve Yıldızlar geçmişi.
 *Biter:* İki şehrin gerçek haftalık listesi çıktığında ve şehir başına rastgele 20 kayıt kaynağıyla birebir uyuştuğunda.
 
-**Aşama 3 — PDF şablonu.** Referans dosyaları gelmeden başlamaz; Aşama 2 ile paralel yürüyebilir.
-*Biter:* Kullanıcı, Kasım örnekleriyle yan yana karşılaştırmayı onaylayıp tasarımı kilitlediğinde.
-
-**Aşama 4 — İki haftalık gerçek deneme.** İlk hafta kapsam ve görünüm, ikinci hafta Yıldızlar karşılaştırması sınanır. 5–11 Aralık sorunları kabul testidir: genel takvime giden kart, eksik fiyat karşılaştırması, yıldızlarla dolan 3. sayfa, Kasım tasarımından sapma, yarım kalan üretim. Kullanıcı PDF'leri iPhone'da açar.
+**Aşama 4 — İki haftalık gerçek deneme.** İlk hafta kapsam ve görünüm, ikinci hafta Yıldızlar karşılaştırması sınanır. 5–11 Aralık sorunları kabul testidir: genel takvime giden kart, eksik fiyat karşılaştırması, yıldızlarla dolan 3. sayfa, onaylı tasarımdan sapma, yarım kalan üretim. Kullanıcı PDF'leri iPhone'da açar.
 *Biter:* İki hafta da kapıdan geçtiğinde ve kullanıcı onayladığında. Boş kalan alanlar için yapay zekâ adımı gerekip gerekmediğine burada, gerçek sayılarla karar verilir.
 
 **Aşama 5 — Zamanlama.** Onayla birlikte her cuma 09.00.
@@ -189,14 +195,14 @@ Her aşamanın sonunda kullanıcı onayı alınır.
 
 | Risk | Önlem |
 |---|---|
-| Platformlar otomatik programı engelleyebilir; ölçüm programla değil tarayıcıyla yapıldı | Aşama 1 bunun için ilk sırada. Engel aşılmaz, kaynak "erişim engeli" olur |
-| robots.txt izni, kullanım koşullarının izni demek değildir. Koşulların tam metni okunmadı; Biletix ticari kullanımı kısıtladığını belirtiyor | Aşama 1'de her platformun koşulları okunur; otomatik erişimi yasaklayan çıkarılır. PDF kişisel kullanım içindir; herkese açık dağıtım ayrıca değerlendirilir |
+| Platformlar otomatik programı engelleyebilir; ölçüm programla değil tarayıcıyla yapıldı | Bu yüzden Aşama 2, veri toplama kodundan önce yapılır. Engel aşılmaz, kaynak "erişim engeli" olur |
+| robots.txt izni, kullanım koşullarının izni demek değildir. Koşulların tam metni okunmadı; Biletix ticari kullanımı kısıtladığını belirtiyor | Aşama 2'de her platformun koşulları okunur; otomatik erişimi yasaklayan çıkarılır. PDF kişisel kullanım içindir; herkese açık dağıtım ayrıca değerlendirilir |
 | Site tasarımı değişir, okuyucu bozulur | Kayıtlı örnek sayfalarla test ve kayıt sayısı düşüş uyarısı |
 | Küçük mekânlar ve ücretsiz etkinlikler platformlarda az görünür | Belediye ve müze kaynakları; kalan boşluk Aşama 4'te ölçülür |
 | Yıl geçişinde tarih hatası (26 Aralık 2026 – 1 Ocak 2027) | Özel test |
 
 ## 10. Kullanıcıdan beklenenler
 
-1. Planın onayı.
-2. Çalışma yeri seçimi: **A** (önerilen) veya **B**.
-3. Beş referans dosyası: Ankara ve İstanbul 3–9 Kasım PDF'leri, 6 Kasım DOCX, 5–11 Aralık iki PDF. Aşama 1 ve 2 bunlar olmadan başlayabilir.
+1. Başlama onayı.
+2. Aşama 1'de iki tasarımdan birini seçmek.
+3. Aşama 2'de kaynak sitelere ağ izni vermek (seçenek A için). Kullanıcı başka bir şey söylemezse A ile ilerlenir.
