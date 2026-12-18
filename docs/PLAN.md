@@ -1,192 +1,202 @@
-# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı
+# Etkinlik Radarı — Mimari ve Aşamalı Kurulum Planı (v2)
 
 Durum: **TASLAK — kullanıcı onayı bekliyor. Kodlama başlamadı.**
-Tarih: 4 Aralık 2026 · Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
+Tarih: 18 Aralık 2026 · Önceki sürüm: 4 Aralık 2026 (bu dalın geçmişinde)
+Dayanak: `README.md`, `CLAUDE.md`, `docs/DEVIR.md`, `docs/TASARIM_REFERANSI.md`
 
-Bu plan onaylı kararları değiştirmez. Karar önceliği: güncel kullanıcı talimatı > DEVİR > Kasım görsel referansları > bu plandaki öneriler. Bu plandaki her şey "öneri"dir; çelişkide DEVİR kazanır.
+Öncelik sırası: güncel kullanıcı talimatı > DEVİR > 3–9 Kasım görsel referansları > bu plandaki öneriler. Çelişkide DEVİR kazanır.
 
-## 1. Bağlayıcı kısıtlar (belgelerden)
+**v2'de değişenler**
+- Kaynaklar ilk kez ölçüldü (bölüm 3). v1'deki "büyük bilet platformları kapalı olabilir" varsayımı desteklenmedi.
+- Mimari küçüldü; 7 faz 5 aşamaya indi.
+- Bir şehir hata verirse diğer şehrin PDF'i artık engellenmiyor.
+- v1'de eksik kalan bağlayıcı kurallar eklendi: 35–55 etkinlik hedefi, dosya adı, teslim biçimi, "Stok teyitsiz" etiketi, sabit kutular.
 
-| # | Kısıt | Kaynak |
+## 1. Bağlayıcı kurallar
+
+| # | Kural | Kaynak |
 |---|---|---|
-| K1 | Her cuma 09.00 Europe/Istanbul; dönem = ertesi cumartesi–cuma; cuma dışı manuel çalıştırmada yaklaşan ilk cmt–cum; özel dönem önceliklidir | DEVİR s.1 |
-| K2 | İki ayrı PDF (Ankara, İstanbul): A4 dikey, ≤3 sayfa, vektörel, seçilebilir Türkçe metin, kart bütünü tıklanabilir doğrudan etkinlik URL'si | DEVİR s.1–3 |
-| K3 | Sayfa sistemi: 01 Müzik, 02 Sahne, 03 Keşif + Yıldızlar (alt yarı, 4–6 kart, tek başına sayfa değil) | DEVİR s.3 |
-| K4 | Tasarım kodu sabit; her hafta yeniden tasarlanmaz. Palet/tipografi/ölçüler `TASARIM_REFERANSI.md` | DEVİR s.3 |
-| K5 | Ücretsiz/Tükendi/İptal/Ertelendi yalnızca kaynak açıkça doğruladığında; "Fiyat —", "Saat teyitsiz" görünür etiketleri; `+` ve `*` dipnotlu | DEVİR s.2 |
-| K6 | Her kaynak için durum: tarandı / sonuç yok / erişim engeli / kısmi erişim. Erişilmeyen kaynak taranmış sayılmaz | DEVİR s.2 |
-| K7 | Yıldızlar: 7 gün sınırı yok, yalnızca resmî kesin tarih/şehir/mekân; "yeni duyuru/satış açıldı/durum değişti" yalnızca tarihli resmî kanıt + önceki kayıt varsa | DEVİR s.4 |
-| K8 | Ücretli API yok, ek harcama yok, **GitHub Actions yok**, erişim engeli aşma yok | Kullanıcı + CLAUDE.md |
-| K9 | Yayın kapısı geçilmeden çıktı yayınlanmaz; iPhone testi yapılmadıysa iddia edilmez; **gerçek iki şehir pilotu ve kabul testi olmadan "tamamlandı" denmez** | DEVİR s.4, CLAUDE.md |
-| K10 | Eski haftaların etkinlik/tarih/fiyatı yeni içerik olamaz | DEVİR s.1 |
+| K1 | Her cuma 09.00 (Europe/Istanbul). Dönem: ertesi cumartesi–cuma. Başka gün çalışırsa yaklaşan ilk cumartesi–cuma. Özel istenen dönem önceliklidir | DEVİR s.1 |
+| K2 | Ankara ve İstanbul için iki ayrı PDF: A4 dikey, en fazla 3 sayfa, vektörel, seçilebilir Türkçe metin, küçük dosya | DEVİR s.1, 3 |
+| K3 | Kartın tamamı doğru etkinlik sayfasına tıklanır. Doğrudan sayfa yoksa kartta açıkça yazılır veya kart çıkarılır | DEVİR s.2 |
+| K4 | 01 Müzik · 02 Sahne · 03 Keşif + Yıldızlar. Yıldızlar alt yarıda, 4–6 kart; sayfayı tek başına kaplamaz | DEVİR s.3 |
+| K5 | Sabit kutular: s.1 "Hafta sonunun üç seçimi", s.2 "Hafta sonu / Kısa liste", s.3 "Bu hafta 0 ₺" ve araştırma notu | TASARIM §4 |
+| K6 | Tasarım kodu sabittir, her hafta yeniden tasarlanmaz | DEVİR s.3 |
+| K7 | Uygun veri varsa şehir başına 35–55 tekrarsız etkinlik. Zorunlu kota değildir | DEVİR s.1, TASARIM §5 |
+| K8 | ÜCRETSİZ / TÜKENDİ / İPTAL / ERTELENDİ yalnızca kaynak açıkça yazıyorsa. Eksikler görünür: "Fiyat —", "Saat teyitsiz", "Stok teyitsiz". `+` başlangıç fiyatı, `*` özel koşul | DEVİR s.2 |
+| K9 | Her kaynağın durumu kaydedilir: tarandı / sonuç yok / erişim engeli / kısmi erişim | DEVİR s.2 |
+| K10 | Yıldızlar'da 7 gün sınırı yoktur; resmî kesin tarih, şehir ve mekân şarttır. Değişim notları yalnızca tarihli resmî kanıtla yazılır | DEVİR s.4 |
+| K11 | Ücretli API, ek harcama ve GitHub Actions yok. Erişim engeli aşılmaz | Kullanıcı, CLAUDE.md |
+| K12 | Yayın kapısından geçmeyen PDF verilmez. Yapılmayan iPhone testi yapılmış gösterilmez | DEVİR s.4 |
+| K13 | Son teslim yalnızca "Ankara PDF" ve "İstanbul PDF" bağlantılarıdır. Üretilemeyen çıktı kısaca belirtilir | DEVİR s.1 |
+| K14 | Eski etkinlik, tarih ve fiyatlar yeni içerik olamaz | DEVİR s.1 |
 
-## 2. Eksikler ve bloklayıcılar (tasarımı tahmin etmiyoruz)
+Dosya adı: `Ankara_Etkinlik_Radari_[BASLANGIC]-[BITIS]_[YIL].pdf`; İstanbul için aynı kalıp. Yıl değişen haftada başlangıç yılı kullanılır, PDF içinde tarih açık yazılır (öneri).
 
-1. **`references/` yok.** Eksikler: Ankara + İstanbul 3–9 Kasım onaylı PDF'ler, 6 Kasım Ankara üretim promptu DOCX, 5–11 Aralık son iki PDF. Görsel regresyon testi ve şablon sabitleme bunlara bağlı.
-2. **İstanbul HEX renkleri tanımsız** (DEVİR: "uydurulmaz"). Yalnızca referans PDF'den örneklenerek çıkarılır; PDF gelene dek İstanbul şablonu tamamlanamaz.
-3. **Lato yazı tipi dosyaları** depoda yok. Lato SIL OFL lisanslıdır; `assets/fonts/` altına eklenmeli (indirme veya kullanıcı yüklemesi).
-4. **Önceki haftaların Yıldızlar kayıtları yok.** İlk raporda geçmiş karşılaştırması yapılamaz; PDF bunu dürüstçe yazar (K7).
-5. **Çalışma ortamı kararı** (bölüm 6) verilmedi.
+## 2. Eksikler
 
-## 3. Erişilebilirlik değerlendirmesi
-
-### 3.1 Bu oturumda ölçüm sonucu
-
-Bu bulut oturumunun ağ izin listesi boş (yalnızca paket yöneticileri); 20 kaynağa yapılan tüm istekler proxy tarafından 403 ile reddedildi (`no rule or network setting allows this host`). Bu **sitelerin davranışı değil, sandbox kısıtıdır**; bu nedenle **hiçbir kaynağın gerçek erişilebilirliği ölçülmedi**. Ağ ayarı değiştirilmedi.
-
-Sonuç: erişilebilirlik sınıflandırması bu planda **hipotezdir**; gerçek sınıf, Faz 0'daki `probe` komutuyla, işin gerçekten çalışacağı ortamda ölçülüp `config/sources.yml` içine yazılır.
-
-### 3.2 Sınıflar ve beklenen dağılım (hipotez — Faz 0'da doğrulanacak)
-
-| Sınıf | Tanım | Toplama yöntemi | AI gerekir mi | Hipotez (ölçülmedi) |
-|---|---|---|---|---|
-| **A** | Düz HTML / JSON-LD (`schema.org/Event`) / sitemap / RSS / açık JSON uç noktası | `requests` + ayrıştırıcı, tamamen kod | Hayır | Belediye ve devlet kurumu siteleri, bazı müze/mekân siteleri, bazı bilet dizinleri |
-| **B** | Sayfa JS ile oluşuyor ama sayfanın kullandığı JSON uç noktası kamuya açık | Aynı uç noktayı nazikçe çağır (robots/ToS'a uygunsa) | Hayır | Bazı bilet platformları ve büyük mekânlar |
-| **C** | Yalnızca tarayıcı render'ıyla okunabilir | Playwright (yerelde kuruluysa) | Hayır, ama kırılgan | Düşük öncelik; yalnızca A/B ile kapsama yetmezse |
-| **D** | Bot koruması / giriş / ToS yasağı / robots yasağı | **Otomatik erişilmez.** Durum `erişim_engeli` kaydedilir | Evet: AI/insan araştırması, yalnız izinli yoldan | Büyük bilet platformlarının bir kısmı olabilir |
-| **E** | Yalnızca sosyal medya / PDF afiş / görsel | Toplama yok | Evet (yorumlama) | Bağımsız sahneler, bazı kafeler |
-
-Kurallar: robots.txt'e uyulur; tanımlayıcı User-Agent; kaynak başına düşük istek hızı ve önbellek; CAPTCHA/bot korumasını **aşmak yok** (CLAUDE.md). Bir kaynak D çıkarsa DEVİR'in öngördüğü gibi "erişim engeli" olarak PDF araştırma notunda görünür.
-
-**Kritik tasarım sonucu:** Bilet platformları hem D'ye en yakın hem de "yetkili satış platformu" olarak fiyat/satış durumu için en değerli kaynaklar. Bu yüzden hat, "resmî mekân/organizatör sayfası" ile "bilet platformu" kanıtını ayrı alanlarda tutar; kod yalnızca erişebildiği kanıtı doğrulanmış sayar.
-
-## 4. Yapay zekâ gerektiren ve gerektirmeyen işlemler
-
-| İşlem | Yöntem | AI |
+| Eksik | Neyi durdurur | Çözüm |
 |---|---|---|
-| Dönem hesabı (K1), tarih/saat normalizasyonu, TSİ | kod | Hayır |
-| Kaynak envanteri ve kapsama durumu | `sources.yml` + `probe` | Hayır |
-| A/B sınıfı toplama, JSON-LD/sitemap ayrıştırma | kod | Hayır |
-| Şema doğrulama, zorunlu alanlar, URL biçimi/şehir/tarih eşleşmesi | kod | Hayır |
-| URL canlılık (HTTP 200, 404/ana sayfa/arama sonucu tespiti) | kod | Hayır |
-| Tekilleştirme ve seans birleştirme | kod (normalize ad + mekân + tarih anahtarı; belirsizlikler `review` kuyruğuna) | Hayır |
-| Fiyat karşılaştırma (aynı seans/kategori/hizmet bedeli) | kod; eşleşmeyen kayıt "karşılaştırılamadı" | Hayır |
-| Durum etiketleri (ÜCRETSİZ/TÜKENDİ/İPTAL/ERTELENDİ) | kural: yalnız kanıtlı kaynak alanından | Hayır |
-| Kategori eşleme, sıralama, Hafta Sonu 3 Seçim, kota/dengeleme | kural tabanlı puanlama (nitelik, bağımsız, ücretsiz/ekonomik bonusu) | Hayır |
-| Yıldızlar geçmişi, diff ("yeni/satış açıldı/durum değişti") | `data/stars.json` snapshot + kod | Hayır |
-| PDF üretimi, bağlantı ek açıklamaları, sayfa sayısı, taşma, metin/URI çıkarımı, regresyon | ReportLab + pypdf + pdftotext/pdftoppm | Hayır |
-| Kısa başlık (satır sığmıyor) | kod: alias tablosu + akıllı satır kırma; sığmazsa kart `review` kuyruğuna | Yalnız istisna |
-| **D/E sınıfı kaynaklardan aday keşfi ve doğrulama** | sınırlı "boşluk özeti" (gap brief) → şemalı JSON | **Evet** |
-| **Yıldızlar'ın açık web keşfi** (haber/sanatçı duyuruları) | önce kod: bilet sitesi "yakında/çok satanlar" ve resmî duyuru sayfaları; kalanı için | Kısmen |
-| Belirsiz/çelişkili kayıtların yorumu | `review` kuyruğu | Yalnız istisna |
+| Ankara ve İstanbul 3–9 Kasım onaylı PDF'leri | PDF şablonu ve görsel karşılaştırma | Kullanıcı yükler |
+| 6 Kasım Ankara üretim promptu (DOCX, görselli) | Yıldızlar yerleşimi | Kullanıcı yükler |
+| 5–11 Aralık son iki PDF | Kabul testleri | Kullanıcı yükler |
+| İstanbul renk kodları | İstanbul şablonu | Yüklenen İstanbul PDF'inden okunur, uydurulmaz |
+| Eski Yıldızlar kayıtları | İlk hafta karşılaştırması | İlk raporda "karşılaştırma yapılamadı" yazılır |
 
-Hedef: AI yalnızca **boşluk özeti** üzerinde çalışır — kodun dolduramadığı kaynaklar ve kategoriler. AI hiçbir zaman PDF'e doğrudan yazmaz; çıktısı aynı JSON şemasından ve aynı doğrulayıcılardan geçmek zorundadır. AI'ın ürettiği her kayıt kanıt URL'si ve kontrol tarihi taşımadan kabul edilmez.
+**Lato sorunu çözüldü.** Lato 2.015 paket deposunda var. Heavy, Bold, Regular ve Light kesimlerinde Türkçe harfler ve ₺ simgesi eksiksiz. Lisansı açık (OFL), ücretsiz.
 
-## 5. Mimari (sade)
+## 3. Kaynak erişilebilirliği — 18 Aralık 2026 ölçümü
 
-Tek komutla çalışan, katmanları ayrı bir Python hattı. Veritabanı, sunucu, kuyruk, çerçeve yok; her şey dosya ve JSON.
+**Nasıl ölçüldü:** Bulut tarayıcısı ve web okuma aracıyla, az sayıda sayfa açılarak. Giriş yapılmadı, hiçbir engel aşılmadı. Bu oturumun komut satırı bu sitelere kapalı olduğu için **sistemin kendi kodu henüz hiçbir siteye bağlanmadı**. Aşama 1 bunu gerçek çalışma yerinde doğrular.
+
+### 3.1 Bilet platformları
+
+| Kaynak | robots.txt | Görülen | Sonuç |
+|---|---|---|---|
+| **Biletix** | Etkinlik sayfaları serbest | Güncel site haritası var; bağlantıda tür, ad, tarih ve şehir yazıyor. Örnek sayfada tarih, saat, mekân, başlangıç fiyatı ve satış durumu tarayıcısız okundu | Kodla toplanabilir, **ana kaynak** |
+| **Bubilet** | Etkinlik sayfaları serbest; `/_next/` ve `/arama` yasak | Site haritasında şehir var. Örnek sayfada tarih, saat, mekân, fiyat ve stok bilgisi tarayıcısız okundu | Kodla toplanabilir, **ana kaynak** |
+| **Biletinial** | Serbest (giriş ve `/kino/` hariç) | Ankara tiyatro listesinde ad, mekân, tarih ve başlangıç fiyatı görünüyor (tarayıcıyla). Etkinlik site haritası tek denemede hata verdi | Kodla toplanması bekleniyor, **ana kaynak** |
+| **Passo** | Etkinlik sayfaları serbest | Güncel site haritasında ad, bağlantı ve güncelleme zamanı var. Etkinlik sayfası açılmadı | Kodla toplanması bekleniyor, **Yıldızlar için güçlü** |
+| **Mobilet** | Serbest (filtreli adresler hariç) | Site haritasında şehir ve tarih yok; açılan örnek 2024 tarihliydi | Düşük öncelik |
+| **Eventbrite** | Genel sayfalar serbest; `/directory/` yasak | Yalnızca robots.txt okundu | Ölçülecek |
+
+### 3.2 Kurumlar
+
+| Kaynak | Görülen | Sonuç |
+|---|---|---|
+| **Zorlu PSM** | Serbest. Etkinlik sayfasında tarih, kapı ve başlangıç saati, sahne, fiyat, "ÜCRETSİZ" etiketi ve Passo bağlantısı var | Kodla toplanması bekleniyor |
+| **kultur.istanbul (İBB Kültür AŞ)** | Serbest. Etkinlik takvimi ve haftalık derleme yazıları var | Kodla toplanması bekleniyor |
+| **Devlet Tiyatroları** | Site açılıyor ama ana sayfada program yok; `/api/` yasak | Program sayfası ölçülecek. Biletinial'deki kayıtlar yedek |
+| **Devlet Opera ve Balesi** | Site açılıyor, robots.txt yok | Program sayfası ölçülecek |
+| **İKSV** | Serbest, ama ana site haritasındaki kayıtlar 2018 tarihli | Başka giriş sayfası gerekli |
+| **CSO Ada Ankara** | Denenen iki adres açılmadı; resmî adres doğrulanmadı | Adres bulunacak. Haberlere göre biletler Biletinial'de |
+
+**Henüz ölçülmedi:** ABB, Çankaya, Yenimahalle, CerModern, Erimtan, Devlet Resim ve Heykel Müzesi, Jolly Joker, IF, Holly Stone, 6:45, Şehir Tiyatroları, AKM, CRR, Babylon, İstanbul Modern, Pera, Sakıp Sabancı Müzesi, ilçe belediyeleri, üniversiteler, galeriler, bağımsız sahneler. Bunlar taranmış sayılmaz.
+
+### 3.3 Ölçümün tasarıma etkisi
+
+1. **Önce site haritası, sonra etkinlik sayfası.** Haftalık tarama arama yapmadan başlar; yapay zekâ gerekmez.
+2. **Bağlantıdaki tarihe tek başına güvenilmez.** Biletix haritasında 18 Aralık'ta hâlâ 17 Kasım tarihli bağlantı vardı. Geçmiş tarihli bağlantı çok seanslı olabilir; sayfası açılıp seanslara bakılır.
+3. **Liste sayfası kanıt değildir.** Biletinial listesinde "Birden fazla mekanda" ve "18 – 25 Aralık arası" gibi kayıtlar var. Seans bilgisi etkinlik sayfasından alınır.
+4. **Mekân sözlüğü gerekir.** Aynı salon "Nazım Hikmet KSM Genco Erkal Salonu" ve "Nazım Hikmet KM Genco Erkal Sahnesi" diye geçiyor. Sözlük yazımları birleştirir, ilçeyi de ekler.
+5. **Kaynağın kategorisi aynen alınmaz.** Biletinial "Tiyatro" listesinde stand-up ve bale de var.
+6. **Kampanyalı fiyat `*` alır.** "2 Biletin 1'i Bedava" ve "%50 İndirim" gibi koşullar dipnotta açıklanır.
+7. **Kapı saati ile başlangıç saati ayrılır.** Kartta başlangıç saati yazılır.
+
+## 4. Hangi iş kodla, hangisi yapay zekâyla?
+
+| İş | Yöntem |
+|---|---|
+| Dönem hesabı, kaynak tarama, kaynak durum kaydı | Kod |
+| Tarih, saat, fiyat, mekân ve ilçe düzenleme | Kod + mekân sözlüğü |
+| Doğrulama, tekilleştirme, fiyat karşılaştırma | Kod |
+| Kategori, sıralama, hafta sonu seçkisi, 0 ₺ kutusu | Kod + yazılı kurallar |
+| Yıldızlar takibi ve geçen haftayla karşılaştırma | Kod + kayıtlı geçmiş |
+| PDF üretimi ve yayın kontrolü | Kod |
+| Yalnızca sosyal medyada veya afişte duyurulan etkinlikler | **Yapay zekâ**, isteğe bağlı |
+| Yıldızlar için resmî duyuru tarihini bulma | **Yapay zekâ**, yalnızca kod bulamazsa |
+| Yapısı değişen bir sitenin toplayıcısını onarma | **Yapay zekâ**, gerektiğinde |
+
+Normal haftada hedef: araştırma için yapay zekâ kullanmamak. Yapay zekâdan gelen kayıt da aynı doğrulamadan geçer; kanıt bağlantısı yoksa reddedilir. Yapay zekâ PDF'e doğrudan yazmaz.
+
+## 5. Mimari
+
+Tek komutla çalışan bir Python programı. Veritabanı, sunucu ve web arayüzü yok; veriler JSON dosyalarında durur.
 
 ```
-config/sources.yml      kaynak envanteri: id, şehir, tür, sınıf(A–E), toplayıcı, robots notu, öncelik
-config/rules.yml        kategori eşleme, puanlama ağırlıkları, kısa başlık alias'ları
-config/design.yml       onaylı palet/ölçüler/punto (TASARIM_REFERANSI'ndan; İstanbul HEX'leri referanstan)
+config/
+  sources.yml      kaynaklar: şehir, giriş adresi, yöntem, izin notu
+  venues.yml       mekân sözlüğü: yazımlar, ilçe, şehir
+  rules.yml        kategori, seçki ve Yıldızlar kuralları
+  design.yml       onaylı renk, ölçü ve punto
 radar/
-  period.py             dönem hesabı (K1)
-  schema.py             Event/Star/ScanLog JSON şeması + doğrulayıcı
-  collect/              probe.py, http.py (robots, hız sınırı, önbellek), toplayıcılar (jsonld, sitemap, rss, site-özel)
-  normalize.py          tarih/saat/fiyat/durum normalizasyonu, ilçe/mekân eşleme
-  dedupe.py             tekilleştirme/seans birleştirme
-  stars.py              Yıldızlar geçmişi ve diff
-  select.py             seçki, puanlama, Hafta Sonu 3 Seçim
-  render/               ReportLab şablonu (sabit), kart/sayfa bileşenleri
-  gate.py               yayın kapısı (bölüm 7)
-  gapbrief.py           AI için boşluk özeti üret / AI çıktısını içe al
-scripts/                ince CLI giriş noktaları (probe, collect, build, gate, run_week)
-data/weekly/YYYY-MM-DD/ {ankara,istanbul}.json + scan_log.json + raw/ (önbellek, git dışı)
-data/stars.json         kalıcı Yıldızlar geçmişi (yalnızca ekleme; snapshot'lar)
-assets/fonts/           Lato (OFL)
-references/             onaylı örnek PDF'ler (kullanıcı yükler)
-templates/              (render kodunun dışında kalan statik varlıklar: motif SVG'leri)
-tests/                  birim + sözleşme + kabul + regresyon
-output/                 Ankara_Etkinlik_Radari_*.pdf, Istanbul_Etkinlik_Radari_*.pdf
+  collect/         ortak indirici + kaynak başına küçük okuyucu
+  data.py          dönem, veri şeması, düzenleme, tekilleştirme
+  stars.py         Yıldızlar geçmişi ve karşılaştırma
+  select.py        kategori ve seçki
+  render.py        sabit ReportLab şablonu
+  gate.py          yayın kapısı
+run_week.py        tek komut
+data/weekly/YYYY-MM-DD/   ankara.json, istanbul.json, scan_log.json, gate_report.json
+data/stars.json    kalıcı geçmiş
+assets/fonts/      Lato
+references/        onaylı örnekler
+tests/
+output/
 ```
 
-Akış: `period → collect(A/B) → normalize → dedupe → gap brief → [AI/insan, isteğe bağlı] → ingest → validate → stars diff → select → render → gate → output`. Her adımın girdisi/çıktısı diskte JSON; herhangi bir adım tek başına yeniden çalıştırılabilir. Kapı geçilmezse PDF `output/`a yazılmaz; hata `data/weekly/.../gate_report.json`'a loglanır (DEVİR "doğrulanmamış çıktı yayınlama").
+Akış: **tara → düzenle ve doğrula → tekilleştir → Yıldızlar'ı karşılaştır → seç → PDF üret → kontrol et → teslim et**
 
-Tasarım notu: DEVİR `scripts/` altında normalize/validate/render öneriyor; test edilebilirlik için mantık `radar/` paketinde, `scripts/` ince CLI olarak kalır. Bu yalnızca dosya yerleşimi önerisidir, tasarım kararı değildir.
+- **İndirici:** robots.txt'e uyar, yavaş istek atar, aynı sayfayı aynı gün yeniden indirmez. Engel veya CAPTCHA görürse durur ve "erişim engeli" yazar.
+- **Kanıt:** Her kayıtta kaynak bağlantısı, kontrol zamanı ve sayfadaki ifade saklanır.
+- **Tekilleştirme:** Aynı şehir + mekân + gün + saat + benzer ad. Emin olunamayan çiftler birleştirilmez, rapora yazılır.
+- **Fiyat:** Aynı seans ve aynı bilet türü karşılaştırılır. Hizmet bedeli bilinmiyorsa "karşılaştırılamadı" kaydı düşülür.
+- **Bozulma uyarısı:** Bir kaynaktan gelen kayıt sayısı önceki haftalara göre sert düşerse kaynak "kısmi erişim" olur.
 
-## 6. Çalışma ortamı seçenekleri (karar gerekli)
+### Yıldızlar
 
-GitHub Actions kullanılmayacağı için zamanlama dışarıda kalır. Bu oturumun bulut kutusu geçicidir ve ağ izin listesi boştur; kalıcı zamanlayıcı olamaz.
+- Platformlardaki ileri tarihli etkinlikler her hafta taranır ve `data/stars.json` dosyasına eklenir.
+- Aday seçimi yazılı kurallarla yapılır: büyük salonlar ve düzenlenebilir bir isim listesi. Listede adı olması konseri olduğu anlamına gelmez.
+- **"Satış açıldı" / "durum değişti":** Aynı resmî sayfanın iki farklı haftadaki tarihli kaydı kanıt sayılır (öneri).
+- **"Bu hafta yeni duyuruldu":** Tarihli resmî duyuru şarttır. Sistemin kaydı ilk kez görmesi tek başına yetmez.
+- Geçmiş bu nedenle Aşama 2'den itibaren, PDF hazır olmadan biriktirilir.
 
-| Seçenek | Artı | Eksi |
+## 6. Nerede çalışacak?
+
+| Seçenek | Artısı | Eksisi |
 |---|---|---|
-| **S1. Kullanıcının kendi bilgisayarı** (cron/launchd/Task Scheduler) | Ek ücret yok; ağ sorunu yok; `probe` gerçek ortamı ölçer; PDF doğrudan yerelde | Cuma 09.00'da makinenin açık olması gerekir; AI adımı (D/E) için yine elle ChatGPT/Claude adımı |
-| **S2. Claude'da zamanlanmış görev** (bulut) | Cihazdan bağımsız; AI adımı aynı yerde | Abonelik kotası tüketir (API ücreti değil ama sıfır değil); ağ izin listesine ~20+ host eklenmeli; ayrı onay gerekir |
-| **S3. Yarı otomatik** (önerilen başlangıç) | Kod her şeyi hazırlar; kullanıcı yalnızca tek komut çalıştırır (cuma sabahı) ve gerekirse boşluk özetini AI'a yapıştırır | Tam otomasyon değil; ama minimum müdahale ilkesine en yakın güvenli başlangıç |
+| **A. Claude'da zamanlanmış görev (önerilen)** | Bilgisayarın açık olması gerekmez; PDF'ler sohbete gelir, telefondan açılır; kullanıcı her hafta bir şey yapmaz | Abonelik kullanım hakkından az miktar harcar; kaynak sitelere ağ izni verilmesi gerekir (ücretli planda ayarlardan) |
+| **B. Kendi bilgisayarı** | Yapay zekâ kullanımı sıfır; ağ ayarı gerekmez | Cuma 09.00'da açık ve internete bağlı olmalı; PDF'i telefona ayrıca göndermek gerekir |
 
-Öneri: **S3 ile başla**, Faz 5 pilotunda ölçülen D/E oranına göre S1 veya S2'ye geç. Ölçülen A/B kapsaması yüksekse AI adımı neredeyse sıfırlanır ve S1 tam otomatik olur. Hiçbir zamanlayıcı onayınız olmadan kurulmaz (DEVİR s.4).
+Öneri: **A**. Görevdeki yapay zekâ yalnızca `run_week.py` komutunu çalıştırır ve iki PDF'i gönderir. Aşama 1'de siteler buluttan engel çıkarırsa **B**'ye geçilir. Program iki yerde de aynıdır.
 
-## 7. Yayın kapısı (gate) — otomatik kontroller
+Geçmişin kaybolmaması için haftalık veri depoya kaydedilir. Zamanlama, kullanıcı onayı olmadan kurulmaz.
 
-DEVİR s.4 maddelerinin kodlanmış hâli. Hepsi geçmeden çıktı yazılmaz:
+## 7. Yayın kapısı
 
-1. İki şehir de doğru dönem aralığında; Yıldızlar dışı tüm kartlar dönem içinde.
-2. Her kartta tarih, saat (veya "Saat teyitsiz"), mekân/ilçe, fiyat (veya "Fiyat —"), doğrudan etkinlik URL'si, kanıt kaydı; URL şehir/tarihle çelişmiyor; ana sayfa/arama/404/genel takvim URL'si reddedilir.
-3. Tekrarsızlık (aynı seans iki kez yok).
-4. ÜCRETSİZ/TÜKENDİ/İPTAL/ERTELENDİ → kanıt alanında kaynak ifadesi şart.
-5. Yıldızlar: kesin tarih+şehir+mekân+resmî URL; "yeni/satış açıldı/değişti" etiketi → önceki kayıt + tarihli kanıt şart; geçmiş yoksa metin otomatik "karşılaştırma yapılamadı".
-6. PDF: açılıyor, A4, ≤3 sayfa, Türkçe karakter seti (İ ı Ş ş Ğ ğ Ç ç Ö ö Ü ü) metin çıkarımında bozulmuyor, URI ek açıklamaları kart sayısıyla eşleşiyor, yazı tipleri gömülü, dosya boyutu eşiği altında.
-7. Taşma/çakışma: sayfa sınırı ve kart sınırı geometrisi render sırasında ölçülür; `pdftoppm` ile sayfa görselleri üretilir.
-8. Referans regresyonu: sabit sahte veriyle üretilen sayfalar, onaylı Kasım sayfalarına yerleşim ölçüleri (bant yüksekliği, sütun/boşluk, punto) ve piksel/yapı farkı eşiğiyle karşılaştırılır. Görsel insan incelemesi pilotta yapılır.
-9. Araştırma notu: tarih, erişim engeli olan kaynaklar, "fiyat/kapasite değişebilir" notu, teyit eksikleri sayfa 3'te mevcut.
+Her şehir ayrı denetlenir. Geçen şehir teslim edilir, geçmeyen için neden kısaca yazılır.
 
-Yapılamayanlar: gerçek iPhone testi otomatik yapılamaz; yapılana dek PDF/rapor "iPhone'da test edildi" demez.
+1. Yıldızlar dışındaki bütün kartlar doğru dönemde ve doğru şehirde.
+2. Her kartta tarih, saat, mekân/ilçe, fiyat ve bağlantı var; eksik bilgi görünür etiketle yazılı.
+3. Bağlantılar açılıyor; ana sayfa, arama sonucu veya hata sayfasına gitmiyor. Genel takvim yalnızca açık notla kabul.
+4. Aynı seans iki kez yok.
+5. Ücretsiz, tükendi, iptal ve ertelendi etiketlerinin kanıtı var.
+6. Yıldızlar'da tarih, şehir, mekân ve resmî bağlantı kesin; değişim notlarının kanıtı var.
+7. PDF açılıyor, A4, en fazla 3 sayfa, yazı tipleri gömülü, Türkçe harfler doğru, tıklanabilir alan sayısı kart sayısına eşit.
+8. Hiçbir yazı karttan veya sayfadan taşmıyor; yerleşim onaylı Kasım örneğiyle uyuşuyor.
+9. Son sayfada araştırma tarihi, erişilemeyen kaynaklar ve fiyat uyarısı var.
 
-## 8. Aşamalı kurulum planı
+## 8. Kurulum aşamaları
 
-Her faz sonunda kullanıcı onayı. Faz numaraları bağımlılık sırasıdır.
+Her aşamanın sonunda kullanıcı onayı alınır.
 
-### Faz 0 — Temel ve ölçüm (ağ gerektirir)
-- Depo iskeleti, `pyproject`/`requirements` (reportlab, pypdf, requests, beautifulsoup4, pyyaml, jsonschema, pytest; hepsi ücretsiz), Lato eklenmesi.
-- `config/sources.yml`: DEVİR s.2'deki Ankara ve İstanbul kaynakları; hiçbir kurumun programı "var sayılmaz".
-- `probe` komutu: her kaynak için robots, HTTP durumu, JSON-LD/sitemap/RSS varlığı, bot koruma işaretleri → sınıf önerisi A–E. **Gerçek çalışma ortamında** çalıştırılır.
-- Kullanıcıdan: `references/` yüklemesi, çalışma ortamı kararı (bölüm 6).
-- Çıkış ölçütü: her kaynağın ölçülmüş sınıfı; kapsama raporu; AI payı tahmini.
+**Aşama 1 — Bağlantı testi.** Küçük bir test programı, seçilen çalışma yerinden bütün kaynakları dener.
+*Biter:* Her kaynağın durumu ölçülmüş, çalışma yeri kesinleşmiş olduğunda.
 
-### Faz 1 — Veri çekirdeği (ağsız, tamamen testli)
-- `period.py`, `schema.py`, `normalize.py`, `dedupe.py`, `stars.py`, `select.py`, `gate.py` (veri kuralları).
-- Birim testleri: dönem hesabı (4 Aralık → 5–11 Aralık örneği, cuma dışı, özel dönem), TSİ/DST, tekilleştirme, durum kanıtı kuralları, Yıldızlar diff (geçmiş yok / yeni / satış açıldı / durum değişti).
-- Çıkış ölçütü: sahte veriyle uçtan uca JSON → doğrulanmış JSON.
+**Aşama 2 — Veri.** Önce Biletix, Bubilet, Biletinial ve Passo; sonra Zorlu PSM, kultur.istanbul ve erişilebilen diğer kurumlar. Doğrulama, tekilleştirme ve Yıldızlar geçmişi.
+*Biter:* İki şehrin gerçek haftalık listesi çıktığında ve şehir başına rastgele 20 kayıt kaynağıyla birebir uyuştuğunda.
 
-### Faz 2 — PDF şablonu (referanslara bağlı)
-- ReportLab sabit şablon, üç sayfa, her iki şehir kimliği. İstanbul renkleri referans PDF'den örneklenir (uydurma yok).
-- Sahte veriyle üretim; akıllı satır kırma; taşma ölçümü; Kasım referanslarına regresyon.
-- Çıkış ölçütü: Kasım sayfalarıyla yan yana karşılaştırma; **kullanıcı görsel onayı ile şablon kilitlenir**.
+**Aşama 3 — PDF şablonu.** Referans dosyaları gelmeden başlamaz; Aşama 2 ile paralel yürüyebilir.
+*Biter:* Kullanıcı, Kasım örnekleriyle yan yana karşılaştırmayı onaylayıp tasarımı kilitlediğinde.
 
-### Faz 3 — Toplayıcılar (A/B)
-- Faz 0'da A/B çıkan kaynaklar için önce genel toplayıcılar (JSON-LD, sitemap, RSS), sonra kaynağa özel olanlar; her biri kayıtlı HTML örnekleriyle (fixture) testli, canlı ağ testleri ayrı işaretli.
-- Her hafta `scan_log.json`: tarandı / sonuç yok / erişim engeli / kısmi.
-- Çıkış ölçütü: A/B kaynaklarının kapsama yüzdesi ve hafta başına kanıtlı aday sayısı raporu.
+**Aşama 4 — İki haftalık gerçek deneme.** İlk hafta kapsam ve görünüm, ikinci hafta Yıldızlar karşılaştırması sınanır. 5–11 Aralık sorunları kabul testidir: genel takvime giden kart, eksik fiyat karşılaştırması, yıldızlarla dolan 3. sayfa, Kasım tasarımından sapma, yarım kalan üretim. Kullanıcı PDF'leri iPhone'da açar.
+*Biter:* İki hafta da kapıdan geçtiğinde ve kullanıcı onayladığında. Boş kalan alanlar için yapay zekâ adımı gerekip gerekmediğine burada, gerçek sayılarla karar verilir.
 
-### Faz 4 — Boşluk özeti ve AI içe aktarma
-- `gapbrief`: kodun dolduramadığı kaynaklar/kategoriler/Yıldızlar için kısa, sabit şablonlu görev metni + beklenen JSON şeması.
-- `ingest`: AI/insan çıktısını şema + kanıt kuralıyla doğrular; kanıtsız kayıtları reddeder.
-- Çıkış ölçütü: yapıştır-ve-doğrula döngüsü; AI payı tek oturumla sınırlı.
-
-### Faz 5 — Gerçek pilot ve kabul
-- Gerçek veriyle iki şehir PDF'i (ör. 12–18 Aralık dönemi; ilk gerçek cuma 11 Aralık). Yayın kapısı tüm maddeleri geçmeli.
-- Kabul testleri 5–11 Aralık sorunlarından türetilir: genel takvime/ikincil kaynağa bağlı kart yok; fiyat karşılaştırması durumu açık; önceki hafta Yıldızlar yokken dürüst ifade; Yıldızlar sayfa 3'ün alt yarısında, tek başına sayfa değil; Sayfa 1–2 Kasım yerleşimine uygun; ilk üretimde tüm dosyalar tamamlanıyor.
-- Kullanıcı iPhone'da açıp doğrular (otomatik yapılamaz).
-- Çıkış ölçütü: iki şehir PDF + kapı raporu + kullanıcı onayı. **Bu aşama bitmeden "tamamlandı" denmez.**
-
-### Faz 6 — Zamanlama (yalnızca onayla)
-- Seçilen ortama (S1/S2) göre tek komut `run_week` ve zamanlama; Actions yok.
+**Aşama 5 — Zamanlama.** Onayla birlikte her cuma 09.00.
+*Biter:* İlk otomatik teslim sorunsuz geldiğinde. Bundan önce "tamamlandı" denmez.
 
 ## 9. Riskler
 
-| Risk | Etki | Önlem |
-|---|---|---|
-| Büyük bilet platformları (Biletix/Passo/Mobilet vb.) otomatik erişime kapalı olabilir | Fiyat/satış kanıtı zorlaşır | Erişilemeyen kaynak "erişim engeli" yazılır; engel aşılmaz; resmî mekân sayfası + insan/AI adımı |
-| Site yapısı değişir, toplayıcı kırılır | Kapsama düşer | Fixture testleri, kaynak başına sağlık metriği, `scan_log` uyarısı |
-| Referanslar gelmeden şablon | Yanlış tasarım | Faz 2 referans gelene dek başlamaz |
-| Tam otomasyon beklentisi vs. D/E kaynakları | Minimum müdahale hedefi sınırlı | Faz 0 ölçümü ve S3 ile dürüst başlangıç |
-| Yıldızlar'da yanlış "yeni" iddiası | Güven kaybı | Yalnız snapshot diff + tarihli resmî kanıt |
-| Robots/ToS ihlali | Hukuki/itibar | robots'a uyum, düşük hız, önbellek, kaynak başına ToS notu |
+| Risk | Önlem |
+|---|---|
+| Platformlar otomatik programı engelleyebilir; ölçüm programla değil tarayıcıyla yapıldı | Aşama 1 bunun için ilk sırada. Engel aşılmaz, kaynak "erişim engeli" olur |
+| robots.txt izni, kullanım koşullarının izni demek değildir. Koşulların tam metni okunmadı; Biletix ticari kullanımı kısıtladığını belirtiyor | Aşama 1'de her platformun koşulları okunur; otomatik erişimi yasaklayan çıkarılır. PDF kişisel kullanım içindir; herkese açık dağıtım ayrıca değerlendirilir |
+| Site tasarımı değişir, okuyucu bozulur | Kayıtlı örnek sayfalarla test ve kayıt sayısı düşüş uyarısı |
+| Küçük mekânlar ve ücretsiz etkinlikler platformlarda az görünür | Belediye ve müze kaynakları; kalan boşluk Aşama 4'te ölçülür |
+| Yıl geçişinde tarih hatası (26 Aralık 2026 – 1 Ocak 2027) | Özel test |
 
-## 10. Onay için kararlar
+## 10. Kullanıcıdan beklenenler
 
-1. **Çalışma ortamı**: S3 ile başlayıp pilot sonrası S1/S2 mi? (öneri) Yoksa doğrudan S1 mi?
-2. **`references/` yüklemesi** ve Lato dosyaları — Faz 2 ve İstanbul renkleri buna bağlı.
-3. **Faz 0 probunun** gerçek ortamda (kendi bilgisayarınızda) çalıştırılması; bulut oturumunda yapılacaksa yalnızca prob için sınırlı host izni.
-4. `radar/` paket yerleşimi (bölüm 5 notu).
+1. Planın onayı.
+2. Çalışma yeri seçimi: **A** (önerilen) veya **B**.
+3. Beş referans dosyası: Ankara ve İstanbul 3–9 Kasım PDF'leri, 6 Kasım DOCX, 5–11 Aralık iki PDF. Aşama 1 ve 2 bunlar olmadan başlayabilir.
