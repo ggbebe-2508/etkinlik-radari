@@ -25,8 +25,9 @@ Son kontrol: 18 Aralık 2026 · Bu belge `docs/PLAN.md` bölüm 3'ün ayrıntıl
 
 | Kaynak | Adres | İçerik | Durum | Not |
 |---|---|---|---|---|
-| Biletix | biletix.com | Konser, sahne, aile | **Hazır** | Site haritasındaki bağlantıda tür, tarih ve şehir var |
-| Bubilet | bubilet.com.tr | Konser, tiyatro, stand-up | **Hazır** | `/_next/` ve `/arama` yasak |
+| Biletix | biletix.com | Konser, sahne, aile | **Kullanılmayacak** | Koşulları yazılı izin olmadan robotla taramayı yasaklıyor (18.12.2026). Etkinlikleri konserbilet.com üzerinden görülür |
+| Bubilet | bubilet.com.tr | Konser, tiyatro, stand-up | **Kullanılmayacak** | Koşulları yazılı izin olmadan robotla taramayı ve iç sayfa bağlantısını yasaklıyor (18.12.2026) |
+| konserbilet | konserbilet.com | Konser, parti, çocuk; gün gün şehir takvimi | **İzin alınacak** | robots.txt ve llms.txt takvim sayfalarının okunmasına açık, koşulları otomatik toplama için önceden izin istiyor. Elle okundu; haftalık otomasyondan önce info@konserbilet.com adresinden izin alınır |
 | Biletinial | biletinial.com | Tiyatro, devlet sahneleri, CSO Ada | **Hazır** | Şehir ve tür listesi var |
 | bugece.co | bugece.co | Parti, elektronik müzik | **Hazır** | Herkese açık resmî veri servisi var: ad, saat, mekân, fiyat |
 | Passo | passo.com.tr | Konser, festival, Zorlu PSM | **Açık** | Güncel site haritası; Yıldızlar için güçlü |
@@ -149,7 +150,7 @@ Bu siteler arama sonuçlarıyla bulundu; erişim ve robots.txt kontrolü Aşama 
 
 Her site için ayrı küçük bir okuyucu yazılır. Hepsini birden eklemek sistemi kırılgan yapar, bu yüzden sırayla gidilir.
 
-1. **İlk sürüm (11 kaynak):** Biletix, Bubilet, Biletinial, Passo, bugece.co, GoTürkiye, CSO Ada, Çankaya, Zorlu PSM, Akbank Sanat, kultur.istanbul.
+1. **İlk sürüm:** konserbilet (izin alınırsa), Biletinial, Passo, bugece.co, GoTürkiye, CSO Ada, Çankaya, Zorlu PSM, Akbank Sanat, kultur.istanbul.
 2. **İkinci grup:** Devlet Tiyatroları, Devlet Opera ve Balesi, ABB, Yenimahalle, Şehir Tiyatroları, CRR, AKM, Üsküdar, Beşiktaş, Jolly Joker, IF, müzeler.
 3. **Üçüncü grup:** Kalan "Açık" kaynaklar.
 4. **Sorunlu** kaynaklar Aşama 2'de bir kez daha denenir. Açılmayan kaynak PDF'in araştırma notunda belirtilir.

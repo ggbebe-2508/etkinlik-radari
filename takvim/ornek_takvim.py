@@ -83,6 +83,8 @@ ISTANBUL = f"""
 """
 IM = "https://www.istanbulmodern.org/sergi/"
 SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıcı), fiyat, bağlantı, yıldız mı)
+    ("ankara", "Kuzey Masalı Kış Festivali", "Congresium", "", "2026-12-27", "₺650+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
+    ("ankara", "Wonderluma Yılbaşı Köyü", "Cepa AVM", "", "2027-01-03", "₺400+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
     ("ankara", "Inside Out", "CerModern", "", "2026-12-20", "", "https://www.cermodern.org/sinasi-bozatli-inside-out", 0),
     ("ankara", "CerModern Yılbaşı Pazarı", "CerModern", "2026-12-24", "2026-12-29", "", V.CM + "cermodern-yilbasi-pazari", 0),
     ("ankara", "Okan Koparan: Bir Kıyı Gezintisi", "Fikret Otyam SM", "", "2026-12-25", "Ücretsiz", V.CK + "okan-koparan-bir-kiyi-gezintisi", 0),
@@ -94,6 +96,14 @@ SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıc
     ("ankara", "Bir Şehir Kurmak: Ankara 1923–1933", "Çağdaş Sanatlar Merkezi", "", "2027-02-28", "", V.SERGI[3]["url"], 0),
     ("ankara", "Petrikor", "Müze Evliyagil", "", "2027-07-11", "", "https://www.muzeevliyagil.com/", 0),
     ("ankara", "Başyapıtlar", "Ankara Resim ve Heykel Müzesi", "", "", "", "https://arhm.ktb.gov.tr/Exhibitions/Detail/4014/-basyapitlar-sergisi", 1),
+    ("istanbul", "Galataport Yılbaşı Pazarı", "Saat Kulesi Meydanı", "2026-11-30", "2027-01-03", "Ücretsiz", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Zorlu Yılbaşı Festivali", "Zorlu Center Meydan", "", "2026-12-31", "", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Tersane İstanbul Winter Town", "Tersane İstanbul, Haliç", "", "2027-01-10", "", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Fişekhane Winter Fair", "Fişekhane", "", "2026-12-31", "", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Kanyon Yılbaşı Hediye Pazarı", "Kanyon", "", "2026-12-28", "", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Vadistanbul Winter Wonder", "Vadistanbul", "", "2027-01-03", "", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Forum İstanbul Yılbaşı Köyü", "Forum İstanbul", "", "2026-12-31", "Ücretsiz", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
+    ("istanbul", "Winter Village (pazartesi kapalı)", "Gate Event Park, Eyüpsultan", "", "2026-12-30", "Ücretsiz", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
     ("istanbul", "Yoko Ono: İçses ve İçyapı", "Sakıp Sabancı Müzesi", "", "2026-12-27", "", "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/sergi/78", 1),
     ("istanbul", "Akıl Karı Değil", "Elgiz Müzesi", "", "2027-01-16", "", "https://www.elgizmuseum.org/sergiler", 0),
     ("istanbul", "Frank Bowling: Yaratım ve Yıkım", "Pera Müzesi", "", "2027-01-31", "", "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323", 1),
@@ -148,16 +158,58 @@ def satirlar(dosya):
         return [ln.rstrip("\n").split("|") for ln in f if ln.strip() and not ln.startswith("#")]
 
 
-out, suren, var = [], [], set()
+out, suren = [], []
+
+
+DOLGU = set("ve ile the a an of konseri konser canli akustik senfoni ozel feat ft live cocuk symphonity istanbul ankara and & yeni yil yilbasi gecesi gunu vizyona giriyor".split())
+kok = lambda s: {w for w in slug(re.sub(r"\(.*?\)", "", s)).split("-") if w and w not in DOLGU}
+GENEL = {"pop", "dj", "party", "partisi", "parti", "candle", "melodic", "christmas", "90lar", "2000ler", "new", "night"}
+
+
+def ayni_yer(a, b):
+    a, b = slug(a).replace("anakara", ""), slug(b)
+    return a.startswith(b) or b.startswith(a)
+
+
+def ayni(e, saat, ad, yer):
+    """Aynı gün ve şehirdeki iki kayıt aynı etkinlik mi: adlar örtüşür ve salon uyuşur."""
+    A, B = kok(e["ad"]), kok(ad)
+    belirsiz = belirsiz_yer(e["yer"]) or belirsiz_yer(yer) or yer == "İstanbul"
+    salon = ayni_yer(e["yer"], yer)
+    if e["saat"] and saat and abs(int(e["saat"][:2]) - int(saat[:2])) > 1:
+        return False
+    if not A or not B:
+        return slug(e["ad"]) == slug(ad) and salon
+    if A == B and not A & GENEL:  # aynı saatte aynı sanatçı iki salonda olamaz: salon adı farklı yazılmış
+        return salon or belirsiz or e["saat"] == saat
+    if A <= B or B <= A:
+        return salon or belirsiz
+    return salon and len(A & B) >= 2 and not A & B & GENEL and (e["saat"] == saat or not e["saat"])
+
+
+belirsiz_yer = lambda y: "Birden fazla" in y or "bağlantıda" in y
+AYNO = {a: f"{i + 1:02d}" for i, a in enumerate("ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik".split())}
+gunde, birlesen = {}, []
 
 
 def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url, yildiz=False):
-    a = (sehir, tarih, slug(ad)[:8])
-    if a in var:  # aynı gün aynı etkinlik: ilk gelen (saati bilinen) kayıt kalır
-        return
-    var.add(a)
-    y = yildiz or ad == "Baba" or (tur == "s" and ad.startswith(tuple(IZLENEN))) or (tur == "k" and bool(BUYUK.match(yer)))
-    out.append(dict(sehir=sehir, tarih=tarih, saat=saat or "", tur=tur, ad=ad, yer=yer, fiyat=fiyat or "", url=url, **({"yildiz": 1} if y else {})))
+    if "bubilet.com.tr" in url:  # Bubilet iç sayfa bağlantısı için yazılı izin istiyor
+        url = f"https://konserbilet.com/takvim/{list(AYNO)[int(tarih[5:7]) - 1]}-{tarih[:4]}/{sehir}#gun-{int(tarih[8:])}" if tur == "k" else V.BN + "tiyatro/" + ("ankara" if sehir == "ankara" else "istanbul-avrupa")
+    for e in gunde.setdefault((sehir, tarih), []):
+        if ayni(e, saat, ad, yer):  # ilk gelen kalır, eksik saat ve fiyat tamamlanır
+            if not e["saat"] and saat:
+                e["saat"] = saat
+            if not e["fiyat"] and fiyat:
+                e["fiyat"] = fiyat
+            if belirsiz_yer(e["yer"]) and not belirsiz_yer(yer):
+                e["yer"] = yer
+            if slug(e["ad"]) != slug(ad):
+                birlesen.append(f"{tarih} {e['ad']} @{e['yer']} {e['saat']} <= {ad} @{yer} {saat}")
+            return
+    y = yildiz or ad == "Baba" or (tur == "s" and ad.startswith(tuple(IZLENEN))) or (tur == "k" and bool(BUYUK.match(yer)) and not kok(ad) & GENEL)
+    kayit = dict(sehir=sehir, tarih=tarih, saat=saat or "", tur=tur, ad=ad, yer=yer, fiyat=fiyat or "", url=url, **({"yildiz": 1} if y else {}))
+    gunde[(sehir, tarih)].append(kayit)
+    out.append(kayit)
 
 
 def surer(sehir, tur, ad, yer, son, fiyat, url, bas, bit, yildiz=False):
@@ -193,6 +245,16 @@ for sehir, dosya in (("ankara", "sahne_ankara.txt"), ("istanbul", "sahne_istanbu
         else:
             for g in gunler.split():
                 ekle(sehir, yil(g), saat, "s", ad, yer, lira(fiyat), url)
+for sehir in ("ankara", "istanbul"):  # gün gün tam listeler
+    with open(os.path.join(BURADA, f"gunluk_{sehir}.txt"), encoding="utf-8") as f:
+        for ln in f.read().splitlines():
+            if ln.startswith("@"):
+                sayfa = ln[1:]; a, y_ = sayfa.split("-"); ay = f"{y_}-{AYNO[a]}"
+            elif re.fullmatch(r"#\d+", ln):
+                gun = int(ln[1:])
+            elif ln and not ln.startswith("#"):
+                saat, ad, yer, fiyat, tur, url = (ln.split("|") + [""] * 3)[:6]
+                ekle(sehir, f"{ay}-{gun:02d}", saat, tur or "k", ad, yer, "Ücretsiz" if fiyat == "0" else lira(fiyat), url or f"https://konserbilet.com/takvim/{sayfa}/{sehir}#gun-{gun}")
 for t, ad, y in FILM:
     for sehir in ("ankara", "istanbul"):
         ekle(sehir, t, "", "f", ad + " vizyona giriyor", "Sinemalarda", "", "https://www.paribucineverse.com/gelecek-filmler" if t < "2027-02" else "https://boxofficeturkiye.com/takvim/2027/subat", bool(y))
@@ -211,5 +273,7 @@ with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")
 from collections import Counter
 for s in ("ankara", "istanbul"):
-    print(s, "gün kaydı", dict(Counter(x["tarih"][:7] for x in out if x["sehir"] == s)), "| yıldız", sum("yildiz" in x for x in out + suren if x["sehir"] == s), "| süren", Counter(x["tur"] for x in suren if x["sehir"] == s))
+    print(s, "toplam", sum(x['sehir'] == s for x in out), "gün kaydı", dict(Counter(x["tarih"][:7] for x in out if x["sehir"] == s)), "| yıldız", sum("yildiz" in x for x in out + suren if x["sehir"] == s), "| süren", Counter(x["tur"] for x in suren if x["sehir"] == s))
 assert all(x["url"].startswith("https://") for x in out + suren)
+if "--ayrinti" in sys.argv:
+    print("\n".join(birlesen))

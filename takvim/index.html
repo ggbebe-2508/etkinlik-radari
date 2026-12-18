@@ -80,6 +80,7 @@ header h1{font-size:19px;color:var(--altin)}
 #pano em.yok{font-weight:400;color:var(--gri)}
 #pano small{grid-column:2/4;font-size:15px;color:var(--gri)}
 #pano .y{color:#B27A17;font-size:18px;margin-left:5px}
+.hepsi{margin:0 8px 10px;min-height:44px;padding:0 10px;border-radius:22px;font-weight:700;color:var(--ana)}.hepsi:hover{background:var(--soluk)}
 #pano summary,#ay summary{cursor:pointer;list-style:none;display:flex;align-items:center}
 #pano summary::-webkit-details-marker,#ay summary::-webkit-details-marker{display:none}
 #pano summary{gap:9px;min-height:48px;padding:0 20px 0 18px;border-top:1px solid #ddd5db;font-weight:700;font-size:16px;color:var(--ana)}
@@ -156,7 +157,7 @@ const uzun=t=>{const[y,m,g]=t.split('-').map(Number);return`${g} ${AY[m-1]}, ${G
 const nokta=t=>{const n=el('span','n');n.dataset.t=t;return n};
 
 function koltuk(yanan){const W=460,H=190,y=[];for(let r=44;r<=212;r+=17){const n=Math.floor(2.65*r/13);for(let i=0;i<=n;i++){const a=14+152*i/n;if(Math.min(Math.abs(a-62),Math.abs(a-118))*Math.PI/180*r<8)continue;y.push([235+r*Math.cos(a*Math.PI/180),H+4-r*Math.sin(a*Math.PI/180)])}}
- const s=new Set();let x=7;while(s.size<Math.min(yanan,y.length)){x=(x*1103515245+12345)%2147483648;s.add(x%y.length)}
+ const s=new Set();let x=7;for(let i=Math.min(yanan,Math.floor(y.length*.85));i>0;i--){x=(x*1103515+12345)%2147483648;let k=x%y.length;while(s.has(k))k=(k+1)%y.length;s.add(k)}
  $('koltuk').setAttribute('viewBox',`0 0 ${W} ${H}`);$('koltuk').setAttribute('preserveAspectRatio','xMaxYMax meet');
  $('koltuk').innerHTML=y.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${s.has(i)?4.2:3.4}" fill="var(${s.has(i)?'--altin':'--kutu2'})"/>`).join('')}
 
@@ -168,7 +169,7 @@ function pano(t,dugme,sz=''){const G=gunun(t),S=surenler(t),p=$('pano'),gec=e=>!
   const alt=e.bas?(e.tur==='f'?'Vizyonda, seanslar bağlantıda':`${e.son}, ${e.yer}`):(/vizyona/.test(e.ad)?'':(e.saat||'Saat teyitsiz')+', ')+e.yer;
   a.append(nokta(e.tur),s,el('em',e.fiyat?'':'yok',e.fiyat||'Fiyat —'),el('small','',alt));li.append(a);u.append(li)}yer.append(u)};
  const g=sz==='z'?[]:G.filter(gec),s=sz==='z'?S:S.filter(gec);
- if(g.length)dok(g);else p.append(el('p','',s.length?'Bu güne özel etkinlik yok, sürenler aşağıda.':'Bu gün için kayıtlı etkinlik yok.'));
+ if(g.length){dok(g.slice(0,12));if(g.length>12){const u=p.lastChild,d=el('button','hepsi',`${g.length-12} etkinlik daha göster`);d.onclick=e=>{e.stopPropagation();sabit=true;const y=el('div');dok(g.slice(12),y);u.append(...y.firstChild.children);d.remove();yerles(dugme)};p.append(d)}}else p.append(el('p','',s.length?'Bu güne özel etkinlik yok, sürenler aşağıda.':'Bu gün için kayıtlı etkinlik yok.'));
  // Sürenler kapalı gelir; yalnızca başlığına ya da üstteki düğmelere basınca açılır
  if(s.length){const d=el('details'),b=el('summary');b.append(cizgi(),`Ay boyunca sürenler (${s.length})`,el('span','ok'));d.append(b);dok(s,d);d.open=!!sz;d.ontoggle=()=>yerles(dugme);p.append(d)}
  const yeni=p.hidden;p.hidden=false;document.querySelectorAll('.gun.acik').forEach(x=>x.classList.remove('acik'));dugme?.classList.add('acik');yerles(dugme);
@@ -220,7 +221,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#izgara',[...veri,...suren
 document.documentElement.dataset.sehir=sehir;koltuk(0);
 fetch('etkinlikler.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(L=>{const m=L[0];tumAy=m.aylar;veriAyi=m.guncelleme.slice(0,7);veri=L.slice(1).filter(e=>e.tarih);suren=L.slice(1).filter(e=>!e.tarih);
  ay=bugun.slice(0,7);
- $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Bilgiler liste sayfalarından alındı, tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. “Çeşitli günler” yazan oyunlar her gün oynamaz.`;ciz()})
+ $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Konser bilgilerinin çoğu konserbilet.com’un günlük listelerinden, oyunlar ve filmler Biletinial’dan alındı; her kayıt kaynağına bağlanır. Bilgiler tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. “Çeşitli günler” yazan oyunlar her gün oynamaz.`;ciz()})
  .catch(()=>{$('bos').hidden=false;$('bos').textContent='Etkinlikler yüklenemedi. Sayfayı yenile.'});
 }
 </script></body></html>

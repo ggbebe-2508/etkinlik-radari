@@ -67,8 +67,8 @@ A|2027-04-23|21.00|Emre Aydın|con|900|b|
 A|2027-04-24|22.00|Kaan Tangöze|sox|750|b|@
 A|2027-04-28|21.00|Yıldız Tilbe|con|2000|u|yildiz-tilbe-konseri
 A|2027-04-29|21.00|Derya Bedavacı|con|1250|u|derya-bedavaci-konseri
-A|2027-05-04||Morpheus|ank||b|https://saatolog.com.tr/kultur-sanat/2027-konser-takvimi/
-A|2027-05-11||Antimatter|iff|1000|b|https://eventpal.co/blog/yabanci-konserler-2027
+A|2027-05-04||Morpheus|sol||b|https://saatolog.com.tr/kultur-sanat/2027-konser-takvimi/
+A|2027-05-11||Antimatter|sol|1000|b|https://eventpal.co/blog/yabanci-konserler-2027
 A|2027-05-28|21.00|Nevermore|mil|2000|b|https://eventpal.co/blog/yabanci-konserler-2027
 A|2027-06-16|21.30|Beirut|cer|1850|b|https://eventpal.co/ankara/etkinlikler/beirut--w8scyZ5g|*
 I|2026-12-19|21.00|Ebru Gündeş|vwa|990|b|ebru-gundes-beraber-soyluyoruz
@@ -100,7 +100,7 @@ I|2027-01-11|20.30|Fatih Erkoç|ckm|1716|b|
 I|2027-01-12|20.00|Kayahan: Şarkılarla Yazılan Bir Hayat|tto||i|
 I|2027-01-12|21.00|Emre Altuğ: Bir Pop Masalı|ztk|999|p|
 I|2027-01-13|21.00|Levent Yüksel|ztk|1269|p|
-I|2027-01-15||Crush|vwa|2750|u|https://www.bubilet.com.tr/en/istanbul/event/crush-
+I|2027-01-15||Crush|vwa|2750|u|https://konserbilet.com/takvim/ocak-2027/istanbul#gun-15
 I|2027-01-15|20.00|İstanbul Devlet Senfoni: Tutku ve Güç|tto||i|istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-tutku-ve-guc
 I|2027-01-15|21.00|Sagopa Kajmer|jja2|2000|u|@
 I|2027-01-15|21.00|Hakan Altun|ulk|1602|b|
@@ -124,16 +124,16 @@ I|2027-01-27|20.30|Estrella Morente|iss|631|b|
 I|2027-01-29|21.00|Emre Aydın: 20. Yıl|vwa|2000|u|emre-aydin-20-yil-ozel-konseri
 I|2027-01-29||Hadise|zor||u|https://www.konserebilet.com/konserler/hadise-2027-01-29-istanbul-zorlu-psm
 I|2027-01-30||Gülşen|zor|1350|u|https://www.konserebilet.com/konserler/gulsen-2027-01-30-istanbul-zorlu-psm
-I|2027-01-30|21.00|Semicenk|ikm|1500|u|https://www.bubilet.com.tr/en/istanbul/event/semicenk--konseri-|*
+I|2027-01-30|21.00|Semicenk|ikm|1500|u|https://konserbilet.com/takvim/ocak-2027/istanbul#gun-30|*
 I|2027-02-01|21.00|Serdar Ortaç|ztk||u|https://www.konserebilet.com/konserler/serdar-ortac-2027-02-01-istanbul-turkcell-sahnesi
-I|2027-02-02||Ajda Pekkan|ztk|1680|u|https://www.bubilet.com.tr/en/istanbul/event/ajda-pekkan
+I|2027-02-02||Ajda Pekkan|ztk|1680|u|https://konserbilet.com/takvim/subat-2027/istanbul#gun-2
 I|2027-02-03|20.30|Ekaterina Shelehova|zpl|1895|b|
 I|2027-02-03||Hande Bizi Sezen’e Götür|ztk||u|https://www.konserebilet.com/konserler/hande-bizi-sezen-e-gotur-2027-02-03-istanbul-turkcell-sahnesi
-I|2027-02-03|21.00|AURA|vwa|1680|u|https://www.bubilet.com.tr/en/istanbul/event/aura
-I|2027-02-04|21.00|Hakan Altun|ztk|1568|u|https://www.bubilet.com.tr/en/istanbul/event/hakan-altun
+I|2027-02-03|21.00|AURA|vwa|1680|u|https://konserbilet.com/takvim/subat-2027/istanbul#gun-3
+I|2027-02-04|21.00|Hakan Altun|ztk|1568|u|https://konserbilet.com/takvim/subat-2027/istanbul#gun-4
 I|2027-02-06|21.30|Clap Your Hands Say Yeah|zst|900|p|@
-I|2027-02-07|20.30|Buray|ztk||u|https://www.bubilet.com.tr/mekan/zorlu-psm-turkcell-sahnesi
-I|2027-02-08|20.30|Jekyll & Hyde|ztk||u|https://www.bubilet.com.tr/mekan/zorlu-psm-turkcell-sahnesi|s
+I|2027-02-07|20.30|Buray|ztk||u|https://konserbilet.com/takvim/subat-2027/istanbul#gun-7
+I|2027-02-08|20.30|Jekyll & Hyde|ztk||u|https://konserbilet.com/takvim/subat-2027/istanbul#gun-8|s
 I|2027-02-13|21.30|Black Veil Brides|jjr|2230|b|
 I|2027-02-13|21.00|Fatih Erkoç ve Kerem Görsev Jazz Project|ztk||u|https://www.konserebilet.com/konserler/fatih-erkoc-kerem-gorsev-jazz-project-2027-02-13-istanbul-turkcell-sahnesi
 I|2027-02-14|21.00|Emir Can İğrek|bgm|1800|u|emir-can-igrek-konseri
@@ -156,7 +156,7 @@ I|2027-03-21|20.00|The Music Critic: John Malkovich|lkk|4600|b|@|*
 I|2027-03-21|21.00|Naïka|vwa|2250|b|
 I|2027-03-26|21.00|Ayta Sözeri|jka|1140|b|
 I|2027-03-26|21.00|Büşra Kayıkçı|zpl|1250|p|
-I|2027-03-27|21.00|Mert Demir|vwa||u|https://www.bubilet.com.tr/en/istanbul/event/pozitif-yerli-yerinde-mert-demir
+I|2027-03-27|21.00|Mert Demir|vwa||u|https://konserbilet.com/takvim/mart-2027/istanbul#gun-27
 I|2027-04-02|20.30|Youn Sun Nah Quartet|iss|631|b|
 I|2027-04-02|21.00|Simge Sağın|bsh|1200|b|
 I|2027-04-03|21.00|Gökhan Özen|bsh|1200|b|
@@ -183,14 +183,14 @@ I|2027-06-12||Slowdive|kcp||b|https://www.ticketle.com.tr/istanbul
 I|2027-06-18|22.00|Beirut|par2|2500|b|https://eventpal.co/istanbul/etkinlikler/modundayiz-sunar-blind-fest-beirut--QNGwHRQV
 I|2027-06-19||CAKE|ztk||b|https://www.ticketle.com.tr/istanbul
 I|2027-06-29|21.00|Bruce Dickinson|par2|1900|b|https://eventpal.co/istanbul/etkinlikler/bruce-dickinson--ND2iKOCy
-I|2027-06-30|21.00|Hermanos Gutiérrez|par2|2500|b|https://www.bubilet.com.tr/en/istanbul/event/hermanos-gutierrez-konseri
+I|2027-06-30|21.00|Hermanos Gutiérrez|par2|2500|b|https://konserbilet.com/takvim/haziran-2027/istanbul#gun-30
 I|2027-07-09|21.00|Billy Idol|par2|2500|b|https://onedio.com/haber/judas-priest-ten-mika-ya-2027-de-turkiye-de-sahne-alacak-13-yabanci-isim-ve-bilet-fiyatlari-1401544
 I|2027-07-13|21.30|5 Seconds of Summer|kcp|2550|b|https://onedio.com/haber/judas-priest-ten-mika-ya-2027-de-turkiye-de-sahne-alacak-13-yabanci-isim-ve-bilet-fiyatlari-1401544
 I|2027-07-17|21.30|Judas Priest|kcp|3750|b|https://onedio.com/haber/judas-priest-ten-mika-ya-2027-de-turkiye-de-sahne-alacak-13-yabanci-isim-ve-bilet-fiyatlari-1401544
 I|2027-07-21|21.30|The Neighbourhood|ata|3400|b|https://eventpal.co/istanbul/etkinlikler/the-neighbourhood--B8EXPt2a
 I|2027-07-22|21.00|Slash ft. Myles Kennedy|par2|3520|b|https://eventpal.co/istanbul/etkinlikler/slash-featuring-myles-kennedy-and-the-conspirators--E9TIoO5r
 I|2027-07-31|21.00|Manowar|kcp|2785|b|https://eventpal.co/istanbul/etkinlikler/manowar--QglWXnvl
-I|2027-08-11|21.30|Joji: Solaris Tour|kcp|4450|b|https://www.bubilet.com.tr/en/istanbul/event/joji
-I|2027-08-14|18.00|Bebe Rexha|par2||b|https://www.bubilet.com.tr/en/istanbul/event/pozitif-vibrations-bebe-rexha
+I|2027-08-11|21.30|Joji: Solaris Tour|kcp|4450|b|https://onedio.com/haber/judas-priest-ten-mika-ya-2027-de-turkiye-de-sahne-alacak-13-yabanci-isim-ve-bilet-fiyatlari-1401544
+I|2027-08-14|18.00|Bebe Rexha|par2||b|https://konserbilet.com/takvim/agustos-2027/istanbul
 I|2027-09-12|21.30|Agalloch|ifb|1475|b|https://eventpal.co/istanbul/etkinlikler/agalloch--DLZm0nqq
-I|2027-11-03|20.00|Dream Theater|vwa|5500|b|https://www.bubilet.com.tr/en/istanbul/event/dream-theater
+I|2027-11-03|20.00|Dream Theater|vwa|5500|b|https://eventpal.co/blog/yabanci-konserler-2027
