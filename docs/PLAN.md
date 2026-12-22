@@ -78,8 +78,8 @@ Kurulumu durduran eksik dosya yok. Kasım PDF'leri ve 6 Kasım Word dosyası gel
 
 | Kaynak | robots.txt | Görülen | Sonuç |
 |---|---|---|---|
-| **Biletix** | Etkinlik sayfaları serbest | Güncel site haritası var; bağlantıda tür, ad, tarih ve şehir yazıyor. Örnek sayfada tarih, saat, mekân, başlangıç fiyatı ve satış durumu tarayıcısız okundu | Kodla toplanabilir, **ana kaynak** |
-| **Bubilet** | Etkinlik sayfaları serbest; `/_next/` ve `/arama` yasak | Site haritasında şehir var. Örnek sayfada tarih, saat, mekân, fiyat ve stok bilgisi tarayıcısız okundu | Kodla toplanabilir, **ana kaynak** |
+| **Biletix** | Etkinlik sayfaları serbest | Güncel site haritası var; bağlantıda tür, ad, tarih ve şehir yazıyor. Örnek sayfada tarih, saat, mekân, başlangıç fiyatı ve satış durumu tarayıcısız okundu | **Kullanılmayacak**: koşulları yazılı izin olmadan otomatik erişimi yasaklıyor (bkz. KARARLAR.md) |
+| **Bubilet** | Etkinlik sayfaları serbest; `/_next/` ve `/arama` yasak | Site haritasında şehir var. Örnek sayfada tarih, saat, mekân, fiyat ve stok bilgisi tarayıcısız okundu | **Kullanılmayacak**: koşulları yazılı izin olmadan otomatik erişimi yasaklıyor (bkz. KARARLAR.md) |
 | **Biletinial** | Serbest (giriş ve `/kino/` hariç) | Ankara tiyatro listesinde ad, mekân, tarih ve başlangıç fiyatı görünüyor (tarayıcıyla). Etkinlik site haritası tek denemede hata verdi | Kodla toplanması bekleniyor, **ana kaynak** |
 | **Passo** | Etkinlik sayfaları serbest | Güncel site haritasında ad, bağlantı ve güncelleme zamanı var. Etkinlik sayfası açılmadı | Kodla toplanması bekleniyor, **Yıldızlar için güçlü** |
 | **Mobilet** | Serbest (filtreli adresler hariç) | Site haritasında şehir ve tarih yok; açılan örnek 2024 tarihliydi | Düşük öncelik |
