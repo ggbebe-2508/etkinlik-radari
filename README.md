@@ -1,21 +1,13 @@
 # Ankara & İstanbul Etkinlik Radarı
 
-Her cuma 09.00'da (İstanbul saati) iki şehir için ayrı, en fazla 2 sayfalık, tıklanabilir PDF ve aynı veriden beslenen bir [etkinlik takvimi](https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX).
+İki şehir için haftalık PDF ve [etkinlik takvimi](https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX).
 
-## Durum (22 Aralık 2026)
-- Takvim yayında, iki şehrin kayıtları içinde. Güncelleme şimdilik elle yapılıyor.
-- Ankara PDF tasarım örneği hazır (`design/`). İstanbul'un mavi sürümü ve gerçek verili PDF henüz yok.
-- Otomatik haftalık tarama ve testler henüz yok.
+**Durum (22 Aralık 2026):** Takvim yayında, elle güncelleniyor. Ankara PDF'i örnek aşamasında.
 
-## Dosyalar
-| Yol | İçerik |
+| Dosya | İçerik |
 |---|---|
-| [docs/KARARLAR.md](docs/KARARLAR.md) | Güncel kararlar. Başka belgeyle çelişirse bu geçerlidir |
-| [docs/PLAN.md](docs/PLAN.md) | Kalan işler ve kurallar |
-| [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md) | Taranacak siteler ve izin durumları |
-| [takvim/](takvim/README.md) | Takvim sayfası, etkinlik listeleri, veri üretici ve güncelleme yönergesi |
-| `design/`, `assets/fonts/` | PDF şablonu, örnek PDF ve yazı tipleri |
-
-Takvim verisini yeniden üretmek için: `python3 takvim/takvim_uret.py`
-
-Ücretli API, ek harcama ve GitHub Actions kullanılmaz.
+| [docs/KARARLAR.md](docs/KARARLAR.md) | Kararlar. Çelişkide bu geçerlidir |
+| [docs/PLAN.md](docs/PLAN.md) | Kurallar ve kalan işler |
+| [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md) | Siteler ve izin durumları |
+| [takvim/](takvim/README.md) | Takvim ve güncelleme adımları |
+| `design/`, `assets/fonts/` | PDF şablonu ve yazı tipleri |
