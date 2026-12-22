@@ -82,6 +82,7 @@
 21.30|ANAF Xmas Tour|SoldOut|700
 21.30|Murat Yılmazyıldırım|Nefes Bar|750
 21.45|Emre Nalbantoğlu|IF Performance Hall|599
+18.00|Şan Dersi Konseri: Gelenek|ODTÜ KKM|0
 #24
 20.00|CSO Yeni Yıl Özel Konseri|CSO Ada|
 20.00|Dona Nobis Pacem: Devlet Çoksesli Korosu|CSO Ada Tarihi Salon|
@@ -90,6 +91,7 @@
 21.00|Mert Demir|Congresium|900
 21.00|Bulutsuzluk Özlemi|IF Performance Hall|899
 21.00|Elif Canfeza Quartet: Way Out|Last Penny Büklüm|
+20.00|Yedi Renk Anadolu: Yeni Yıl Konseri|Kocatepe KM|0
 #25
 12.00|Capo Christmas Market|Capo Garden|1500|g
 20.00|Hakan Altun|Günay Restaurant|10000
@@ -112,6 +114,9 @@
 22.00|DJ Hakan Küfündür: 90’lar 2000’ler Pop|SoldOut|499
 22.00|Ahiyan|Milyon|1000
 22.30|Christmas Party|Avalon|1100
+16.00|EV Christmas Market|Capo Society|550|g
+18.00|ODTÜ Caz Orkestrası|ODTÜ KKM|0
+23.00|Terrace Christmas Market|Pixel|400|g
 #26
 09.00|Vişnelik Christmas Market|ODTÜ MD Vişnelik||g
 12.00|Capo Christmas Market|Capo Garden|550|g
@@ -119,7 +124,6 @@
 17.00|İnteraktif Bilim Show (çocuk)|CSO Ada Fuaye||s
 18.00|Vokal Gitar Duo|Gökyay Satranç Müzesi|
 20.00|Lumera: Sezen Aksu Şarkıları|Ve Sahne Panora|
-20.00|Ebru Yaşar|Günay Restaurant|10000
 20.00|Lola Küba Gecesi|Lola Kitchen and Bar|900
 20.00|Yeni Yıl Konseri: Senfonik Caz ve Film Müzikleri|CSO Ada|
 20.00|Ayaz Ata: Göklerin Kanatları|CSO Ada Mavi Salon|
@@ -137,6 +141,10 @@
 22.00|Level Code|Kite Ankara|350
 22.45|Dert Etme|İcaz Restoran|300
 23.00|Jayron|Pixel|850
+17.00|Yılbaşı ağacı boyama atölyesi|Coffee UP|850|g
+18.00|Temel Koro Dersi: Yeni Yıl Konseri|ODTÜ KKM A Salonu|0
+20.00|Bahadır Özüşen: 30. Sanat Yılı|CSO Ada Tarihi Salon|0
+21.00|Sibel Köse Quintet|SAMM’s Bistro|900
 #27
 12.00|Capo Christmas Market|Capo Garden|550|g
 13.30|KidConcerts: Yeni Yılın Sihri|CSO Ada Mavi Salon|
@@ -148,6 +156,8 @@
 20.00|Hoş Gelişler Ola Mustafa Kemal Paşa|CSO Ada|
 20.30|Metusitcom Christmas Party|Central Bar|500
 22.00|Killoki Anarky Tour 2|SoldOut|650
+14.00|Yılbaşı ağacı boyama atölyesi|Coffee UP|850|g
+19.00|Dengin Ceyhan: Piyano Resitali|Doğan Taşdelen ÇSM|0
 #28
 20.00|Hans Zimmer’in Müziği: Lords of the Sound|MEB Şura Salonu|1580
 #29
@@ -175,7 +185,8 @@
 21.00|Le Porte New Year’s Celebration|LePorte Restaurant|1500
 21.00|New Year’s Eve|Social Stage|550
 21.30|New Years Party: Pop Edition|Route|350
-22.00|Yılbaşı Partisi: Mervelerdeyiz|SoldOut|600
+22.00|Ah Geceler Yılbaşı|SoldOut|750
+20.00|Bunu Giyecek Yerim Yok: Yılbaşı Özel|Rabarba|600
 @ocak-2027
 #1
 19.30|2000’ler Türkçe Pop Partisi|Tepe Prime|

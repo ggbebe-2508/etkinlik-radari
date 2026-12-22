@@ -152,7 +152,6 @@
 21.30|Barry Can’t Swim|Zorlu PSM|1050
 22.00|Yalda Night|Hayal Kahvesi Bahçeşehir|200
 #22
-|Konuşanlar: Hasan Can Kaya|Salon bağlantıda||s|https://www.biletix.com/etkinlik-grup/256521834/ISTANBUL/tr/konusanlar-hasan-can-kaya
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|
 20.00|Pelin Halkacı Akın ve İris Şentürker|CRR|66
 20.00|Abdullah Kaymak ile Meşk|Kızlarağası Medresesi|
@@ -161,8 +160,8 @@
 20.30|Bengi İdil Uras: Beng Beng Show|DasDas|750|s
 21.00|DJ Sercan Umut: 90’lar 2000’ler Pop|Hayal Kahvesi Emaar|219
 21.30|ANAF Xmas Tour|Dorock XL Kadıköy|800
+22.00|Arabesque|Hayal Kahvesi Bahçeşehir|200
 #23
-|Konuşanlar: Hasan Can Kaya|Salon bağlantıda||s|https://www.biletix.com/etkinlik-grup/256521834/ISTANBUL/tr/konusanlar-hasan-can-kaya
 13.00|AKM çocuk atölyeleri (4 atölye)|AKM Çocuk Sanat Merkezi||g
 13.00|Güler Duman: Kadınlar Matinesi|Arnavutköy KM|
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|
@@ -187,6 +186,10 @@
 21.00|Seran Bilgi|Pera 77|1000
 21.30|Bora Çeliker & Friends: Christmas Special|Asa Khai Jazz Club|1200
 21.30|Cihangir Aslan|Komünite|750
+20.00|Mehmet Güreli: 50. Sanat Yılı|CRR|0
+20.00|Büyükçekmece Gençlik Senfoni: Yıl Sonu Konseri|Büyükçekmece AKM|0
+22.00|90’lar 2000’ler Türkçe Pop|Hayal Kahvesi Bahçeşehir|200
+23.00|New Year’s Eve|Galium Kuruçeşme|450
 #24
 19.00|Karadul, Virago, Girl, Get a Grip|Hayal Kahvesi Emaar|250
 20.00|CRR Türk Müziği Topluluğu|CRR|198
@@ -204,6 +207,12 @@
 22.00|Killoki Anarky Tour 2|Dorock XL Kadıköy|650
 22.00|Umut Capone|Hayal Kahvesi Aqua Florya|450
 23.00|DOU|Muaf Kadıköy|500
+19.00|İstanbul Maarif Orkestrası ve Korosu|Akşemsettin KM|0
+20.00|İntihar Dükkânı: Yılbaşı Özel|DasDas|650|s
+20.00|Çocuk ve Caz: Yeni Yıl Konseri|Yeldeğirmeni Sanat|0
+20.30|Serhan Bali: Beyoğlu’nun Müzikli Tarihi|Muammer Karaca Tiyatrosu|
+20.30|Şeb-i Arûs: 753. Vuslat Yılı|Cennet KSM|0
+22.00|Nova Norda ve Zeynep Bastık|Walkers Bar Zorlu|4500
 #25
 18.30|Sefo: Wonder Village|Ataköy Marina Arena|||https://wondervillage.com.tr/
 21.00|Mert Demir: Yeni Yıl Kasabası|KüçükÇiftlik Park|1500
@@ -262,6 +271,9 @@
 23.00|Christmas X Klooz|Klooz|375
 23.59|2MUCH|Blind İstanbul|350
 23.59|Sarper Arda|Blind İstanbul|350
+19.00|Fikri Karayel: Winter Town Akustik|Tersane İstanbul|0
+20.00|Cem Belevi|Çapa Pera|5000
+20.00|Giresun Türküleri ve Notos Halk Oyunları|Sefaköy KSM|0
 #26
 18.30|Çelik, Ümit Sayın, Yonca Evcimik ve 90’lar: Wonder Village|Ataköy Marina Arena|||https://wondervillage.com.tr/
 12.00|Kar Küresi Müzikali: Wonder Village (çocuk)|Ataköy Marina Arena||s|https://wondervillage.com.tr/
@@ -320,6 +332,12 @@
 22.30|Yol Project|Moda Kayıkhane|1000
 23.00|Kıvanç Kasar ve Altın Saatler|Klein Harbiye|1400
 23.59|Luv X 90s 2000s Hiphop Party|Blind İstanbul|500
+19.00|Ece Barak: Winter Town Akustik|Tersane İstanbul|0
+19.30|Feridun Düzağaç: Beşiktaş Winter Village|Cüneyt Arkın Sanatçılar Parkı|0
+20.00|Ebru Yaşar|Günay Restaurant|10000
+20.00|Murat Boz|Günay Restaurant|10000
+20.00|7 Bölge Ezgiler|Turgut Özal KM|0
+20.00|Doğudan Batıya Çağdaş Besteciler|Yeldeğirmeni Sanat|275
 #27
 18.30|Duman: Wonder Village|Ataköy Marina Arena|||https://wondervillage.com.tr/
 12.00|Ho Ho Ho Müzikali: Wonder Village (çocuk)|Ataköy Marina Arena||s|https://wondervillage.com.tr/
@@ -351,11 +369,15 @@
 21.00|Jingle Bell Pop|Flu Kadıköy|350
 21.30|Şehinşah|IF Beşiktaş|750
 23.00|New Year Party’s|Supermarket|750
+20.00|Maltepe Gençlik Senfoni ve Kent Orkestrası: Yeni Yıl|Türkan Saylan KM|0
+20.00|Türk Sanat Müziği Konseri|Nurettin Topçu KM|0
+20.30|Grup Gündoğarken: Hal ve Gidiş|Muammer Karaca Tiyatrosu|
 #28
 20.00|Santa’s Party|Flu Kadıköy|350
 20.30|Nurettin Rençber|Trump Sahne|1100
 20.30|Musicandle Concerts|Saint Antuan Kilisesi|
 20.30|Parlayan Yıldızlar|İş Sanat|
+20.00|Sadettin Kaynak Besteleriyle Yüzyılın Şarkıları|Caddebostan KM|0
 #29
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|
 20.00|Şeb-i Arûs: Muhayyer Sünbüle Mevlevi Ayin-i Şerifi|AKM Opera Salonu|
@@ -365,6 +387,8 @@
 21.00|DJ Berk Yıldız: 90’lar 2000’ler Pop|Hayal Kahvesi Emaar|219
 21.00|Milenyum Diskosu ve Yeni Yıl Partisi|Flu Kadıköy|300
 23.00|New Year Party’s|Thirty Three İstanbul|750
+20.00|Sezer Sarıgöz|Dorock XL Kadıköy|700
+20.30|Neva Türk Müziği Korosu: Yeni Yıl|Beylikdüzü AKSM|0
 #30
 13.00|AKM çocuk atölyeleri (4 atölye)|AKM Çocuk Sanat Merkezi||g
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|
@@ -380,6 +404,10 @@
 21.00|Electro Sessions|Blind İstanbul|300
 21.00|Christmas Party Kadıköy|Flu Kadıköy|500
 23.00|New Year Party’s|Galium Kuruçeşme|750
+19.00|Evrencan Gündüz: Winter Town Akustik|Tersane İstanbul|0
+20.00|Dünya Müzikleriyle 2027’ye Merhaba|Yeldeğirmeni Sanat|0
+20.00|Fatih Sanat Akademisi Gençlik Orkestrası|Akşemsettin KM|0
+22.00|Christmas Party|Galium|600
 #31
 18.30|Candle Experience|Kırım Kilisesi|1000
 19.00|Zeynep Bastık: Yılbaşı Galası|The Grand Tarabya|33000
@@ -412,6 +440,15 @@
 21.30|90’lar 2000’ler Türkçe Pop Parti|Dorock XL Kadıköy|
 22.00|90’lar 2000’ler Türkçe Pop Parti|Dorock XL|750
 22.00|DJ Fırat Canpolat: Yeni Yıl Partisi|Mask Beach|400
+20.00|Murat Uncuoğlu: Chalet Winter Fest|Swissotel The Bosphorus|2500
+21.00|New Year’s Eve 2027|Avalon Kadıköy|3000
+21.00|New Year’s Eve 2027|Eski Kaset Kadıköy|2000
+22.00|Yılbaşı Partisi|Milena Pub|1599
+22.00|2027 Yılbaşı Partisi|Klooz|1500
+22.00|DJ Mehmet Martinez: 90’lar 2000’ler Pop|Hayal Kahvesi Aqua Florya|300
+22.00|DJ Mien: Yılbaşı Gecesi|The Green Park|7500
+22.00|New Year’s Eve|360 İstanbul|1750
+22.00|Rafael Cerato: NYE 27|Klein Phönix|1400
 @ocak-2027
 #1
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|

@@ -119,7 +119,7 @@ SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıc
     ("istanbul", "Aynı Mavinin Altında", "İstanbul Modern", "", "2027-12-31", "", IM + "ayni-mavinin-altinda", 0),
 ]
 FILM = [  # yeni gelecek filmler, iki şehir: (tarih, ad, yıldız mı). Kaynak: paribucineverse.com/gelecek-filmler, boxofficeturkiye.com
-    ("2026-12-25", "Rafadan Tayfa: Gordion", 1), ("2027-01-01", "Kazım: Yarım Kalan", 1), ("2027-01-01", "Werwulf", 0), ("2027-01-01", "Cerrahpaşalılar", 0),
+    ("2026-12-25", "Rafadan Tayfa: Gordion", 1), ("2026-12-25", "Tebbet: Çarpılma", 0), ("2026-12-25", "Görünmezler: Cin Çarpması", 0), ("2027-01-01", "Kazım: Yarım Kalan", 1), ("2027-01-01", "Werwulf", 0), ("2027-01-01", "Cerrahpaşalılar", 0),
     ("2027-01-08", "Pervaneler", 1), ("2027-01-08", "Behemoth!", 0), ("2027-01-15", "Arıcı: Ölüm Kovanı 2", 1), ("2027-01-15", "Kral Şakir: 1001 Gece", 1),
     ("2027-01-22", "Jumanji: Büyük Kaçış", 1), ("2027-02-05", "Buz Devri: Kaynama Noktası", 1), ("2027-02-12", "Operadaki Hayalet", 0), ("2027-02-26", "Dabbe 7: El-Nazar", 0),
 ]
@@ -169,6 +169,8 @@ GENEL = {"pop", "dj", "party", "partisi", "parti", "candle", "melodic", "christm
 
 def ayni_yer(a, b):
     a, b = slug(a).replace("anakara", ""), slug(b)
+    if {a, b} == {"dorock-xl", "dorock-xl-kadikoy"}:  # iki ayrı şube
+        return False
     return a.startswith(b) or b.startswith(a)
 
 
@@ -253,17 +255,18 @@ for sehir in ("ankara", "istanbul"):  # gün gün tam listeler
                 ekle(sehir, f"{ay}-{gun:02d}", saat, tur or "k", ad, yer, "Ücretsiz" if fiyat == "0" else lira(fiyat), url or f"https://konserbilet.com/takvim/{sayfa}/{sehir}#gun-{gun}")
 for t, ad, y in FILM:
     for sehir in ("ankara", "istanbul"):
-        ekle(sehir, t, "", "f", ad + " vizyona giriyor", "Sinemalarda", "", "https://www.paribucineverse.com/gelecek-filmler" if t < "2027-02" else "https://boxofficeturkiye.com/takvim/2027/subat", bool(y))
+        ekle(sehir, t, "", "f", ad + " vizyona giriyor", "Sinemalarda", "", "https://boxofficeturkiye.com/takvim" if ad.startswith(("Tebbet", "Görünmezler")) else "https://www.paribucineverse.com/gelecek-filmler" if t < "2027-02" else "https://boxofficeturkiye.com/takvim/2027/subat", bool(y))
 for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:
     surer(sehir, "g", ad, yer, kadar(bit) if bit else "Kalıcı sergi", fiyat, url, bas or "2026-12-01", bit or "2027-12-31", bool(y))
 for u, ad, ank, ist, bas, bit in satirlar("filmler.txt"):
-    for s, f in (("ankara", ank), ("istanbul", ist)):
+    sonlar = (bit.split("/") * 2)[:2]  # "Ankara/İstanbul" ya da tek tarih
+    for s, f, bit in (("ankara", ank, sonlar[0]), ("istanbul", ist, sonlar[1])):
         if f != "-":
             surer(s, "f", ad, "Seanslar bağlantıda", "Vizyonda" if bas else "Günleri bağlantıda", lira(f), BN + "sinema/" + u, bas and "2026-" + bas, bit and "2026-" + bit,
                   ad.startswith(("Dune", "Avengers", "2 Aile", "Rafadan")))
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
-meta = dict(guncelleme="2026-12-18", aylar=aylar)
+meta = dict(guncelleme="2026-12-22", aylar=aylar)
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")

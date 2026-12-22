@@ -10,4 +10,7 @@
 | [docs/PLAN.md](docs/PLAN.md) | Kurallar ve kalan işler |
 | [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md) | Siteler ve izin durumları |
 | [takvim/](takvim/README.md) | Takvim ve güncelleme adımları |
-| `design/`, `assets/fonts/` | PDF şablonu ve yazı tipleri |
+| `design/`, `assets/fonts/` | PDF şablonu ve yazı tipleri (Radar Sans, rakamları hizalanmış Alegreya Sans'tır) |
+| `tests/` | Yayın öncesi veri denetimi |
+
+PDF için: `pip install -r requirements.txt`

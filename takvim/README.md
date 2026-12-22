@@ -5,7 +5,7 @@ Yayındaki sayfa: https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX (herkese aç
 ## Güncelleme
 1. Etkinliği aşağıdaki listelerden uygun olanına yaz.
 2. `takvim_uret.py` sonundaki `guncelleme` tarihini değiştir.
-3. `python3 takvim/takvim_uret.py` komutunu çalıştır. `etkinlikler.json` yenilenir.
+3. `python3 takvim/takvim_uret.py`, ardından `python3 tests/test_takvim.py` çalıştır. "Temiz" yazmıyorsa yayımlama.
 4. `etkinlikler.json` dosyasını aynı yayın adresine yeniden yükle. `index.html` yalnızca görünüm değişirse yüklenir.
 5. Değişikliği GitHub'a gönder.
 
@@ -15,7 +15,7 @@ Yayındaki sayfa: https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX (herkese aç
 | `gunluk_ankara.txt`, `gunluk_istanbul.txt` | Gün gün tam listeler (yeni kayıtlar buraya) | `@ay-yıl`, `#gün`, sonra `saat\|ad\|yer\|fiyat\|tür\|bağlantı` |
 | `konserler.txt` | İleri tarihli konserler | `A ya da I\|tarihler\|saat\|ad\|salon kodu\|fiyat\|platform\|bağlantı\|işaret` |
 | `sahne_ankara.txt`, `sahne_istanbul.txt` | Tiyatro ve sahne | `günler\|saat\|ad\|yer\|fiyat\|bağlantı` |
-| `filmler.txt` | Vizyondaki filmler | `bağlantı\|ad\|Ankara fiyatı\|İstanbul fiyatı\|ilk gün\|son gün` |
+| `filmler.txt` | Vizyondaki filmler | `bağlantı\|ad\|Ankara fiyatı\|İstanbul fiyatı\|ilk gün\|son gün` (şehirler farklıysa `Ankara/İstanbul`) |
 | `secme_ankara.txt` | İlk Ankara seçkisi | `şehir\|tarih\|saat\|tür\|ad\|yer\|fiyat\|bağlantı` |
 
 Tür: `k` konser, `s` sahne, `f` sinema, `g` sergi ve sanat. Günlük listede tür boşsa konserdir; bağlantı boşsa konserbilet gün sayfası yazılır.
