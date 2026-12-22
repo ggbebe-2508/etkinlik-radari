@@ -195,7 +195,7 @@ AYNO = {a: f"{i + 1:02d}" for i, a in enumerate("ocak subat mart nisan mayis haz
 gunde, birlesen = {}, []
 
 
-def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url, yildiz=False):
+def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url, yildiz=False, her=0):
     if "bubilet.com.tr" in url:  # Bubilet iç sayfa bağlantısı için yazılı izin istiyor
         url = f"https://konserbilet.com/takvim/{list(AYNO)[int(tarih[5:7]) - 1]}-{tarih[:4]}/{sehir}#gun-{int(tarih[8:])}" if tur == "k" else BN + "tiyatro/" + ("ankara" if sehir == "ankara" else "istanbul-avrupa")
     for e in gunde.setdefault((sehir, tarih), []):
@@ -210,14 +210,9 @@ def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url, yildiz=False):
                 birlesen.append(f"{tarih} {e['ad']} @{e['yer']} {e['saat']} <= {ad} @{yer} {saat}")
             return
     y = yildiz or ad == "Baba" or (tur == "s" and ad.startswith(tuple(IZLENEN))) or (tur == "k" and bool(BUYUK.match(yer)) and not kok(ad) & GENEL)
-    kayit = dict(sehir=sehir, tarih=tarih, saat=saat or "", tur=tur, ad=ad, yer=yer, fiyat=fiyat or "", url=url, **({"yildiz": 1} if y else {}))
+    kayit = dict(sehir=sehir, tarih=tarih, saat=saat or "", tur=tur, ad=ad, yer=yer, fiyat=fiyat or "", url=url, **({"yildiz": 1} if y else {}), **({"her": 1} if her else {}))
     gunde[(sehir, tarih)].append(kayit)
     out.append(kayit)
-
-
-def surer(sehir, tur, ad, yer, son, fiyat, url, bas, bit, yildiz=False):
-    y = yildiz or ad == "Baba" or (tur == "s" and ad.startswith(tuple(IZLENEN)))
-    suren.append(dict(sehir=sehir, tarih="", tur=tur, ad=ad, yer=yer, son=son, fiyat=fiyat, url=url, bas=bas, bit=bit, **({"yildiz": 1} if y else {})))
 
 
 for sehir, metin in (("ankara", ANKARA), ("istanbul", ISTANBUL)):
@@ -237,12 +232,8 @@ TB = BN + "tiyatro/"
 for sehir, dosya in (("ankara", "sahne_ankara.txt"), ("istanbul", "sahne_istanbul.txt")):
     for gunler, saat, ad, yer, fiyat, u in satirlar(dosya):
         url = TB + (u or ("ankara" if sehir == "ankara" else "istanbul-avrupa"))
-        bas, _, bit = gunler.partition(">")
-        if bit:
-            surer(sehir, "s", ad, yer, kadar(yil(bit)) + ", çeşitli günler", lira(fiyat), url, yil(bas), yil(bit))
-        else:
-            for g in gunler.split():
-                ekle(sehir, yil(g), saat, "s", ad, yer, lira(fiyat), url)
+        for g in gunler.split():
+            ekle(sehir, yil(g), saat, "s", ad, yer, lira(fiyat), url)
 for sehir in ("ankara", "istanbul"):  # gün gün tam listeler
     with open(os.path.join(BURADA, f"gunluk_{sehir}.txt"), encoding="utf-8") as f:
         for ln in f.read().splitlines():
@@ -253,17 +244,16 @@ for sehir in ("ankara", "istanbul"):  # gün gün tam listeler
             elif ln and not ln.startswith("#"):
                 saat, ad, yer, fiyat, tur, url = (ln.split("|") + [""] * 3)[:6]
                 ekle(sehir, f"{ay}-{gun:02d}", saat, tur or "k", ad, yer, "Ücretsiz" if fiyat == "0" else lira(fiyat), url or f"https://konserbilet.com/takvim/{sayfa}/{sehir}#gun-{gun}")
+for u, ad, ank, ist, ga, gi in satirlar("filmler.txt"):  # gösterildiği her güne yazılır
+    for sehir, f, gunler in (("ankara", ank, ga), ("istanbul", ist, gi)):
+        for g in gunler.split():
+            ekle(sehir, yil(g), "", "f", ad, "Seanslar bağlantıda", lira(f), BN + "sinema/" + u, ad.startswith(("Dune", "Avengers", "2 Aile", "Rafadan")), her=1)
 for t, ad, y in FILM:
     for sehir in ("ankara", "istanbul"):
         ekle(sehir, t, "", "f", ad + " vizyona giriyor", "Sinemalarda", "", "https://boxofficeturkiye.com/takvim" if ad.startswith(("Tebbet", "Görünmezler")) else "https://www.paribucineverse.com/gelecek-filmler" if t < "2027-02" else "https://boxofficeturkiye.com/takvim/2027/subat", bool(y))
-for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:
-    surer(sehir, "g", ad, yer, kadar(bit) if bit else "Kalıcı sergi", fiyat, url, bas or "2026-12-01", bit or "2027-12-31", bool(y))
-for u, ad, ank, ist, bas, bit in satirlar("filmler.txt"):
-    sonlar = (bit.split("/") * 2)[:2]  # "Ankara/İstanbul" ya da tek tarih
-    for s, f, bit in (("ankara", ank, sonlar[0]), ("istanbul", ist, sonlar[1])):
-        if f != "-":
-            surer(s, "f", ad, "Seanslar bağlantıda", "Vizyonda" if bas else "Günleri bağlantıda", lira(f), BN + "sinema/" + u, bas and "2026-" + bas, bit and "2026-" + bit,
-                  ad.startswith(("Dune", "Avengers", "2 Aile", "Rafadan")))
+for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:  # sayfa bunları açık oldukları her günün listesine ekler
+    suren.append(dict(sehir=sehir, tarih="", tur="g", ad=ad, yer=yer, son=kadar(bit) if bit else "Kalıcı sergi", fiyat=fiyat, url=url,
+                      bas=bas or "2026-12-01", bit=bit or "2027-12-31", **({"yildiz": 1} if y else {}), **({"kapali": 1} if "pazartesi kapalı" in ad else {})))
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
 meta = dict(guncelleme="2026-12-22", aylar=aylar)

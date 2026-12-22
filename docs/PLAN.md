@@ -25,4 +25,4 @@
 
 ## Açık işler
 - konserbilet.com'dan yazılı izin.
-- Eksik kayıtlar: Biletinial tiyatro listelerinin devamı, bazı oyun saatleri, çoğu çocuk oyunu ve bar stand-up gecesi.
+- Eksik kayıtlar: Biletinial tiyatro listelerinin devamı, bazı oyunların saati ve salonu, çoğu çocuk oyunu ve bar stand-up gecesi.

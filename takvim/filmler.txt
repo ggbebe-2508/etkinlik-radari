@@ -1,48 +1,46 @@
-# Biletinial "Vizyondaki Filmler", 22.12.2026: Ankara, İstanbul Avrupa ve Anadolu listeleri (tam).
-# bağlantı adı | film | Ankara fiyatı | İstanbul fiyatı | ilk gün | son gün      (fiyat - : o şehirde yok)
-# Son gün, satışta seans görülen son dönemdir; iki şehirde farklıysa Ankara/İstanbul yazılır.
-# Gün boş: klasik ya da tek gösterim. 25 Aralık sonrası programlar henüz tamamlanmamıştı.
-dune-col-gezegeni-bolum-uc|Dune: Çöl Gezegeni Bölüm Üç|340|250|12-18|12-31
-2-aile-arasinda|2 Aile Arasında|360|220|12-18|12-27/12-31
-avengers-doomsday|Avengers: Doomsday|370|180|12-18|12-27/12-31
-rafadan-tayfa-gordion|Rafadan Tayfa: Gordion (animasyon)|230|200|12-25|12-31
-ideal-koca|İdeal Koca|240|290|12-18|12-31/12-24
-karanlikta-islik-calanlar|Karanlıkta Islık Çalanlar|240|220|12-18|12-31/12-24
-hexe-sihir-kralligi|Hexe: Sihir Krallığı (animasyon)|260|350|12-18|12-24/12-27
-aclik-oyunlari-hasatta-gundogumu|Açlık Oyunları: Hasatta Gündoğumu|340|280|12-18|12-24
-hayalet-sarkisi|Hayalet Şarkısı|340|220|12-18|12-24
-her-defa|Her Defa|340|220|12-18|12-24
-nils-ve-ucan-kaz|Nils ve Uçan Kaz (animasyon)|220|275|12-18|12-24
-gupi-ve-gulmeyen-kral|Gupi ve Gülmeyen Kral (animasyon)|150|250|12-18|12-24
-vahsi-gece-2|Vahşi Gece 2|250|-|12-18|12-24
-av-mahsun-karaca-ben-sana-inaniyorum|Av. Mahsun: Ben Sana İnanıyorum|-|370|12-18|12-24
-ask-tesadufleri-sever-3|Aşk Tesadüfleri Sever 3|-|160|12-18|12-24
-huddam-6-cinnet|Hüddam 6: Cinnet|-|275|12-18|12-24
-kucuk-mamut|Küçük Mamut (animasyon)|-|160|12-18|12-24
-bir-arada-yalniz|Bir Arada Yalnız|240|300||
-kagittan-kaplan|Kağıttan Kaplan|310|-||
-ben-rocky|Ben, Rocky|240|200||
-minotor|Minotor|160|160||
-the-outsiders|The Outsiders|340|250||
-akira|Akira|240|-||
-ikiz-tepeler-ateste-benimle-yuru|İkiz Tepeler: Ateşte Benimle Yürü|330|-||
-duvara-karsi|Duvara Karşı|310|-||
-ask-zamani|Aşk Zamanı|240|-||
-artakalan|Artakalan|-|220||
-asiklar-sehri|Aşıklar Şehri|-|250||
-love-actually|Aşk Her Yerde|-|160||
-issiz-adam-|Issız Adam|-|250||
-birdenbire|Birdenbire|-|160||
-tasallut-iloglu-vakalari|Tasallut: İloğlu Vakaları|-|250||
-hadoota|Hikaye|-|275||
-kayip-otoban|Kayıp Otoban|-|220||
-vahsi-at-dokuz|Vahşi At Dokuz|-|180||
-yuzuklerin-efendisi-uclemesi|Yüzüklerin Efendisi: Yüzük Kardeşliği|-|250||
-yuzuklerin-efendisi-iki-kule|Yüzüklerin Efendisi: İki Kule|-|160||
-yuzuklerin-efendisi-kralin-donusu|Yüzüklerin Efendisi: Kralın Dönüşü|-|250||
-kazim-yarim-kalan|Kazım: Yarım Kalan|-|230||
-finnik-gorunmezlik-macerasi|Finnik: Görünmezlik Macerası (animasyon)|-|300||
-piril-3-kayip-anahtarin-gizemi|Pırıl 3: Kayıp Anahtarın Gizemi (animasyon)|-|170||
-harika-kanatlar-macera-adasi|Harika Kanatlar: Macera Adası (animasyon)|-|200||
-minyonlar-ve-canavarlar|Minyonlar ve Canavarlar (animasyon)|-|350||
-oyuncak-hikayesi-5|Oyuncak Hikayesi 5 (animasyon)|-|220||
+# Biletinial "Vizyondaki Filmler", 22.12.2026: Ankara, İstanbul Avrupa ve Anadolu; her gün ayrı süzülerek okundu.
+# bağlantı adı | film | Ankara fiyatı | İstanbul fiyatı | Ankara günleri | İstanbul günleri
+# 25 Aralık sonrası programlar henüz tamamlanmamıştı; cuma günü yeniden okunmalı.
+dune-col-gezegeni-bolum-uc|Dune: Çöl Gezegeni Bölüm Üç|340|250|12-22 12-23 12-24 12-25 12-26 12-27 12-28 12-29 12-30 12-31|12-22 12-23 12-24 12-25 12-26 12-27 12-28 12-29 12-30 12-31
+2-aile-arasinda|2 Aile Arasında|360|220|12-22 12-23 12-24 12-25 12-26 12-27|12-22 12-23 12-24 12-25 12-26 12-27 12-28 12-29 12-30 12-31
+avengers-doomsday|Avengers: Doomsday|370|180|12-22 12-23 12-24 12-25 12-26 12-27|12-22 12-23 12-24 12-25 12-26 12-27 12-28 12-29 12-30 12-31
+rafadan-tayfa-gordion|Rafadan Tayfa: Gordion (animasyon)|230|200|12-25 12-26 12-27 12-28 12-29 12-30 12-31|12-25 12-26 12-27 12-28 12-29 12-30 12-31
+ideal-koca|İdeal Koca|240|290|12-22 12-23 12-24 12-29 12-30|12-22 12-23 12-24
+karanlikta-islik-calanlar|Karanlıkta Islık Çalanlar|240|220|12-22 12-23 12-24 12-31|12-22 12-23 12-24
+hexe-sihir-kralligi|Hexe: Sihir Krallığı (animasyon)|260|350|12-23 12-24|12-22 12-23 12-24 12-25 12-26 12-27
+aclik-oyunlari-hasatta-gundogumu|Açlık Oyunları: Hasatta Gündoğumu|340|280|12-22 12-23 12-24|12-22 12-23 12-24
+hayalet-sarkisi|Hayalet Şarkısı|340|220|12-22 12-23 12-24|12-22 12-23 12-24
+her-defa|Her Defa|340|220|12-22 12-23 12-24|12-22 12-23 12-24
+nils-ve-ucan-kaz|Nils ve Uçan Kaz (animasyon)|220|275|12-22 12-23 12-24|12-22 12-23 12-24
+gupi-ve-gulmeyen-kral|Gupi ve Gülmeyen Kral (animasyon)|150|250|12-22 12-23 12-24|12-22 12-23 12-24
+vahsi-gece-2|Vahşi Gece 2|250|-|12-22 12-23 12-24|
+av-mahsun-karaca-ben-sana-inaniyorum|Av. Mahsun: Ben Sana İnanıyorum|-|370||12-22 12-23 12-24
+ask-tesadufleri-sever-3|Aşk Tesadüfleri Sever 3|-|160||12-23 12-24
+huddam-6-cinnet|Hüddam 6: Cinnet|-|275||12-22 12-23 12-24
+kucuk-mamut|Küçük Mamut (animasyon)|-|160||12-23 12-24
+bir-arada-yalniz|Bir Arada Yalnız|240|300|12-24 12-28 12-30|12-29
+kagittan-kaplan|Kağıttan Kaplan|310|-|12-23|
+ben-rocky|Ben, Rocky|240|200|12-29 12-30|12-22 12-23 12-24
+minotor|Minotor|160|160|12-23|12-23
+the-outsiders|The Outsiders|340|250|12-24|12-24
+akira|Akira|240|-|12-22|
+ikiz-tepeler-ateste-benimle-yuru|İkiz Tepeler: Ateşte Benimle Yürü|330|-|12-27|
+duvara-karsi|Duvara Karşı|310|-|12-28|
+ask-zamani|Aşk Zamanı|240|-|12-29|
+artakalan|Artakalan|-|220||12-22 12-23 12-24 12-25 12-26 12-27 12-29
+asiklar-sehri|Aşıklar Şehri|-|250||12-22 12-27 12-29 12-30
+love-actually|Aşk Her Yerde|-|160||12-23 12-25
+issiz-adam-|Issız Adam|-|250||12-24 12-26
+birdenbire|Birdenbire|-|160||12-30
+tasallut-iloglu-vakalari|Tasallut: İloğlu Vakaları|-|250||12-22 12-23 12-24
+hadoota|Hikaye|-|275||12-22 12-23 12-24
+kayip-otoban|Kayıp Otoban|-|220||12-22 12-23 12-24
+vahsi-at-dokuz|Vahşi At Dokuz|-|180||12-23 12-24
+yuzuklerin-efendisi-uclemesi|Yüzüklerin Efendisi: Yüzük Kardeşliği|-|250||12-22
+yuzuklerin-efendisi-iki-kule|Yüzüklerin Efendisi: İki Kule|-|160||12-23
+yuzuklerin-efendisi-kralin-donusu|Yüzüklerin Efendisi: Kralın Dönüşü|-|250||12-24
+finnik-gorunmezlik-macerasi|Finnik: Görünmezlik Macerası (animasyon)|-|300||12-23 12-24
+piril-3-kayip-anahtarin-gizemi|Pırıl 3: Kayıp Anahtarın Gizemi (animasyon)|-|170||12-23 12-24
+harika-kanatlar-macera-adasi|Harika Kanatlar: Macera Adası (animasyon)|-|200||12-23 12-24
+minyonlar-ve-canavarlar|Minyonlar ve Canavarlar (animasyon)|-|350||12-24
+oyuncak-hikayesi-5|Oyuncak Hikayesi 5 (animasyon)|-|220||12-23 12-24

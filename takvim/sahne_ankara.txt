@@ -1,23 +1,72 @@
 # Biletinial Ankara tiyatro listesi, 18.12.2026 (ilk ~170 kayıt okundu; liste aşağı doğru sürüyor).
-# tarih(ler) | saat | ad | yer | fiyat | bağlantı adı.  ">" = iki tarih arasında çeşitli günler. Boş bağlantı adı = liste sayfası.
+# tarih(ler) | saat | ad | yer | fiyat | bağlantı adı. Boş bağlantı adı = liste sayfası.
+12-23 12-24 12-30|20.00|Haybeden Gerçeküstü Aşk|Bergüzar Sahne|860|haybeden-gercekustu-ask-kyb
+12-25|20.00|Haybeden Gerçeküstü Aşk|Başkent Sanat Merkezi Nata Vega|709|haybeden-gercekustu-ask-kyb
+12-23 01-13|20.00|Nevzat Can Ünsal|Route|700|nevzat-can-unsal
+01-06 01-23 01-30|19.00|Nevzat Can Ünsal|Fade Stage|700|nevzat-can-unsal
+12-27 01-10 01-24|20.00|Entrikalı Dolap Komedyası|CerModern|596|entrikali-dolap-komedyasi
+01-16|20.00|Entrikalı Dolap Komedyası|Yılmaz Güney Sahnesi|596|entrikali-dolap-komedyasi
+12-29 12-30|20.00|Yalan Makinesi (ABB Şehir Tiyatroları)|Büyük Sahne|22|yalan-makinasi-abb
+12-25 12-30 01-06 01-08 01-13 01-15 01-20 01-22 01-27 01-29|20.00|Milena’ya Mektuplar|Era Tiyatro|560|milenaya-mektuplar
+12-27|17.30 ve 20.00|Milena’ya Mektuplar|Era Tiyatro|336|milenaya-mektuplar
+01-03 01-10 01-17 01-24|17.30 ve 20.00|Milena’ya Mektuplar|Era Tiyatro|448|milenaya-mektuplar
+01-30 04-29|20.00|Milena’ya Mektuplar|Başkent Sanat Merkezi Nata Vega|750|milenaya-mektuplar
+02-20 03-23|20.00|Milena’ya Mektuplar|Başkent Sanat Merkezi Nata Vega|840|milenaya-mektuplar
+12-22 12-23 12-24 12-29 12-31 01-05 01-07 01-12 01-14 01-19 01-21 01-26 01-28|20.00|Bir Delinin Hatıra Defteri|Era Tiyatro|560|bir-delinin-hatira-defteri
+12-26|17.30 ve 20.00|Bir Delinin Hatıra Defteri|Era Tiyatro|336|bir-delinin-hatira-defteri
+01-02 01-09 01-16 01-23|17.30 ve 20.00|Bir Delinin Hatıra Defteri|Era Tiyatro|448|bir-delinin-hatira-defteri
+01-31|20.00|Bir Delinin Hatıra Defteri|Başkent Sanat Merkezi Nata Vega|840|bir-delinin-hatira-defteri
+02-19 03-26|20.00|Bir Delinin Hatıra Defteri|Başkent Sanat Merkezi Nata Vega|750|bir-delinin-hatira-defteri
+04-28||Bir Delinin Hatıra Defteri|Salon bağlantıda||bir-delinin-hatira-defteri
+12-29 12-30|20.00|Dosya: Kelebek (Devlet Tiyatrosu)|Küçük Tiyatro|80|dosya-kelebek-dt
+01-02|15.00 ve 20.00|Dosya: Kelebek (Devlet Tiyatrosu)|Küçük Tiyatro|80|dosya-kelebek-dt
+12-22 12-23|20.00|Sefiller (Devlet Tiyatrosu)|Etimesgut CKM|120|sefiller-dt
+01-05 01-08 01-10|20.00|Sefiller (Devlet Tiyatrosu)|Büyük Tiyatro||sefiller-dt
+12-26|20.00|7 Kocalı Hürmüz: Tiyatro Kafe|Dört Mevsim Tiyatro Sahnesi|672|yedikocali-hurmuz-atf
+01-29|19.30|7 Kocalı Hürmüz: Tiyatro Kafe|Nazım Hikmet KM|672|yedikocali-hurmuz-atf
+01-30|19.30|7 Kocalı Hürmüz: Tiyatro Kafe|Ve Sahne Panora|672|yedikocali-hurmuz-atf
+12-26|20.00|Nar-ı Aşk|Karagöz Müzesi|500|nar-i-ask
+01-02 01-16 01-22 01-30|20.00|Nar-ı Aşk|Karagöz Müzesi|542|nar-i-ask
+01-15 01-16|20.30|Soyka: Benim Hikayem|Tatbikat Sahnesi|1030|soyka-benim-hikayem
+12-23|20.00|Fabrikada Cinayet|Çukurambar KSM|280|fabrikada-cinayet
+12-24 12-29|18.00|Fabrikada Cinayet|AKM Sahne Kızılay|280|fabrikada-cinayet
+12-26|15.00|Fabrikada Cinayet|AKM Sahne Kızılay|280|fabrikada-cinayet
+01-03||Fabrikada Cinayet|Salon bağlantıda||fabrikada-cinayet
+01-03|17.00|Komedi Festivali (çocuk)|Ve Sahne Panora|822|komedi-festivali-biletleri
+01-28|17.00|Komedi Festivali (çocuk)|Başkent Sanat Merkezi Nata Vega|750|komedi-festivali-biletleri
+01-30 02-27 03-27|19.00|Yunus Emre Gündüz|Route|336|yunus-emre-gunduz-stand-up
+12-26 01-02 01-09 01-16 01-23 01-29|20.00|Kaçak Karakol|Antares Sanat Merkezi|616|kacak-karakol
+12-26 01-09 01-16 01-23 01-30|20.00|Köprüdeki Adam|Yeni Meydan Oda Tiyatrosu|550|koprudeki-adam-tiyatro-oyunu
+03-24 03-25|20.30|Slava’s Snow Show|TED Ata Sahne|1895|slavas-snow-show
+03-26|20.30|Slava’s Snow Show|TED Ata Sahne|1995|slavas-snow-show
+03-27|15.30 ve 20.30|Slava’s Snow Show|TED Ata Sahne|1995|slavas-snow-show
+03-28|14.30 ve 19.30|Slava’s Snow Show|TED Ata Sahne|1995|slavas-snow-show
+01-22|20.00|Cimri|MEB Şura Salonu|1715|cimri-fskhne
+03-28|19.30|Amadeus: Veda Turnesi|Congresium|1495|amadeus-piu
+01-14|20.00|Baba|MEB Şura Salonu|2800|baba-oyunu
+04-02|20.00|Doğu Ekspresinde Cinayet|MEB Şura Salonu|1000|dogu-ekspresinde-cinayet-
+04-03|20.00|Doğu Ekspresinde Cinayet|Korkut Ata KM|1000|dogu-ekspresinde-cinayet-
+01-18|20.00|Düş Payı|Atatürk Sanat Merkezi|1206|dus-payi
+01-22|20.30|Ali Congun: Adliye Çayı|Nazım Hikmet KM|1200|ali-congun-adliye-cayi-stand-up
+02-13|21.00|Ali Congun: Adliye Çayı|Atatürk Sanat Merkezi|1120|ali-congun-adliye-cayi-stand-up
+01-11|20.30|Konken Partisi|Çankaya Sahne|1355|konken-partisi
+03-02|20.00|Kaç Baba Kaç|MEB Şura Salonu|1315|kac-baba-kac-tiyatro-oyunu
+03-03|20.00|Kaç Baba Kaç|Ve Sahne Panora|1315|kac-baba-kac-tiyatro-oyunu
+01-17|19.00|Morkomedyen|Nazım Hikmet KM|1499|morkomedyen
+02-04|20.00|Morkomedyen|Etimesgut 100. Yıl KM|1499|morkomedyen
+01-29|20.00|Mahşer-i Cümbüş|Ve Sahne Panora|1344|mahseri-cumbus-sanart
+01-30|20.00|Mahşer-i Cümbüş|Dört Mevsim Tiyatro Sahnesi|1344|mahseri-cumbus-sanart
 12-21|18.00|Küheylan|Ve Sahne Panora||kuheylan-tiyatro
 12-25|20.00|Özgür Turhan: Yepyenisi|AST Bilkent|1120|ozgur-turhan-yepyenisi
 01-31|20.30|Özgür Turhan: Yepyenisi|Atatürk Sanat Merkezi|1120|ozgur-turhan-yepyenisi
-01-14||Baba|MEB Şura Salonu|2500|baba-oyunu
 01-16||Sesler: Salih Bademci|Nazım Hikmet KM|750|sesler-salih-bademci
-01-18||Düş Payı|Atatürk Sanat Merkezi|1100|dus-payi
-01-22||Cimri|MEB Şura Salonu|1600|cimri-fskhne
-01-22 02-13||Ali Congun: Adliye Çayı|Birden fazla sahne|1200|ali-congun-adliye-cayi-stand-up
 01-23||7 Kocalı Hürmüz Müzikali|Nazım Hikmet KM|1350|7-kocali-hurmuz-muzikali
 01-23||Profesyonel|MEB Şura Salonu|1500|profesyonel
 01-30||Bulaşıkçılar|Nazım Hikmet KM|1300|bulasikcilar
 02-06||Kirli Sepeti|Atatürk Sanat Merkezi|1000|kirli-sepeti
 02-07||Çok Güzel Hareketler 2|Nazım Hikmet KM|1600|cok-guzel-hareketler
-03-28||Amadeus: Veda Turnesi|Congresium|1335|amadeus-piu
-04-02 04-03||Doğu Ekspresinde Cinayet|Birden fazla sahne|1000|dogu-ekspresinde-cinayet-
 12-20 01-29||Seda Yüz Stand Up|Birden fazla sahne|850|seda-yuz-stand-up-
 12-26 01-17||Miray Akovalıgil: Ya Bende Bir Şey Yoksa?|Ankara Sanat Tiyatrosu|800|miray-akovaligil-ya-bende-bir-sey-yoksa
-01-11||Konken Partisi|Çankaya Sahne|1250|konken-partisi
 01-16||Sil Baştan|Ve Sahne Panora|500|sil-bastan-tiyatro-oyunu
 01-18||Süt Kardeşler|MEB Şura Salonu|600|sut-kardesler
 01-21||İlker Gümüşoluk|Ve Sahne Panora|1000|ilkergumusoluk-tekkisilikgosteri
@@ -26,22 +75,16 @@
 02-13 03-21||Aşk Listesi|Birden fazla sahne|1500|ask-listesi-
 02-18||Herkes Kocama Benziyor|100. Yıl Cumhuriyet KM|800|herkes-kocama-benziyor
 02-20||Seçmen Lazım|Ve Sahne Panora|500|secmen-lazim
-03-02 03-03||Kaç Baba Kaç|Birden fazla sahne|1200|kac-baba-kac-tiyatro-oyunu
 03-25 03-26||Ahududu|Birden fazla sahne|1000|ahududu-ss
-12-18>12-25||Haybeden Gerçeküstü Aşk|Birden fazla sahne|860|haybeden-gercekustu-ask-kyb
-12-19>01-30||Nevzat Can Ünsal|Birden fazla sahne|700|nevzat-can-unsal
 12-19 12-20||Shirley Valentine: Sumru Yavrucuk|Birden fazla sahne|1000|shirley-valetine-ozkyorg
-12-20>01-24||Entrikalı Dolap Komedyası|Birden fazla sahne|500|entrikali-dolap-komedyasi
 12-22 01-18 01-19||Seyfi Bey|Birden fazla sahne|200|seyfi-bey
 12-23 12-24||Ali Poyrazoğlu: Şıngır Şıngır Beyoğlu|Birden fazla sahne|1250|ali-poyrazoglu-singir-singir-beyoglu
 12-23 01-12||Yan Rol|Birden fazla sahne|1000|yan-rol
 12-28||N’olcak Bu Yusuf Umut’un Hali|Kült Teras|750|nolcak-bu-yusuf-umutun-hali-boa
 01-12 01-13 01-14||80’ler 90’lar Gülümseten Hatıralar|Birden fazla sahne|520|80ler-90lar-gulumseten-hatiralar
 01-17 01-18 02-17||İçimizdeki Şeytan|Birden fazla sahne|800|icimizdeki-seytan
-01-17||Morkomedyen|Nazım Hikmet KM|1499|morkomedyen
 01-22||Pınar Fidan|Çankaya Sahne|750|pinar-fidan-stand-up-modasahne
 01-27||Ruh Öküzüm|Nazım Hikmet KM|1200|ruh-okuzum-ss
-01-29 01-30||Mahşer-i Cümbüş|Birden fazla sahne|1200|mahseri-cumbus-sanart
 02-04||Anadolu Ateşi|Congresium|1500|anadolu-atesi---
 12-18||Özge Özel Stand Up|Route|900|ozge-ozel-stand-up
 12-25 01-22 01-23||Boşanma Teklifi|Birden fazla sahne|800|
@@ -61,43 +104,30 @@
 01-17||Kuğu Gölü Balesi: State Ballet of Georgia|Congresium|1424|swan-lake-kugu-golu-balesi-state-ballet-of-georgia
 01-20 03-24||Ersin Korkut: Ben mi Yapmışım?|Birden fazla sahne|750|ben-mi-yapmisim
 01-30||Job|Atatürk Sanat Merkezi|1450|job
-03-24>03-28||Slava’s Snow Show|TED Ata Sahne|1692|slavas-snow-show
 03-26||Davetli Misafir|Nazım Hikmet KM|800|davetli-misafir
 12-20 01-17||Maşa ile Koca Ayı (çocuk)|Birden fazla sahne|700|masa-ile-koca-ayi-muzikali-etkinligi
 01-15 02-18||Etekler ve Pantolonlar|Birden fazla sahne|1500|etekler-ve-pantolonlar
 01-09||Meksika Açmazı: İyi Misin?|Çankaya Sahne|1250|meksika-acmazi-talk-show
 02-10||Öldüresiye Sevgili|Ve Sahne Panora|1000|olduresiye-sevgili
 12-18 12-19||İki Kişilik Hırgür (Devlet Tiyatrosu)|Oda Tiyatrosu|120|iki-kisilik-hirgur-dt
-12-18>12-30||Yalan Makinesi (ABB Şehir Tiyatroları)|Büyük Sahne|22|yalan-makinasi-abb
-12-18>12-30||Milena’ya Mektuplar|Era Tiyatro|500|milenaya-mektuplar
 12-18 12-19||Gökyüzü (Devlet Tiyatrosu)|Şinasi Sahnesi|120|gokyuzu-dt
-12-18>01-02||Dosya: Kelebek (Devlet Tiyatrosu)|Küçük Tiyatro|80|dosya-kelebek-dt
 12-18 12-19||Esaretin Bedeli (Devlet Tiyatrosu)|Akün Sahnesi|120|esaretin-bedeli-dt
-12-18>01-10||Sefiller (Devlet Tiyatrosu)|Birden fazla sahne|80|sefiller-dt
 12-18 12-19 12-30||Sen de Gitme Triyandafilis (Devlet Tiyatrosu)|Birden fazla sahne|80|sen-de-gitme-triyandafilis-dt
-12-18>01-30||7 Kocalı Hürmüz: Tiyatro Kafe|Birden fazla sahne|600|yedikocali-hurmuz-atf
 12-18||Kuyu ve Sarkaç|Yakın Sahne|500|kuyu-ve-sarkac
 12-18||Üstün Dökmen ile Küçük Şeyler|Çayyolu Sahne|1500|ustun-dokmen-ile-kucuk-seyler
 12-18||Joker’in Kaosu|Düşkapanı Sanat Merkezi|500|jokerin-kaosu
 12-18||Eve Dönüşler|Aralık Sahne|400|eve-donusler-karsi-atolye
 12-18||Yunus Emre: Bir Tasavvuf Müzikali|100. Yıl Cumhuriyet KM|150|yunus-emre-bir-tasavvuf-muzikali
-12-18>01-30||Nar-ı Aşk|Karagöz Müzesi|500|nar-i-ask
 12-18||Alaturka Bir Gece|Kocatepe KM|Ücretsiz|alaturka-bir-gece
 12-18 12-26||Her Şey Olabilir!|Birden fazla sahne|300|her-sey-olabilir
 12-18||İntihar Falezi|Ankara Ortaoyuncuları|500|intihar-falezi
-12-18>01-16||Soyka: Benim Hikayem|Tatbikat Sahnesi|900|soyka-benim-hikayem
 12-18||Kukla Kabare|Nazım Hikmet KM|950|kukla-kabare-bilgi-deryasi-canli
 12-18 01-15||Yusuf Bilal Altıntaş: Entel Maganda|Route|500|yusuf-bilal-altintas-stand-up
 12-19 12-26||Gümüş Pullu Balık (çocuk, ABB)|Necip Fazıl Salonu|17|gumus-pullu-balik-abb
-12-19>01-03||Fabrikada Cinayet|Birden fazla sahne|250|fabrikada-cinayet
-12-19>12-31||Bir Delinin Hatıra Defteri|Era Tiyatro|300|bir-delinin-hatira-defteri
-12-19>01-28||Komedi Festivali|Birden fazla sahne|750|komedi-festivali-biletleri
 12-19||Olmak ya da Olmamak|Düşkapanı Sanat Merkezi|400|tiyatrocu-dks
 12-19||Bir Evlenme|Aralık Sahne|400|bir-evlenme-timiyatro-istanbul
-12-19>03-27||Yunus Emre Gündüz: 4. Gösteri|Route|300|yunus-emre-gunduz-stand-up
 12-19 12-25 01-08||Hisseli Harikalar Kumpanyası|Birden fazla sahne|600|hisseli-harikalar-kumpanyasi-tiyatro-cafe
 12-19||Dava|Yakın Sahne|500|dava-yakin-tiyatro
-12-19>01-29||Kaçak Karakol|Antares Sanat Merkezi|500|kacak-karakol
 12-19 01-03 01-17||Faust|Çayyolu Sahne|600|faust-tiyatro-oyunu-biletleri
 12-19||Varildeki Adam|Nergiz Gösteri Merkezi|450|varildeki-adam
 12-19 12-28||1984|Çankaya Sahne Arena|450|1984-tiyatro-biletleri
@@ -106,7 +136,6 @@
 12-19||Othello! Seyircili İntikam Provası|KA Mekan|700|othello-seyircili-intikam-provasi
 12-19 12-29||Hayvan Çiftliği|AKM Sahne Kızılay|450|hayvan-ciftligi-tiyatro-oyunu
 12-19 12-20 12-26||La Bebe: Bize Her Yer Ankara|Birden fazla sahne|400|la-bebe-bize-her-yer-ankara
-12-19>01-30||Köprüdeki Adam|Yeni Meydan Oda Tiyatrosu|550|koprudeki-adam-tiyatro-oyunu
 12-19 01-09 01-29||Hayal Kahvesi|Karagöz Müzesi|500|hayal-kahvesi-oyunu
 12-19||İşlenmemiş Suçlar Birimi|Bambu Sahne|500|islenmemis-suclar-birimi
 12-19 12-23||Tunalı Hilmi Cinayeti|Ankara Ortaoyuncuları|500|tunali-hilmi-cinayeti-aoo

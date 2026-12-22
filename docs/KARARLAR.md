@@ -18,7 +18,7 @@ Kullanıcının onayladıkları. İki şehir için de geçerlidir.
    - film: haftanın en büyükleri;
    - sergi: öne çıkan müze sergileri (elle işaretlenir).
 9. İleri tarihli etkinlikler kendi gününe yazılır. Geçen günler gösterilmez.
-10. Süren sergi, film ve oyunlar kapalı gelen "Ay boyunca" bölümündedir; sürdükleri günlerde mercan çizgi görünür.
+10. "Ay boyunca" bölümü yoktur. Her etkinlik, tekrar etse de olduğu her günün listesindedir: oyunlar gerçek tarihlerinde, filmler gösterildiği, sergiler açık olduğu günlerde. Sıra: o güne özel etkinlikler, filmler, sergiler.
 11. Listeler gün gün ve sonuna kadar okunur. Festival ve yılbaşı pazarı programları tek tek yazılır.
 12. Alınmayanlar: bilgi yarışması, karaoke, sanatçısız otel yemeği. AKM çocuk atölyeleri günde tek satırdır.
 13. Kalabalık günde ilk 12 etkinlik görünür, gerisi düğmeyle açılır.

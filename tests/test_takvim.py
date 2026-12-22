@@ -25,7 +25,7 @@ def denetle(veri):
             hata.append(f"{ad}: şehir, tür, ad ya da yer hatalı")
         if e["tarih"] and (not tarih_mi(e["tarih"]) or e["tarih"][:7] not in meta["aylar"]):
             hata.append(f"{ad}: tarih hatalı")
-        if not e["tarih"] and e["bas"] and not (tarih_mi(e["bas"]) and tarih_mi(e["bit"]) and e["bas"] <= e["bit"]):
+        if not e["tarih"] and not (tarih_mi(e["bas"]) and tarih_mi(e["bit"]) and e["bas"] <= e["bit"]):
             hata.append(f"{ad}: dönem hatalı")
         if not e["url"].startswith("https://"):
             hata.append(f"{ad}: bağlantı eksik")
