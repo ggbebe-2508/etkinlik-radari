@@ -1,12 +1,13 @@
-"""Takvim örneği için veri: 18–31 Aralık 2026 ve erken duyurular.
+"""Takvimin verisini üretir: listeleri birleştirir, yinelenenleri ayıklar, etkinlikler.json yazar.
 
-18.12.2026'da liste sayfalarından alındı; tek tek doğrulanmadı. Gerçek sistemde etkinlikler.json'u haftalık program yazar.
-Satır: gün | saat | tür | ad | yer | fiyat | bağlantı      (tür: k konser, s sahne, f sinema, g sergi ve sanat)
+Kullanım: python3 takvim/takvim_uret.py  (--ayrinti: birleştirilen kayıtları gösterir)
+Listelerin biçimi için takvim/README.md dosyasına bakın.
 """
 import json, os, re, sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "design"))
-import ornek_veri as V
 
+BN = "https://biletinial.com/tr-tr/"
+CK = "https://kultursanat.cankaya.bel.tr/kultur-sanat/"
+CM = "https://www.cermodern.org/"
 KB = "https://konserbilet.com/etkinlikler/"
 OG = "https://www.oggusto.com/etkinlik-rehberi/"
 BP = "https://www.beyazperde.com/filmler/"
@@ -30,7 +31,7 @@ ANKARA = f"""
 28|20.00|k|Hans Zimmer’in Müziği: Lords of the Sound|MEB Şura Salonu|₺1.580+|{KB}zimmerin-muzigi-lords-of-the-sound-meb-sura-salonu-2026-12-28-bubilet
 29|20.00|k|Yeni Yıl Konseri|CSO Ada||{KB}yeni-yil-konseri-cso-ada-ankara-bankkart-mavi-salon-2026-12-29-biletinial
 31|21.00|k|Redd: Yılbaşı Özel|Jolly Joker|₺1.425+|{KB}redd-yilbasi-ozel-jolly-joker-ankara-2026-12-31-biletix
-19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi|₺900+|{V.BN}tiyatro/soyka-benim-hikayem
+19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi|₺900+|{BN}tiyatro/soyka-benim-hikayem
 """
 ISTANBUL = f"""
 18|20.30|s|Fındıkkıran: Imperial Russian Ballet|Lütfi Kırdar||{OG}the-imperial-russian-ballet-company-the-nutcracker-findikkiran-balesi
@@ -86,14 +87,14 @@ SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıc
     ("ankara", "Kuzey Masalı Kış Festivali", "Congresium", "", "2026-12-27", "₺650+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
     ("ankara", "Wonderluma Yılbaşı Köyü", "Cepa AVM", "", "2027-01-03", "₺400+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
     ("ankara", "Inside Out", "CerModern", "", "2026-12-20", "", "https://www.cermodern.org/sinasi-bozatli-inside-out", 0),
-    ("ankara", "CerModern Yılbaşı Pazarı", "CerModern", "2026-12-24", "2026-12-29", "", V.CM + "cermodern-yilbasi-pazari", 0),
-    ("ankara", "Okan Koparan: Bir Kıyı Gezintisi", "Fikret Otyam SM", "", "2026-12-25", "Ücretsiz", V.CK + "okan-koparan-bir-kiyi-gezintisi", 0),
+    ("ankara", "CerModern Yılbaşı Pazarı", "CerModern", "2026-12-24", "2026-12-29", "", CM + "cermodern-yilbasi-pazari", 0),
+    ("ankara", "Okan Koparan: Bir Kıyı Gezintisi", "Fikret Otyam SM", "", "2026-12-25", "Ücretsiz", CK + "okan-koparan-bir-kiyi-gezintisi", 0),
     ("ankara", "Gönül Bağı", "Galeri Nev", "", "2026-12-26", "", "https://galerinev.art/tr/gonul-bagi", 0),
-    ("ankara", "Boyalı Yüzlü Rahipler, Çocuk Keşişler", "Zülfü Livaneli KM", "", "2026-12-30", "Ücretsiz", V.SERGI[2]["url"], 0),
+    ("ankara", "Boyalı Yüzlü Rahipler, Çocuk Keşişler", "Zülfü Livaneli KM", "", "2026-12-30", "Ücretsiz", "https://kultursanat.cankaya.bel.tr/kultur-sanat/boyali-yuzlu-rahipler-cocuk-kesisler", 0),
     ("ankara", "Botanica: Anadolu’nun Bitkileri", "Erimtan Müzesi", "", "2027-01-10", "", "https://erimtanmuseum.org/tr/sureli-sergiler", 1),
-    ("ankara", "BRHD 56. Yıl Büyük Sergisi", "Çağdaş Sanatlar Merkezi", "2026-12-19", "2027-01-10", "Ücretsiz", V.CK + "brhd-56-yil-buyuk-sergisi", 0),
+    ("ankara", "BRHD 56. Yıl Büyük Sergisi", "Çağdaş Sanatlar Merkezi", "2026-12-19", "2027-01-10", "Ücretsiz", CK + "brhd-56-yil-buyuk-sergisi", 0),
     ("ankara", "Sonsuzun Küçük Halleri", "Anna Laudel", "", "2027-01-23", "", "https://annalaudel.gallery/exhibitions/tugce-dirilittle-pieces-of-infinity-november-27-2026-january-23-2027ankara/", 0),
-    ("ankara", "Bir Şehir Kurmak: Ankara 1923–1933", "Çağdaş Sanatlar Merkezi", "", "2027-02-28", "", V.SERGI[3]["url"], 0),
+    ("ankara", "Bir Şehir Kurmak: Ankara 1923–1933", "Çağdaş Sanatlar Merkezi", "", "2027-02-28", "", "https://kultursanat.cankaya.bel.tr/kultur-sanat/bi-r-sehi-r-kurmak-ankara-1923-1933", 0),
     ("ankara", "Petrikor", "Müze Evliyagil", "", "2027-07-11", "", "https://www.muzeevliyagil.com/", 0),
     ("ankara", "Başyapıtlar", "Ankara Resim ve Heykel Müzesi", "", "", "", "https://arhm.ktb.gov.tr/Exhibitions/Detail/4014/-basyapitlar-sergisi", 1),
     ("istanbul", "Galataport Yılbaşı Pazarı", "Saat Kulesi Meydanı", "2026-11-30", "2027-01-03", "Ücretsiz", "https://www.oggusto.com/yilbasi/istanbul-yilbasi-pazarlari", 0),
@@ -194,7 +195,7 @@ gunde, birlesen = {}, []
 
 def ekle(sehir, tarih, saat, tur, ad, yer, fiyat, url, yildiz=False):
     if "bubilet.com.tr" in url:  # Bubilet iç sayfa bağlantısı için yazılı izin istiyor
-        url = f"https://konserbilet.com/takvim/{list(AYNO)[int(tarih[5:7]) - 1]}-{tarih[:4]}/{sehir}#gun-{int(tarih[8:])}" if tur == "k" else V.BN + "tiyatro/" + ("ankara" if sehir == "ankara" else "istanbul-avrupa")
+        url = f"https://konserbilet.com/takvim/{list(AYNO)[int(tarih[5:7]) - 1]}-{tarih[:4]}/{sehir}#gun-{int(tarih[8:])}" if tur == "k" else BN + "tiyatro/" + ("ankara" if sehir == "ankara" else "istanbul-avrupa")
     for e in gunde.setdefault((sehir, tarih), []):
         if ayni(e, saat, ad, yer):  # ilk gelen kalır, eksik saat ve fiyat tamamlanır
             if not e["saat"] and saat:
@@ -221,13 +222,8 @@ for sehir, metin in (("ankara", ANKARA), ("istanbul", ISTANBUL)):
     for ln in metin.strip().splitlines():
         g, saat, tur, ad, yer, fiyat, url = ln.split("|")
         ekle(sehir, f"2026-12-{g}", saat, tur, ad, yer, fiyat, url)
-for tur, liste in (("k", V.POP[2:3] + V.TURK + V.KLASIK), ("s", V.TIYATRO + V.BALE + V.KOMEDI + V.COCUK), ("f", V.SINEMA[:2]), ("g", V.ATOLYE[:3])):
-    for k in liste:
-        ekle("ankara", f"2026-12-{k['gun']}", (k["saat"] or "").replace("İlk film ", ""), tur, k["ad"], k["yer"].split(",")[0], k["fiyat"], k["url"])
-ekle("ankara", "2027-01-08", "21.00", "k", "Duman", "Congresium", "₺1.200+", KB + "duman-congresium-ankara-2027-01-08-bubilet")
-for y in (V.YILDIZ[1], V.YILDIZ[2], V.YILDIZ[3]):
-    g, ay = y["tarih"].split(",")[0].split(" ")
-    ekle("ankara", f"2027-{dict(Ocak='01', Şubat='02')[ay]}-{int(g):02d}", y["tarih"].split(", ")[1], "k", y["ad"], y["yer"], y["fiyat"], y["url"])
+for r in satirlar("secme_ankara.txt"):
+    ekle(*r)
 for r in satirlar("konserler.txt"):
     s, gunler, saat, ad, kod, fiyat, plat, u, *ek = r + [""]
     sehir, (yer, ys), isaret = {"A": "ankara", "I": "istanbul"}[s], SALON[kod], ek[0]
@@ -235,7 +231,7 @@ for r in satirlar("konserler.txt"):
         ay = {"01": "ocak", "02": "subat", "03": "mart", "04": "nisan", "12": "aralik"}.get(t[5:7], "")
         url = u if u.startswith("http") else f"https://konserbilet.com/takvim/{ay}-{t[:4]}/{sehir}" if u == "@" or ys == "x" else f"{KB}{u or slug(ad)}-{ys}-{t}-{PLAT[plat]}"
         ekle(sehir, t, saat, "s" if "s" in isaret else "k", ad, yer, lira(fiyat), url, "*" in isaret)
-TB = V.BN + "tiyatro/"
+TB = BN + "tiyatro/"
 for sehir, dosya in (("ankara", "sahne_ankara.txt"), ("istanbul", "sahne_istanbul.txt")):
     for gunler, saat, ad, yer, fiyat, u in satirlar(dosya):
         url = TB + (u or ("ankara" if sehir == "ankara" else "istanbul-avrupa"))
@@ -263,7 +259,7 @@ for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:
 for u, ad, ank, ist, bas, bit in satirlar("filmler.txt"):
     for s, f in (("ankara", ank), ("istanbul", ist)):
         if f != "-":
-            surer(s, "f", ad, "Seanslar bağlantıda", "Vizyonda" if bas else "Günleri bağlantıda", lira(f), V.BN + "sinema/" + u, bas and "2026-" + bas, bit and "2026-" + bit,
+            surer(s, "f", ad, "Seanslar bağlantıda", "Vizyonda" if bas else "Günleri bağlantıda", lira(f), BN + "sinema/" + u, bas and "2026-" + bas, bit and "2026-" + bit,
                   ad.startswith(("Dune", "Avengers", "2 Aile", "Rafadan")))
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]

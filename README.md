@@ -13,10 +13,9 @@ Her cuma 09.00'da (İstanbul saati) iki şehir için ayrı, en fazla 2 sayfalık
 | [docs/KARARLAR.md](docs/KARARLAR.md) | Güncel kararlar. Başka belgeyle çelişirse bu geçerlidir |
 | [docs/PLAN.md](docs/PLAN.md) | Kalan işler ve kurallar |
 | [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md) | Taranacak siteler ve izin durumları |
-| [docs/DEVIR.md](docs/DEVIR.md) | İlk devir belgesi (araştırma ve doğruluk kuralları) |
-| `takvim/` | Takvim sayfası (`index.html`), etkinlik listeleri (`*.txt`), veri üretici |
+| [takvim/](takvim/README.md) | Takvim sayfası, etkinlik listeleri, veri üretici ve güncelleme yönergesi |
 | `design/`, `assets/fonts/` | PDF şablonu, örnek PDF ve yazı tipleri |
 
-Takvim verisini yeniden üretmek için: `python3 takvim/ornek_takvim.py`
+Takvim verisini yeniden üretmek için: `python3 takvim/takvim_uret.py`
 
 Ücretli API, ek harcama ve GitHub Actions kullanılmaz.

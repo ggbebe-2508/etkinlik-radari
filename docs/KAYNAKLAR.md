@@ -1,6 +1,6 @@
 # Kaynak Envanteri
 
-Son kontrol: 18 Aralık 2026 · Bu belge `docs/PLAN.md` bölüm 3'ün ayrıntılı hâlidir. Kodlama aşamasında `config/sources.yml` bu listeden üretilir.
+Son kontrol: 18 Aralık 2026 · Kodlama aşamasında programın kaynak listesi bu belgeden hazırlanır.
 
 **Nasıl kontrol edildi:** Her sitenin otomatik ziyaret kuralı (robots.txt) ve bazılarının etkinlik sayfası bulut tarayıcısıyla açıldı. Sistemin kendi kodu henüz hiçbir siteye bağlanmadı; bu, Aşama 2'nin işidir. robots.txt izni, kullanım koşullarının izni demek değildir; koşullar da Aşama 2'de okunur.
 

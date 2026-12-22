@@ -1,0 +1,40 @@
+# şehir|tarih|saat|tür|ad|yer|fiyat|bağlantı  (tür: k konser, s sahne, f sinema, g sergi ve sanat)
+ankara|2026-12-23|20.30|k|Buray|Congresium|₺1.500+*|https://www.bubilet.com.tr/ankara/etkinlik/buray
+ankara|2026-12-21|20.00|k|Semâ Mukabelesi|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16067/16082/vuslatin-753.-yilinda-sem-muk-belesi
+ankara|2026-12-22|20.00|k|“İkrar”: Şah Hatayi Konseri|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16127/16142/-ikrar-sah-hatayi-ozel-konseri
+ankara|2026-12-23|20.00|k|Musikimizin Şaheserleri|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16087/16102/musikimizin-saheserleri
+ankara|2026-12-25|20.00|k|Erol Parlak: Aşk Özünden|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16058/16073/ask-ozunden-erol-parlak-ozel-konseri
+ankara|2026-12-19|19.30|k|Bateri Çocuk Orkestrası: 90’lar|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/15980/15995/serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri
+ankara|2026-12-19|20.00|k|Erdem Özkan: Sinatra ile Bir Gece|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/15986/16001/erdem-ozkan-sinatra-ile-bir-gece
+ankara|2026-12-20|20.00|k|Boğaz’dan Broadway’e: Senfonik Yılbaşı|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16020/16035/bogaz-dan-broadway-e-senfonik-bir-yilbasi
+ankara|2026-12-20|20.00|k|Flütlerin Büyüsü|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16109/16124/flutlerin-buyusu
+ankara|2026-12-22|20.00|k|3 Basses ve Ayça Varlıer: Yeni Yıl|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16012/16027/3-basses-ayca-varlier-yeni-yil-konseri
+ankara|2026-12-23|20.00|k|CSO Sanatçıları: Haydn, Şostakoviç|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16082/16097/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-trio-ism-haydn-sostakovic-jalbert
+ankara|2026-12-24|20.00|k|CSO Yeni Yıl Özel Konseri|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16115/16130/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri
+ankara|2026-12-24|20.00|k|Devlet Çoksesli Korosu|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16125/16140/devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-pacem
+ankara|2026-12-25|20.00|k|Kadın Aşkı ve Hayat (Ankara DOB)|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16092/16107/kadin-aski-ve-hayat-ankara-dob
+ankara|2026-12-19||s|Jan Dark’ın Öteki Ölümü|AST Bilkent Sahne|₺1.400+*|https://biletinial.com/tr-tr/tiyatro/jean-darcin-oteki-olumu
+ankara|2026-12-20||s|Ballı Süt|Atatürk Sanat Merkezi|₺1.250+*|https://biletinial.com/tr-tr/tiyatro/balli-sut
+ankara|2026-12-20||s|Uykusuz Bir Rüya, Salim|Atatürk Sanat Merkezi|₺1.000+|https://biletinial.com/tr-tr/tiyatro/uykusuz-bir-ruya-salim
+ankara|2026-12-21|20.00|s|Fareler ve İnsanlar|Ve Sahne Panora|₺364+*|https://www.bubilet.com.tr/ankara/etkinlik/fareler-ve-insanlar
+ankara|2026-12-21|20.00|s|Sarıkamış Destanı|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16051/16066/sarikamis-destani
+ankara|2026-12-22||s|Ölü Ozanlar Derneği|Ve Sahne Panora|₺500+|https://biletinial.com/tr-tr/tiyatro/olu-ozanlar-dernegi-bsmkt
+ankara|2026-12-23|20.00|s|Hepyek|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek
+ankara|2026-12-24|20.00|s|Gişe (Ankara DT)|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16037/16052/gise-ankara-dt
+ankara|2026-12-25||s|Afife|Congresium|₺1.900+|https://biletinial.com/tr-tr/tiyatro/afife-tiyatro-oyunu
+ankara|2026-12-20|14.30 ve 19.30|s|The Nutcracker (Fındıkkıran)|Congresium|₺1.424+*|https://biletinial.com/tr-tr/tiyatro/the-nutcracker-findikkiran
+ankara|2026-12-20|20.00|s|Yunus Yılmaz: Olay Yeri İnceleme|Nazım Hikmet KM|₺815+|https://www.bubilet.com.tr/ankara/etkinlik/olay-yeri-inceleme
+ankara|2026-12-22||s|Okan Çabalar|Çankaya Sahne|₺1.000+|https://biletinial.com/tr-tr/tiyatro/okan-cabalar
+ankara|2026-12-23|20.30|s|Doğu Demirkol|Nazım Hikmet KM|₺1.500+|https://www.bubilet.com.tr/ankara/etkinlik/dogu-demirkol
+ankara|2026-12-19|14.00|s|Bremen Mızıkacıları|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16030/16045/bremen-mizikacilari-sarkilar-ulkesinde
+ankara|2026-12-19|17.00|s|Küçük Kurbağa|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16096/16111/kucuk-kurbaga
+ankara|2026-12-20|13.00|s|Fındıkkıran Müzikali|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali
+ankara|2026-12-19|10.00|f|Japon Filmleri Festivali|Kült Kavaklıdere|Ücretsiz|https://biletinial.com/tr-tr/mekan/kavaklidere-sinemasi-klt
+ankara|2026-12-19|17.00|f|Toz Bezi: film ve söyleşi|Anatolia Kültür Merkezi||https://jollin.com.tr/etkinlik/toz-bezi-film-gosterimi-ve-soylesi-bp5nnm/
+ankara|2026-12-19|15.00|g|Seramik Bezemelerini Keşfedelim|CSO Ada||https://csoadaankara.gov.tr/tr/event/detail/16075/16090/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim
+ankara|2026-12-19||g|Sabahattin Ali Okumaları|CerModern||https://www.cermodern.org/esikler-turkcenin-yazarlari-sabahattin-ali-okumalari
+ankara|2026-12-20||g|CerEdebiyat Kitap Kulübü|CerModern||https://www.cermodern.org/ceredebiyat-kitap-kulubu
+ankara|2027-01-08|21.00|k|Duman|Congresium|₺1.200+|https://konserbilet.com/etkinlikler/duman-congresium-ankara-2027-01-08-bubilet
+ankara|2027-01-10|21.00|k|Aida Garifullina ve Murat Karahan|Congresium|₺1.497,50+*|https://www.bubilet.com.tr/ankara/etkinlik/aida-garifullina-murat-karahan-yeni-yil-konseri
+ankara|2027-01-30|21.00|k|Kenan Doğulu: Symphonity|Congresium|₺2.000+|https://www.bubilet.com.tr/ankara/etkinlik/kenan-dogulu-symphonity
+ankara|2027-02-05|20.30|k|Selda Bağcan Senfonik|Congresium|₺1.750+|https://www.bubilet.com.tr/ankara/etkinlik/selda-bagcan
