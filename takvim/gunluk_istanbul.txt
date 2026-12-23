@@ -278,6 +278,12 @@
 20.00|Cem Belevi|Çapa Pera|5000
 20.00|Giresun Türküleri ve Notos Halk Oyunları|Sefaköy KSM|0
 #26
+10.00|Winter Playland: aile festivali (çocuk)|Wyndham Grand Kalamış||g|https://www.oggusto.com/etkinlik-rehberi/winter-playland-2026
+14.30|Boncuk Kardan Adam (çocuk atölyesi)|İş Bankası Müzesi|0|g|https://issanat.com.tr/
+11.30|Kar Kristalleri (çocuk atölyesi)|İş Bankası Müzesi|0|g|https://issanat.com.tr/
+14.00|Masal Yolu (çocuk)|İnal Aydınoğlu KM||s|https://devtiyatro.gov.tr/en/calendar
+20.00|Ho Ho Ho Müzikali (çocuk)|Fişekhane||s|https://indigodergisi.com/2026/11/fisekhane-aralik-programi-2026/
+13.00|Elf Müzikali (çocuk)|Fişekhane||s|https://indigodergisi.com/2026/11/fisekhane-aralik-programi-2026/
 18.30|Çelik, Ümit Sayın, Yonca Evcimik ve 90’lar: Wonder Village|Ataköy Marina Arena|||https://wondervillage.com.tr/
 12.00|Kar Küresi Müzikali: Wonder Village (çocuk)|Ataköy Marina Arena||s|https://wondervillage.com.tr/
 11.00|Kahve Konserleri: Broadway’den West End’e|AKM Alt Fuaye|
@@ -342,6 +348,15 @@
 20.00|7 Bölge Ezgiler|Turgut Özal KM|0
 20.00|Doğudan Batıya Çağdaş Besteciler|Yeldeğirmeni Sanat|275
 #27
+10.00|Winter Playland: aile festivali (çocuk)|Wyndham Grand Kalamış||g|https://www.oggusto.com/etkinlik-rehberi/winter-playland-2026
+11.30|Kar Kristalleri (çocuk atölyesi)|İş Bankası Müzesi|0|g|https://issanat.com.tr/
+14.00|Son Ada’nın Çocukları (çocuk)|İnal Aydınoğlu KM||s|https://devtiyatro.gov.tr/en/calendar
+15.00|Merhaba Çocuk (çocuk)|İBB Şehir Tiyatroları||s|https://sehirtiyatrolari.ibb.istanbul/takvim
+13.00|Ketçaplı Spagetti (çocuk)|Kağıthane Sadabad||s|https://sehirtiyatrolari.ibb.istanbul/takvim
+13.00|Sesler Ülkesi (çocuk)|Ümraniye Sahnesi||s|https://sehirtiyatrolari.ibb.istanbul/takvim
+13.00|Masal (çocuk)|Üsküdar Musahipzade Celal||s|https://sehirtiyatrolari.ibb.istanbul/takvim
+13.00|Sevdalı Bulut (çocuk)|Müze Gazhane Sevda Şener||s|https://sehirtiyatrolari.ibb.istanbul/takvim
+17.00|Jingle Bells Müzikali (çocuk)|Fişekhane||s|https://indigodergisi.com/2026/11/fisekhane-aralik-programi-2026/
 18.30|Duman: Wonder Village|Ataköy Marina Arena|||https://wondervillage.com.tr/
 12.00|Ho Ho Ho Müzikali: Wonder Village (çocuk)|Ataköy Marina Arena||s|https://wondervillage.com.tr/
 11.30|Pazar Sabah Konseri: Türk Müziği Dinletisi|Pera Palace|1000

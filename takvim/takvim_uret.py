@@ -160,7 +160,7 @@ def satirlar(dosya):
 
 
 # Çocuk kuralı: adında çocuk ibaresi ya da animasyon olanlar ile adıyla çocuklara yönelik yapımlar
-COCUK = re.compile(r"\(çocuk|çocuk atölye|Çocuk Operası|Çocuk Şarkıları|Çocuk ve Caz|Caz Çocuk|Çocuk Orkestrası|\(animasyon\)|^(Kral Şakir|Rafadan Tayfa|KidConcerts|BabyConcerts|Bremen Mızıkacıları|Küçük Kurbağa|Dalí’den ilham)")
+COCUK = re.compile(r"\(çocuk|çocuk atölye|Çocuk Operası|Çocuk Şarkıları|Çocuk ve Caz|Caz Çocuk|Çocuk Orkestrası|\(animasyon\)|Fındıkkıran|Kuğu Gölü|Slava’s Snow|Yılbaşı Köyü|Yılbaşı Pazarı|Christmas Market|Winter Fair|Winter Wonder|Winter Town$|Winter Village|Yılbaşı Festivali|Kış Festivali|Wonder Village|Yılbaşı ağacı boyama|çocuk atölyesi|^(Kral Şakir|Rafadan Tayfa|KidConcerts|BabyConcerts|Bremen Mızıkacıları|Küçük Kurbağa|Dalí’den ilham)")
 out, suren = [], []
 
 
@@ -260,8 +260,10 @@ out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
 meta = dict(guncelleme="2026-12-23", aylar=aylar)
 for e in out + suren:
-    if COCUK.search(e["ad"]):
-        e["cocuk"] = 1
+    if COCUK.search(e["ad"]) or (e["tur"] == "g" and "bas" in e):  # süren sergi ve pazarlar ailece gezilebilir
+        # konserde yalnız çocuklara yönelik olanlar; yetişkin konseri, mekân adı yüzünden girmesin
+        if e["tur"] != "k" or re.search(r"çocuk|Çocuk|KidConcerts|BabyConcerts", e["ad"]):
+            e["cocuk"] = 1
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")

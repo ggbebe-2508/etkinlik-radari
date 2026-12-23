@@ -93,6 +93,7 @@
 21.00|Elif Canfeza Quartet: Way Out|Last Penny Büklüm|
 20.00|Yedi Renk Anadolu: Yeni Yıl Konseri|Kocatepe KM|0
 #25
+|Hayal Dükkanı (çocuk, DT)|Küçük Tiyatro||s|https://biletinial.com/tr-tr/etkinlik-takvimi/708
 12.00|Capo Christmas Market|Capo Garden|1500|g
 20.00|Hakan Altun|Günay Restaurant|10000
 20.00|Büyük Ev Ablukada Akustik|MEB Şura Salonu|1750
@@ -118,6 +119,8 @@
 18.00|ODTÜ Caz Orkestrası|ODTÜ KKM|0
 23.00|Terrace Christmas Market|Pixel|400|g
 #26
+13.00|Çocuklar için Müzik ve Opera (çocuk)|CSO Ada Mavi Salon||k|https://csoadaankara.gov.tr/tr/Event
+|Yaşam Döngüsü (çocuk, DT)|Küçük Tiyatro||s|https://biletinial.com/tr-tr/etkinlik-takvimi/708
 09.00|Vişnelik Christmas Market|ODTÜ MD Vişnelik||g
 12.00|Capo Christmas Market|Capo Garden|550|g
 15.00|Yeni Yılı Kapımızda Karşılayalım (çocuk)|CSO Ada Fuaye||g
