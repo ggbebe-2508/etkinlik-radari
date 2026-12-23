@@ -12,13 +12,6 @@ KB = "https://konserbilet.com/etkinlikler/"
 OG = "https://www.oggusto.com/etkinlik-rehberi/"
 BP = "https://www.beyazperde.com/filmler/"
 ANKARA = f"""
-18|21.00|k|Cem Adrian|Jolly Joker|₺2.280+|{KB}cem-adrian-jolly-joker-ankara-2026-12-18-biletix
-18|21.00|k|Gökhan Tepe|Congresium|₺502+|{KB}gokhan-tepe-congresium-ankara-2026-12-18-biletix
-19|21.00|k|Berkay|Jolly Joker|₺1.710+|{KB}berkay-jolly-joker-ankara-2026-12-19-biletix
-19|21.00|k|Gaye Su Akyol|Holly Stone|₺1.350+|{KB}gaye-su-akyol-konseri-holly-stone-performance-hall-ankara-2026-12-19-bubilet
-19|22.00|k|Ceylan Ertem|SoldOut|₺799+|{KB}ceylan-ertem-soldout-ankara-2026-12-19-biletix
-20|20.00|k|Dolu Kadehi Ters Tut|Jolly Joker|₺1.710+|{KB}dolu-kadehi-ters-tut-jolly-joker-ankara-2026-12-20-biletix
-20|21.00|k|Son Uçurtma: 10. Yıl|IF Tepe Prime|₺275+|{KB}son-ucurtma-10-yil-konseri-if-performance-hall-tepe-prime-2026-12-20-biletix
 23|21.45|k|Emre Nalbantoğlu|IF Performance Hall|₺599+|{KB}emre-nalbantoglu-if-performance-hall-2026-12-23-biletix
 24|20.30|k|Gökhan Türkmen|Nazım Hikmet KM|₺3.000+|{KB}gokhan-turkmen-yenimahalle-nazim-hikmet-km-genco-erkal-sahnesi-2026-12-24-bubilet-bubilet-id-245690
 24|21.00|k|Mert Demir|Congresium|₺900+|{KB}mert-demir-congresium-ankara-2026-12-24-biletix
@@ -31,32 +24,8 @@ ANKARA = f"""
 28|20.00|k|Hans Zimmer’in Müziği: Lords of the Sound|MEB Şura Salonu|₺1.580+|{KB}zimmerin-muzigi-lords-of-the-sound-meb-sura-salonu-2026-12-28-bubilet
 29|20.00|k|Yeni Yıl Konseri|CSO Ada||{KB}yeni-yil-konseri-cso-ada-ankara-bankkart-mavi-salon-2026-12-29-biletinial
 31|21.00|k|Redd: Yılbaşı Özel|Jolly Joker|₺1.425+|{KB}redd-yilbasi-ozel-jolly-joker-ankara-2026-12-31-biletix
-19|20.30|s|Soyka: Benim Hikayem|Tatbikat Sahnesi|₺900+|{BN}tiyatro/soyka-benim-hikayem
 """
 ISTANBUL = f"""
-18|20.30|s|Fındıkkıran: Imperial Russian Ballet|Lütfi Kırdar||{OG}the-imperial-russian-ballet-company-the-nutcracker-findikkiran-balesi
-18|20.30|s|Sevgili Arsız Ölüm: Dirmit|Moda Sahnesi||https://onedio.com/haber/14-20-aralik-istanbul-tiyatro-rehberi-bu-hafta-izleyebileceginiz-10-oyun-1402304
-18|21.00|k|Ebru Gündeş|Volkswagen Arena|₺990+|{KB}ebru-gundes-beraber-soyluyoruz-volkswagen-arena-2026-12-18-biletix
-18|21.00|k|Jakuzi|Blind İstanbul||{OG}jakuzi
-18|19.00|g|Bir Yerin Resmi: atölye|Pera Müzesi||https://peramuzesi.org.tr/pera-ogrenme/atolye/bir-yerin-resmi/8296
-19|20.30|k|Resa Saffa Park|Zorlu PSM %100 Studio|₺1.165+|https://organizone.com.tr/mekan/zorlu-psm-100-studio-istanbul-avrupa
-19|21.00|k|Yıldız Tilbe|Jolly Joker Vadistanbul|₺2.280+|{KB}yildiz-tilbe-jolly-joker-vadistanbul-2026-12-19-biletix
-19|22.00|k|Cem Adrian|IF Beşiktaş|₺1.100+|{KB}cem-adrian-konseri-if-performance-hall-besiktas-2026-12-19-bubilet
-19|16.00 ve 20.30|s|Sevgili Arsız Ölüm: Dirmit|Moda Sahnesi||https://onedio.com/haber/14-20-aralik-istanbul-tiyatro-rehberi-bu-hafta-izleyebileceginiz-10-oyun-1402304
-19|20.30|s|Meçhul Paşa|Kadıköy Eğitim Sahnesi||https://onedio.com/haber/14-20-aralik-istanbul-tiyatro-rehberi-bu-hafta-izleyebileceginiz-10-oyun-1402304
-19|13.30|g|Dalí’den ilham alan atölyeler|İBB Dijital Deneyim Merkezi||{OG}cocuklar-ve-yetiskinler-icin-daliden-ilham-alan-atolyeler
-20|17.00|k|Bergüzar Korel|Palladium Ataşehir|Ücretsiz|{KB}berguzar-korel-konseri-palladium-atasehir-kure-dis-alani-2026-12-20-ucretsiz
-20|21.00|k|Duman|Volkswagen Arena|₺1.300+|{KB}duman-volkswagen-arena-2026-12-20-bubilet
-20|21.00|k|Evgeny Grinko|Maximum Uniq Hall|₺1.393+|{KB}evgeny-grinko-maximum-uniq-hall-2026-12-20-biletix
-20|18.00|s|Cimri|Fişekhane||https://onedio.com/haber/14-20-aralik-istanbul-tiyatro-rehberi-bu-hafta-izleyebileceginiz-10-oyun-1402304
-20|19.30|s|Amadeus: Veda|Zorlu PSM|₺1.995+|https://biletsirasi.com/mekan/zorlu-psm-turkcell-sahnesi
-20||f|Dekalog gösterimi|Atlas Sineması||https://jollin.com.tr/othoncinema/
-21|19.30|s|Paris! The Show|Zorlu PSM|₺950+|{KB}paris-the-show-turkcell-sahnesi-2026-12-21-biletinial
-21|20.30|s|Nezihe Meriç: Yaşamak Denince|İş Sanat||{OG}nezihe-meric-hikaye-dinletisi-yasamak-denince-is-sanat
-21|20.30|k|Nurettin Rençber|MOİ Sahne|₺1.150+|{KB}nurettin-rencber-mall-of-istanbul-moi-sahne-2026-12-21-biletix
-22|20.00|k|Pelin Halkacı Akın ve İris Şentürker|CRR|₺66+|{KB}pelin-halkaci-akin-and-iris-senturker-crr-concert-hall-2026-12-22-biletix
-22|20.00|s|Kanlı Nigar Müzikali|Bostancı Gösteri Merkezi||{OG}kanli-nigar-muzikali-tiyatro
-22|20.30|s|Bir Aile Provası|Zorlu PSM Platinum||{OG}bir-aile-provasi
 23|21.00|k|Simge Akustik|Anadolu Auditorium|₺1.644+|{KB}simge-sagin-konseri-asim-kocabiyik-anadolu-auditorium-2026-12-23-bubilet
 23|20.00|k|BaBa ZuLa|Forsa PSM||{KB}baba-zula-forsa-performans-sanatlari-merkezi-2026-12-23-biletinial
 23|20.30|s|Aksak Deliryum|Alan Kadıköy||{OG}aksak-deliryum
@@ -87,7 +56,6 @@ SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıc
     ("ankara", "Kuzey Masalı Kış Festivali", "Congresium", "", "2026-12-27", "₺650+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
     ("ankara", "Ankara Kış Festivali (buz pisti)", "Bilkent Center", "2026-12-18", "2026-12-27", "₺750+", "https://fitifititunali.com/ankara-yilbasi-etkinlikleri/", 0),
     ("ankara", "Wonderluma Yılbaşı Köyü", "Cepa AVM", "", "2027-01-03", "₺400+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
-    ("ankara", "Inside Out", "CerModern", "", "2026-12-20", "", "https://www.cermodern.org/sinasi-bozatli-inside-out", 0),
     ("ankara", "CerModern Yılbaşı Pazarı", "CerModern", "2026-12-24", "2026-12-29", "", CM + "cermodern-yilbasi-pazari", 0),
     ("ankara", "Okan Koparan: Bir Kıyı Gezintisi", "Fikret Otyam SM", "", "2026-12-25", "Ücretsiz", CK + "okan-koparan-bir-kiyi-gezintisi", 0),
     ("ankara", "Gönül Bağı", "Galeri Nev", "", "2026-12-26", "", "https://galerinev.art/tr/gonul-bagi", 0),

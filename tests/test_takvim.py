@@ -5,7 +5,7 @@ from datetime import date
 
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 JSON = os.path.join(KOK, "takvim", "etkinlikler.json")
-YASAK = ("biletix.com", "bubilet.com.tr")
+YASAK = ("biletix.com", "bubilet.com.tr", "bulbi.co", "oazis.app")
 
 
 def tarih_mi(t):

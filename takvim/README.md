@@ -20,8 +20,12 @@ Yayındaki sayfa: https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX (herkese aç
 
 Tür: `k` konser, `s` sahne, `f` sinema, `g` sergi ve sanat. Günlük listede tür boşsa konserdir; bağlantı boşsa konserbilet gün sayfası yazılır.
 
+Çocuk filtresi: adına `(çocuk)` ya da `(animasyon)` yazılan kayıt kendiliğinden girer; yaş sınırı biliniyorsa `(çocuk, 4+)` yazılır. Aileye uygun bale ve festival adları `takvim_uret.py` içindeki `AILE` kuralındadır.
+
+Geçmiş günlerin satırları takvimde görünmez; güncellerken silinir.
+
 Oyunda her tarih tek tek yazılır; aralık yazılmaz. Film günleri Biletinial şehir listesinde `?date=25-12-2026&enddate=25-12-2026` süzgeciyle okunur.
 
-İlk haftanın kayıtları, sergiler ve yeni filmler `takvim_uret.py` içindeki `ANKARA`, `ISTANBUL`, `SUREN` ve `FILM` listelerindedir.
+İlk seçkinin kalan kayıtları, sergiler ve yeni filmler `takvim_uret.py` içindeki `ANKARA`, `ISTANBUL`, `SUREN` ve `FILM` listelerindedir.
 
 Yıl şimdilik kodda sabit: aylar Aralık 2026 – Kasım 2027.

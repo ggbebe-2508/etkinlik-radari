@@ -99,6 +99,8 @@ Kurallar: Bot kontrolü zorlanmaz. Yasaklı bölümlere girilmez. "Yalnız kod" 
 | Kaynak | Adres | Neden | Durum |
 |---|---|---|---|
 | etkinlik.io | etkinlik.io | Otomatik ziyareti engelledi | **Kullanılmayacak** |
+| Bulbi | bulbi.co | Sözleşmesi (6.2.2, 16.2) otomatik okumayı ve içeriğin izinsiz kullanımını yasaklıyor | **Kullanılmayacak** |
+| Oazis | oazis.app | Koşulları robotla ve toplu kopyalamayı yasaklıyor | **Kullanılmayacak** |
 | Etimesgut Belediyesi | etimesgut.bel.tr | robots.txt, Google dışındaki otomatik ziyareti yasaklıyor | **Kullanılmayacak** |
 | Kültür Portalı | kulturportali.gov.tr | Yapay zekâ araçlarını adıyla yasaklıyor; sistem Claude üzerinden çalışacağı için kullanılmaz | **Kullanılmayacak** |
 
@@ -134,6 +136,16 @@ Erişim kontrolü Aşama 2'de yapılacak.
 **Biletinial sinema sayfaları (bulut tarayıcısıyla ölçüldü, 18 Aralık):** `/tr-tr/sinema/ankara` 20 film, `/tr-tr/sinema/istanbul-avrupa` 35 film gösterdi. Film sayfasında şehir seçilince gün gün salon ve seans saatleri çıkıyor. İstanbul Anadolu listesi ayrıdır, henüz okunmadı.
 
 **Genel keşif (etkinlik ve bilet karşılaştırma siteleri):** konserbilet.com (şehir ve ay takvimi okundu), biletsirasi.com, konserebilet.com, organizone.com.tr, oggusto.com, onedio.com haftalık rehberleri. Yalnızca keşif ve eksik kontrolü içindir; kayıt asıl bilet ya da mekân sayfasından doğrulanır.
+
+## Çocuk etkinlikleri (23 Aralık 2026'da eklendi)
+
+| Kaynak | Ne için | Not |
+|---|---|---|
+| biletinial.com/en-tr/etkinlikleri/biletinial-kids | İki şehir: çocuk oyunları | İlk 20 kayıt okunuyor, gerisi düğmeyle açılıyor |
+| sehirtiyatrolari.ibb.istanbul/takvim | İstanbul: pazar günü çocuk oyunları | Yaş sınırı haftalık basın bülteninde |
+| csoadaankara.gov.tr | Ankara: çocuk konseri, oyun, atölye | |
+| bilettakvimi.com (mekân sayfaları) | Ankara Çayyolu Sahne | Koşullarında robot yasağı görülmedi; içerik izinsiz kopyalanmaz |
+| oggusto.com, fitifititunali.com, indigodergisi.com | Yılbaşı ve festival programı | Yalnızca keşif |
 
 ## 7. Ekleme sırası
 

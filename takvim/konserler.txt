@@ -71,9 +71,6 @@ A|2027-05-04||Morpheus|sol||b|https://saatolog.com.tr/kultur-sanat/2027-konser-t
 A|2027-05-11||Antimatter|sol|1000|b|https://eventpal.co/blog/yabanci-konserler-2027
 A|2027-05-28|21.00|Nevermore|mil|2000|b|https://eventpal.co/blog/yabanci-konserler-2027
 A|2027-06-16|21.30|Beirut|cer|1850|b|https://eventpal.co/ankara/etkinlikler/beirut--w8scyZ5g|*
-I|2026-12-19|21.00|Ebru Gündeş|vwa|990|b|ebru-gundes-beraber-soyluyoruz
-I|2026-12-19|21.00|Levent Yüksel|jat|2850|i|
-I|2026-12-20|21.00|Derya Bedavacı|bsh|1637|b|
 I|2026-12-25|21.00|Ferhat Göçer: Aldırma Gönül|zpl|927|b|
 I|2026-12-25|20.30|Aşkın Nur Yengi|bgm||b|https://www.oggusto.com/etkinlik-rehberi/askin-nur-yengi-konseri
 I|2026-12-26|21.00|Yıldız Tilbe|jka|2850|b|

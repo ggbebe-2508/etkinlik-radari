@@ -4,7 +4,7 @@
 12-25|20.30|Soyka: Benim Hikayem|Claphall|877|soyka-benim-hikayem
 01-28 01-29|20.30|Soyka: Benim Hikayem|Claphall|987|soyka-benim-hikayem
 01-17|18.00|Fabrikada Cinayet|MOİ Sahne|448|fabrikada-cinayet
-12-22 01-10|20.30|Yunus Emre Gündüz|Infiniti Comedy Club|504|yunus-emre-gunduz-stand-up
+01-10|20.30|Yunus Emre Gündüz|Infiniti Comedy Club|504|yunus-emre-gunduz-stand-up
 01-02|19.00|Yunus Emre Gündüz|The Maltica|336|yunus-emre-gunduz-stand-up
 01-13 01-27|20.00|Yunus Emre Gündüz|The Maltica|336|yunus-emre-gunduz-stand-up
 03-17 03-18 03-19|20.30|Slava’s Snow Show|Zorlu PSM|1995|slavas-snow-show
@@ -16,7 +16,6 @@
 01-17|18.00|Cimri|Fişekhane|1568|cimri-fskhne
 01-14 03-22|20.30|Amadeus: Veda Turnesi|Zorlu PSM|1695|amadeus-piu
 04-11|19.30|Amadeus: Veda Turnesi|AKM Opera Salonu|1695|amadeus-piu
-12-22|20.30|Baba|Leyla Gencer Sahnesi|2520|baba-oyunu
 12-23 12-24 01-06|20.30|Baba|Caddebostan KM|2800|baba-oyunu
 01-27|20.30|Baba|Paribu Art|1750|baba-oyunu
 01-13|20.30|Doğu Ekspresinde Cinayet|Cennet KSM|1250|dogu-ekspresinde-cinayet-
@@ -35,7 +34,6 @@
 02-12|20.30|Düş Payı|Sahne Dragos|1370|dus-payi
 02-19|20.30|Düş Payı|Kadıköy Eğitim Sahnesi|1370|dus-payi
 02-25|20.30|Düş Payı|KKM Gönül Ülkü Sahnesi|1370|dus-payi
-12-22|20.30|Ali Congun: Adliye Çayı|Kadıköy Eğitim Sahnesi|1120|ali-congun-adliye-cayi-stand-up
 12-24|20.30|Ali Congun: Adliye Çayı|Sahne Dragos|1120|ali-congun-adliye-cayi-stand-up
 01-23|20.30|Ali Congun: Adliye Çayı|MOİ Sahne|1120|ali-congun-adliye-cayi-stand-up
 01-26|20.30|Ali Congun: Adliye Çayı|İdris Güllüce KM|1120|ali-congun-adliye-cayi-stand-up
@@ -46,13 +44,12 @@
 02-11|21.00|Ali Congun: Adliye Çayı|Bülent Ecevit KM|1120|ali-congun-adliye-cayi-stand-up
 03-23|20.30|Ali Congun: Adliye Çayı|Adem Baştürk KM|1120|ali-congun-adliye-cayi-stand-up
 04-04|20.30|Ali Congun: Adliye Çayı|Dr. Enver Ören KM|1120|ali-congun-adliye-cayi-stand-up
-12-22 01-13 01-23 01-27|20.00|İki Bekar|Duru Ataşehir|1370|iki-bekar-es
+01-13 01-23 01-27|20.00|İki Bekar|Duru Ataşehir|1370|iki-bekar-es
 01-10|20.00|İki Bekar|Kadıköy Eğitim Sahnesi|2250|iki-bekar-es
 01-31|19.30|İki Bekar|Zorlu PSM Platinum|2250|iki-bekar-es
 02-03|20.30|İki Bekar|Sancaktepe Kongre Merkezi|2250|iki-bekar-es
 02-16|20.30|İki Bekar|MOİ Sahne|2000|iki-bekar-es
 02-25|20.30|İki Bekar|Ses 1885|2250|iki-bekar-es
-12-22|20.30|Konken Partisi|Caddebostan KM|1084|konken-partisi
 01-14|20.30|Konken Partisi|Trump Sahne|1355|konken-partisi
 01-15|20.30|Konken Partisi|Kadıköy Eğitim Sahnesi|1500|konken-partisi
 01-16|20.30|Konken Partisi|İnal Aydınoğlu KM|1000|konken-partisi
@@ -78,15 +75,9 @@
 02-09|20.30|Sevgili Arsız Ölüm: Dirmit|Paribu Art||sevgili-arsiz-olum-dirmit-moda
 02-13|16.00 ve 20.30|Sevgili Arsız Ölüm: Dirmit|Moda Sahnesi|997|sevgili-arsiz-olum-dirmit-moda
 02-14|16.00|Sevgili Arsız Ölüm: Dirmit|Moda Sahnesi|997|sevgili-arsiz-olum-dirmit-moda
-12-19 12-20||Fındıkkıran: Imperial Russian Ballet|Lütfi Kırdar|1700|the-imperial-russian-ballet-company-the-nutcracker-findikkiran-balesi
 12-24 12-25 12-26||Fındıkkıran: State Ballet of Georgia|Zorlu PSM|1603|the-nutcracker-findikkiran
-12-19|20.30|Her Şey Biraz Yalan|Fişekhane||her-sey-biraz-yalan
-12-22|20.30|Ali Poyrazoğlu: Şıngır Şıngır Beyoğlu|Zorlu PSM Platinum|1750|ali-poyrazoglu-singir-singir-beyoglu
 12-27|13.00|Küçük Kara Balık (çocuk)|Caddebostan KM||kucuk-kara-balik-bkt
-12-20||Kanlı Nigar Müzikali|İstanbul Kongre Merkezi|1250|kanli-nigar-muzikali
 01-20||Kanlı Nigar Müzikali|Bostancı Gösteri Merkezi|1500|kanli-nigar-muzikali
-12-21|20.30|Özgür Turhan: Yepyenisi|Trump Sahne|1120|ozgur-turhan-yepyenisi
-12-22|20.30|Özgür Turhan: Yepyenisi|Hoca Ahmet Yesevi KM|1120|ozgur-turhan-yepyenisi
 12-24|20.30|Özgür Turhan: Yepyenisi|Sancaktepe Eyüp Sultan KM|1120|ozgur-turhan-yepyenisi
 12-27|20.30|Özgür Turhan: Yepyenisi|Sahne Dragos|1120|ozgur-turhan-yepyenisi
 01-06|20.30|Özgür Turhan: Yepyenisi|Kozzy|1120|ozgur-turhan-yepyenisi
@@ -104,13 +95,12 @@
 01-08|20.30|7 Kocalı Hürmüz Müzikali|Zorlu PSM|1350|7-kocali-hurmuz-muzikali
 01-15||7 Kocalı Hürmüz Müzikali|Bostancı Gösteri Merkezi|1350|7-kocali-hurmuz-muzikali
 01-10 01-15 01-25 01-27||Devlerin Savaşı|Birden fazla sahne|1500|devlerin-savasi
-12-22||Bir Baba Hamlet|Sancaktepe Kongre Merkezi|1250|bir-baba-hamlet
 01-11 02-11 02-17||Bir Baba Hamlet|Birden fazla sahne|1178|bir-baba-hamlet
 01-11 01-12||Satıcının Ölümü|Zorlu PSM|1750|saticinin-olumu-tiyatro-oyunu
 01-13||Bulaşıkçılar|Leyla Gencer Sahnesi|1500|bulasikcilar
 01-13 01-14||Babamı Kim Öldürdü|Moda Sahnesi|650|babami-kim-oldurdu-tyndn
 01-16||Babamı Kim Öldürdü|Fişekhane|750|babami-kim-oldurdu-tyndn
-12-22 01-20 01-21||Veda Yemeği|Birden fazla sahne|1000|veda-yemegi
+01-20 01-21||Veda Yemeği|Birden fazla sahne|1000|veda-yemegi
 01-10 01-15 01-22 02-26 04-04||Kirli Sepeti|Birden fazla sahne|900|kirli-sepeti
 01-22||Still Standing: Uraz Kaygılaroğlu|Zorlu PSM|1500|still-standing-uraz-kaygilaroglu
 01-16 01-24 02-21||Çok Güzel Hareketler 2|Birden fazla sahne|1600|cok-guzel-hareketler
@@ -119,8 +109,8 @@
 01-14||Sesler: Salih Bademci|Maximum Uniq Hall|1500|sesler-salih-bademci-bkm
 01-18||Sesler: Salih Bademci|DasDas|1150|sesler-salih-bademci
 03-15||Sesler: Salih Bademci|Leyla Gencer Sahnesi|900|sesler-salih-bademci
-12-21 01-14 04-22||Ölü Ozanlar Derneği|Birden fazla sahne|600|olu-ozanlar-dernegi-bsmkt
-12-20 12-23 01-10 01-27 01-31 02-23||Miray Akovalıgil: Ya Bende Bir Şey Yoksa?|Birden fazla sahne|800|miray-akovaligil-ya-bende-bir-sey-yoksa
+01-14 04-22||Ölü Ozanlar Derneği|Birden fazla sahne|600|olu-ozanlar-dernegi-bsmkt
+12-23 01-10 01-27 01-31 02-23||Miray Akovalıgil: Ya Bende Bir Şey Yoksa?|Birden fazla sahne|800|miray-akovaligil-ya-bende-bir-sey-yoksa
 12-24 01-20 01-25||Eşyanın Tabiatı|Birden fazla sahne|1250|esyanin-tabiati
 12-24 01-20 02-25||Koku|Trump Sahne|750|koku
 12-25 01-16||Güzel Son|Semaver Kumpanya|1000|guzel-son-
@@ -132,7 +122,6 @@
 01-15||12 Numaralı Adam|Barış Manço KM|1690|12-numarali-adam
 01-15||Seda Yüz Stand Up|Şişli Tiyatrosu|850|seda-yuz-stand-up-
 02-01||Süt Kardeşler|Trump Sahne|1000|sut-kardesler
-12-19||İte Kaka|Birden fazla sahne|1200|ite-kaka-ss
 02-17||Şebbaz|Birden fazla sahne|2000|sebbaz
 01-10||Kötü Bir Gün|Kozzy|1000|kotu-bir-gun-soldoutevent
 01-15 01-16 01-17||Şirreti Evcilleştirmek|Moda Sahnesi|650|sirreti-evcillestirmek

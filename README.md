@@ -2,7 +2,7 @@
 
 İki şehir için haftalık PDF ve [etkinlik takvimi](https://claude.ai/artifact/T42Jh4yrnqoypGU6acghNX).
 
-**Durum (22 Aralık 2026):** Takvim yayında, elle güncelleniyor. Ankara PDF'i örnek aşamasında.
+**Durum (23 Aralık 2026):** Takvim yayında, elle güncelleniyor. Ankara PDF'i örnek aşamasında.
 
 | Dosya | İçerik |
 |---|---|

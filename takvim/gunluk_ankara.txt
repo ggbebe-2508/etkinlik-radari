@@ -1,77 +1,5 @@
 # konserbilet.com Ankara takvimi, gün gün tam liste (18.12.2026 okundu). Biçim gunluk_istanbul.txt ile aynı.
 @aralik-2026
-#18
-19.00|Demet Akalın: Wonderluma Yılbaşı Köyü|Cepa AVM|750
-20.00|Kalben|MEB Şura Salonu|1100
-20.00|Ebru Yaşar|Günay Restaurant|10000
-20.00|Lola Küba Gecesi|Lola Kitchen and Bar|900
-20.00|CSO: İsmet İnönü’nün Anısına, Brahms|CSO Ada|
-20.00|Yeni Yıl Konseri|Azize Tereza Kilisesi|
-20.00|Alaturka Bir Gece|Kocatepe KM|0
-20.30|Aydın Kahya Band|SAMM’s Bistro|
-20.30|Âşıktan Mektuplar|Necip Fazıl Kısakürek KM|
-20.30|Erken Yılbaşı Partisi: Girls Night|Manja Coffee|250
-21.00|Cem Adrian|Jolly Joker|2280
-21.00|90’lar Türkçe Pop Partisi|Tepe Prime|434
-21.00|Şehinşah|Holly Stone|750
-21.00|Gökhan Tepe|Congresium|502
-21.00|2000’ler Türkçe Pop Partisi|IF Tepe Prime|400
-21.00|Pre-Christmas Party: Turkish Edition|Onyx Afro Club|950
-21.00|Pop Club Throwback Party|Social Stage|450
-21.30|Pink Girls Night|Milyon|280
-21.30|Soul Grinders|The Clubhouse Jazz Bar|700
-22.00|DJ Hakan Küfündür: 90’lar 2000’ler Pop|SoldOut|499
-22.00|Arctic Monkeys Tribute|Kulüp Müjgan|450
-22.00|The Bus|Yeri bağlantıda|1000
-22.45|Hovarda|İcaz Restoran|300
-23.00|Berlin Frequency|Pixel Teras|250
-#19
-14.00|Bremen Mızıkacıları Şarkılar Ülkesinde (çocuk)|CSO Ada Mavi Salon||s
-15.00|Seramik Bezemelerini Keşfedelim (çocuk)|CSO Ada Fuaye||g
-17.00|Melis Fis|Nazım Hikmet KM|3000
-17.00|Küçük Kurbağa (çocuk)|CSO Ada Fuaye||s
-18.00|Şan ve Piyano Resitali|Gökyay Satranç Müzesi|
-19.00|Hazardous, Omitten, Wrackpact, Habis|Haymatlos|600
-19.30|Serdar Ceylan Bateri Çocuk Orkestrası|CSO Ada|
-19.30|Tuval Boyama Workshop|Ankara French Club|400|g
-20.00|Madrigal|Milyon|338
-20.00|Özcan Deniz|Günay Restaurant|10000
-20.00|Erdal Erzincan ve Kayhan Kalhor|MEB Şura Salonu|1375
-20.00|Erdem Özkan: Sinatra ile Bir Gece|CSO Ada Mavi Salon|
-20.00|Bilkent Xmas Party|JW Marriott|785
-20.00|Maiden Turkey|Manhattan Bar|
-20.30|Paparazzi Night|Jimmy’s|450
-21.00|Berkay|Jolly Joker|1710
-21.00|90’lar Türkçe Pop Partisi|IF Performance Hall|325
-21.00|Türkçe Pop Partisi|Tepe Prime|
-21.00|Sattas|Kulüp Müjgan|
-21.00|Gaye Su Akyol|Holly Stone|1350
-21.30|Euro Party: Geçmişe Yolculuk|Route|300
-22.00|Ceylan Ertem|SoldOut|799
-23.00|Techo for Woman Solidarity|Pixel|750
-#20
-13.00|Fındıkkıran Müzikali (çocuk)|CSO Ada Mavi Salon||s
-13.30|Yılbaşı Ağacı Boyama Workshop|Coffee UP|850|g
-19.00|Nar Bayramı: Şeb-i Yelda|Vivaldi Park Otel|
-20.00|Dolu Kadehi Ters Tut|Jolly Joker|1710
-20.00|TRT Ankara Çoksesli Koro|CSO Ada Tarihi Salon|
-20.00|Flütlerin Büyüsü|CSO Ada Mavi Salon|
-20.00|Boğaz’dan Broadway’e: Senfonik Bir Yılbaşı|CSO Ada|
-20.00|Sunday In House|IF Performance Hall|350
-21.00|Son Uçurtma: 10. Yıl|IF Tepe Prime|275
-21.00|Kafa Sesi: Düşlem ve Karpela|IF Performance Hall|
-21.00|Kist|İnsula|300
-22.00|Kaptan Kadavra ve I Deny|SoldOut|550
-#21
-20.00|Sarıkamış Destanı|CSO Ada Mavi Salon|
-20.00|Semâ Mukabelesi|CSO Ada|
-20.00|Akustik Muhabbetler|Coffee UP|500
-20.00|Ankara Canerce|Route|600|s
-#22
-20.00|“İkrar”: Şah Hatayi Özel Konseri|CSO Ada Mavi Salon|
-20.00|3 Basses ve Ayça Varlıer|CSO Ada|
-21.00|Baba Mustache|SoldOut|350
-21.00|Trofe, Virane, Sanrı|IF Performance Hall|
 #23
 20.00|Trio’ism: Haydn, Şostakoviç, Jalbert|CSO Ada Mavi Salon|
 20.00|Musikimizin Şaheserleri|CSO Ada Tarihi Salon|
@@ -121,9 +49,9 @@
 18.00|ODTÜ Caz Orkestrası|ODTÜ KKM|0
 23.00|Terrace Christmas Market|Pixel|400|g
 #26
-14.00|Bilim Karnavalı (çocuk, 3+)|AKM Çukurambar|380|s|https://bulbi.co/tr/event/bilim-karnavali-6a9ab3c461f301ff20e2b88f
-15.00|Pamuk Prenses ve Sihirli Ayna (çocuk, 5+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/pamuk-prenses-ve-sihirli-ayna-6b16ac6dc7cf7f381fa2e354
-13.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|450|s|https://bulbi.co/tr/event/kucuk-prens-6b16adddc7cf7f381fa33104
+13.00|Afacanlar Sirki (çocuk, 2+)|AKM Sahne Kızılay|672|s|https://biletinial.com/tr-tr/tiyatro/afacanlar-sirki
+15.00|Pamuk Prenses ve Sihirli Ayna (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/pamuk-prenses-ve-sihirli-ayna
+13.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/kucuk-prens-mina
 13.00|Çocuklar için Müzik ve Opera (çocuk)|CSO Ada Mavi Salon||k|https://csoadaankara.gov.tr/tr/Event
 |Yaşam Döngüsü (çocuk, DT)|Küçük Tiyatro||s|https://biletinial.com/tr-tr/etkinlik-takvimi/708
 09.00|Vişnelik Christmas Market|ODTÜ MD Vişnelik||g
@@ -154,9 +82,7 @@
 20.00|Bahadır Özüşen: 30. Sanat Yılı|CSO Ada Tarihi Salon|0
 21.00|Sibel Köse Quintet|SAMM’s Bistro|900
 #27
-16.30|Afacanlar Sirki (çocuk, 2+)|AKM Sahne Kızılay|650|s|https://bulbi.co/tr/event/afacanlar-sirki-cocuk-tiyatrosu-akm-kizilay-6a9aabf461f301ff20e13f02
-13.00|Bam Bam Tam Çocuk Konseri (çocuk, 2+)|AKM Sahne Kızılay|290|k|https://bulbi.co/tr/event/bam-bam-tam-cocuk-konseri-6a9aad0c61f301ff20e155fe
-12.00|Bubble Show (çocuk, 2+)|AKM Çukurambar|650|s|https://bulbi.co/tr/event/bubble-show-6a9aa4ec61f301ff20e0a85c
+14.00|Bloklarla Köy Macerası (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/minecraft-tiyatro
 12.00|Capo Christmas Market|Capo Garden|550|g
 13.30|KidConcerts: Yeni Yılın Sihri|CSO Ada Mavi Salon|
 15.30|BabyConcerts: Yeni Yılın Sihri|CSO Ada Fuaye|
@@ -202,7 +128,8 @@
 #1
 19.30|2000’ler Türkçe Pop Partisi|Tepe Prime|
 #2
-13.00|Pamuk Prenses ve Sihirli Ayna (çocuk, 5+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/pamuk-prenses-ve-sihirli-ayna-6b16ac6dc7cf7f381fa2e354
+15.00|Pamuk Prenses ve Sihirli Ayna (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/pamuk-prenses-ve-sihirli-ayna
+13.00|Bloklarla Köy Macerası (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/minecraft-tiyatro
 14.00|Adel Çocuk Oda Operası Korosu: Yeni Yıl|Ve Sahne Panora|
 19.00|Ferdi Tayfur Anma: Babalar Resitali|CSO Ada Mavi Salon|
 20.00|Türkçe Pop Partisi|Tepe Prime|
@@ -210,7 +137,8 @@
 21.00|Kerimcan Durmaz|Jolly Joker|
 22.00|Can Ozan|Holly Stone|900
 #3
-13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/rapunzel-6b16ade3c7cf7f381fa33176
+15.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/kucuk-prens-mina
+13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/rapunzel-
 13.00|Musa Göçmen Çoksesli Gösteri|CSO Ada Mavi Salon|
 20.00|Barış Manço Tribute Show|CSO Ada Tarihi Salon|
 #4
@@ -229,6 +157,8 @@
 21.30|Noetic Noesis Fest|Kült Sahne|
 22.00|DJ Hakan Küfündür: 90’lar 2000’ler Pop|SoldOut|499
 #9
+15.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/kucuk-prens-mina
+13.00|Bloklarla Köy Macerası (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/minecraft-tiyatro
 15.00|“Fındıkkıran” Sahne Sanatlarında (çocuk)|CSO Ada Mavi Salon||s
 20.00|Türkçe Pop Partisi|Tepe Prime|
 20.00|Yıldızların Altında: Bir Yeşilçam Gecesi|CSO Ada Mavi Salon|
@@ -236,7 +166,7 @@
 20.00|TED Senfoni: Yeni Yıl, Sonat Bağcan|TED Ata Sahne|300
 21.00|90’lar Türkçe Pop Partisi|IF Performance Hall|380
 #10
-13.00|Limon Amca Müzikali (çocuk, 3+)|AKM Sahne Kızılay|380|s|https://bulbi.co/tr/event/bam-bam-tam-limon-amca-muzikali-6b1bfb1e633538a5fe1f014b
+13.00 ve 14.30|Renkli Sesler Çocuk Operası|Çayyolu Sahne|650|s|https://bilettakvimi.com/mekan/ankara-cayyolu-sahne
 13.00|Sevgi Berberi (çocuk)|CSO Ada Mavi Salon||s
 18.00|PERMA|Nazım Hikmet KM|
 20.00|Abdullah Kaymak|CSO Ada Mavi Salon|
@@ -259,6 +189,8 @@
 22.00|DJ Hakan Küfündür: 90’lar 2000’ler Pop|SoldOut|499
 23.00|Meltem Hayırlı|Three Çukurambar|277
 #16
+16.00|Star Paws: Doğa Devriyesi (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/star-paws
+13.00 ve 14.30|Hayal Adası Müzikali (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/hayal-adasi-muzikali
 19.30|Gökhan Erol|Simurg Oyuncuları|
 20.00|Seksendört|Milyon|505
 20.00|Türkçe Pop Partisi|Tepe Prime|
@@ -267,7 +199,8 @@
 21.30|Azize Show|Route|1250|s
 21.30|Boyalı Kuş: Erkin Koray Gecesi|Kült Sahne|
 #17
-13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/rapunzel-6b16ade3c7cf7f381fa33176
+15.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/kucuk-prens-mina
+13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/rapunzel-
 13.00|Kelimelerini Kaybeden Sanatçı (çocuk)|CSO Ada Mavi Salon||s
 20.00|Film Gibi Şarkılar 2|CSO Ada|
 20.00|Yeşilçam Türküleri|CSO Ada Mavi Salon|
@@ -296,6 +229,7 @@
 21.00|Ayyuka: Anason Radyo Lansmanı|IF Performance Hall|700
 22.00|DJ Hakan Küfündür: 90’lar 2000’ler Pop|SoldOut|499
 #23
+13.00|Bloklarla Köy Macerası (çocuk)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/minecraft-tiyatro
 13.00|Kuğu Gölü Müzikali (çocuk)|CSO Ada Mavi Salon||s
 15.00|Ofest Ankara 2027|Milyon|670
 15.00|Bu Hikayedeki G*t Ben Miyim?|Route|700|s
@@ -304,6 +238,7 @@
 21.00|90’lar Türkçe Pop Partisi|IF Performance Hall|380
 21.30|Utku Akkaya|İnsula|300
 #24
+13.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|560|s|https://biletinial.com/tr-tr/tiyatro/kucuk-prens-mina
 |Arı Maya Müzikali (çocuk)|CSO Ada Mavi Salon||s|https://biletinial.com/tr-tr/etkinlik-takvimi/714
 15.00|Ofest Ankara 2027|Milyon|670
 18.00|Muharrem Temiz ve Kutsal Evcimen|Nazım Hikmet KM|
