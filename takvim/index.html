@@ -36,9 +36,9 @@ header h1{font-size:19px;color:var(--altin)}
 #tur{display:flex;flex-wrap:wrap;gap:4px}
 #tur button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;border-radius:22px;font-size:16px}
 #tur button:hover{background:var(--kutu)}
-#tur [aria-pressed=false]:not(#tur-y){opacity:.45;text-decoration:line-through}
+#tur [aria-pressed=false]:not(#tur-y,#tur-c){opacity:.45;text-decoration:line-through}
 .y{color:#fff;font-size:17px;line-height:1}
-#tur #tur-y[aria-pressed=true]{background:#fff;color:var(--ana);font-weight:700}#tur-y[aria-pressed=true] .y{color:#B27A17}
+#tur #tur-c[aria-pressed=true]{background:#fff;color:var(--ana);font-weight:700}#tur #tur-y[aria-pressed=true]{background:#fff;color:var(--ana);font-weight:700}#tur-y[aria-pressed=true] .y{color:#B27A17}
 </style>
 <header><svg id="koltuk" aria-hidden="true"></svg><div class="ic">
 <h1>Etkinlik Radarı takvimi</h1>
@@ -123,14 +123,14 @@ const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElemen
 const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'],GUN=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
 const TUR={k:'Konser',s:'Tiyatro ve sahne',f:'Sinema',g:'Sergi ve sanat'};
 const iki=n=>String(n).padStart(2,'0'),gunYaz=d=>`${d.getFullYear()}-${iki(d.getMonth()+1)}-${iki(d.getDate())}`;
-let bugun=gunYaz(new Date()),yalnizYildiz=false;
+let bugun=gunYaz(new Date()),yalnizYildiz=false,yalnizCocuk=false;
 const genis=matchMedia('(hover:hover) and (min-width:641px)');
 let veri=[],suren=[],tumAy=['2026-12'],aylar=tumAy,ay='2026-12',sehir='ankara',sabit=false,zaman,acik=new Set(Object.keys(TUR));
 try{sehir=localStorage.getItem('radar-sehir')||sehir}catch{}
 if(/^#(ankara|istanbul)$/.test(location.hash))sehir=location.hash.slice(1);
 if(sehir!=='istanbul')sehir='ankara';
 const guvenli=u=>/^https:\/\//.test(u)?u:'#';
-const uygun=e=>e.sehir===sehir&&acik.has(e.tur)&&(!yalnizYildiz||e.yildiz);
+const uygun=e=>e.sehir===sehir&&acik.has(e.tur)&&(!yalnizYildiz||e.yildiz)&&(!yalnizCocuk||e.cocuk);
 // Geçen günler boş kalır. Önce o güne özel etkinlikler, sonra filmler ve sergiler gelir; her grupta Yıldızlar başta
 const her=e=>e.bas?2:e.her?1:0,acikMi=(e,t)=>e.bas<=t&&t<=e.bit&&!(e.kapali&&new Date(t+'T12:00').getDay()===1);
 const gunun=t=>t<bugun?[]:[...veri.filter(e=>e.tarih===t),...suren.filter(e=>acikMi(e,t))].filter(uygun).sort((a,b)=>her(a)-her(b)||(b.yildiz||0)-(a.yildiz||0)||(a.saat||'99').localeCompare(b.saat||'99'));
@@ -175,11 +175,12 @@ function ciz(){document.documentElement.dataset.sehir=sehir;$('sahne').className
    const s=el('span','ilk');L.slice(0,2).forEach(e=>s.append(el('span','',e.ad)));const kalan=L.length>2?`ve ${L.length-2} etkinlik daha`:'';if(kalan)s.append(el('i','',kalan));b.append(s)}
   iz.append(b)}
  koltuk(top);const dolu=!!iz.querySelector('.gun:not(:disabled)');$('bos').hidden=dolu;
- if(!dolu)$('bos').textContent=yalnizYildiz?'Bu ayda Yıldızlar için kayıt yok.':acik.size?'Bu ay için henüz etkinlik eklenmedi.':'Yukarıdan en az bir tür seç.';
+ if(!dolu)$('bos').textContent=yalnizCocuk?'Bu ayda bu seçimle çocuk etkinliği kaydı yok.':yalnizYildiz?'Bu ayda Yıldızlar için kayıt yok.':acik.size?'Bu ay için henüz etkinlik eklenmedi.':'Yukarıdan en az bir tür seç.';
  kapat()}
 
 for(const[t,a]of Object.entries(TUR)){const b=el('button');b.id='tur-'+t;b.setAttribute('aria-pressed','true');b.append(nokta(t),a);b.onclick=()=>{acik.has(t)?acik.delete(t):acik.add(t);b.setAttribute('aria-pressed',acik.has(t));ciz()};$('tur').append(b)}
 {const b=el('button');b.id='tur-y';b.setAttribute('aria-pressed','false');b.title='Yalnızca en çok ilgi görenleri göster';b.append(yildiz(),'Yıldızlar');b.onclick=()=>{yalnizYildiz=!yalnizYildiz;b.setAttribute('aria-pressed',yalnizYildiz);ciz()};$('tur').append(b)}
+{const b=el('button');b.id='tur-c';b.setAttribute('aria-pressed','false');b.title='Yalnızca çocuk etkinliklerini göster';b.textContent='Çocuk';b.onclick=()=>{yalnizCocuk=!yalnizCocuk;b.setAttribute('aria-pressed',yalnizCocuk);ciz()};$('tur').append(b)}
 // Şehirde kaydı olan son aya kadar gezilir
 const ayBul=()=>{const s=[...veri.filter(e=>e.sehir===sehir).map(e=>e.tarih.slice(0,7))].sort().pop()||tumAy[0],bu=bugun.slice(0,7);const A=tumAy.filter(a=>a>=bu&&a<=s);return A.length?A:[bu]};
 document.addEventListener('visibilitychange',()=>{const g=gunYaz(new Date());if(!document.hidden&&g!==bugun){bugun=g;ciz()}});
@@ -198,7 +199,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#izgara',[...veri,...suren
 document.documentElement.dataset.sehir=sehir;koltuk(0);
 fetch('etkinlikler.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(L=>{const m=L[0];tumAy=m.aylar;veri=L.slice(1).filter(e=>e.tarih);suren=L.slice(1).filter(e=>!e.tarih);
  ay=bugun.slice(0,7);
- $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Konser bilgilerinin çoğu konserbilet.com’un günlük listelerinden, oyunlar ve filmler Biletinial’dan alındı; her kayıt kaynağına bağlanır. Bilgiler tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. Filmler gösterildiği, sergiler açık olduğu her güne yazılır. Müzelerin çoğu pazartesi kapalıdır; açık günleri bağlantıdan kontrol et.`;ciz()})
+ $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Konser bilgilerinin çoğu konserbilet.com’un günlük listelerinden, oyunlar ve filmler Biletinial’dan alındı; her kayıt kaynağına bağlanır. Bilgiler tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. Çocuk: adında ya da tanımında çocuklara yönelik olduğu belli olan etkinlikler ve animasyon filmleri; yaş sınırını bağlantıdan kontrol et. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. Filmler gösterildiği, sergiler açık olduğu her güne yazılır. Müzelerin çoğu pazartesi kapalıdır; açık günleri bağlantıdan kontrol et.`;ciz()})
  .catch(()=>{$('bos').hidden=false;$('bos').textContent='Etkinlikler yüklenemedi. Sayfayı yenile.'});
 }
 </script></body></html>

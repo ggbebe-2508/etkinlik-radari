@@ -159,6 +159,8 @@ def satirlar(dosya):
         return [ln.rstrip("\n").split("|") for ln in f if ln.strip() and not ln.startswith("#")]
 
 
+# Çocuk kuralı: adında çocuk ibaresi ya da animasyon olanlar ile adıyla çocuklara yönelik yapımlar
+COCUK = re.compile(r"\(çocuk|çocuk atölye|Çocuk Operası|Çocuk Şarkıları|Çocuk ve Caz|Caz Çocuk|Çocuk Orkestrası|\(animasyon\)|^(Kral Şakir|Rafadan Tayfa|KidConcerts|BabyConcerts|Bremen Mızıkacıları|Küçük Kurbağa|Dalí’den ilham)")
 out, suren = [], []
 
 
@@ -257,6 +259,9 @@ for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:  # sayfa bunları açık o
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
 meta = dict(guncelleme="2026-12-23", aylar=aylar)
+for e in out + suren:
+    if COCUK.search(e["ad"]):
+        e["cocuk"] = 1
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")
