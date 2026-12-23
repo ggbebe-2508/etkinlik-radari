@@ -162,6 +162,7 @@
 21.30|ANAF Xmas Tour|Dorock XL Kadıköy|800
 22.00|Arabesque|Hayal Kahvesi Bahçeşehir|200
 #23
+19.30|Rumeli Faslı|Türkiye Turing ve Otomobil Kurumu|
 13.00|AKM çocuk atölyeleri (4 atölye)|AKM Çocuk Sanat Merkezi||g
 13.00|Güler Duman: Kadınlar Matinesi|Arnavutköy KM|
 17.00|Semazen Töreni|Kasımpaşa Mevlevihanesi|
@@ -191,6 +192,8 @@
 22.00|90’lar 2000’ler Türkçe Pop|Hayal Kahvesi Bahçeşehir|200
 23.00|New Year’s Eve|Galium Kuruçeşme|450
 #24
+18.00|Yaylı Dinleti|Fuaye|
+14.00|İBB Oda Müziği Topluluğu: Bir Masaldan Sesler|Fuaye|
 19.00|Karadul, Virago, Girl, Get a Grip|Hayal Kahvesi Emaar|250
 20.00|CRR Türk Müziği Topluluğu|CRR|198
 20.00|Maiden Turkey|The Wall Kadıköy|

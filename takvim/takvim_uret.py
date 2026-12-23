@@ -61,14 +61,14 @@ ISTANBUL = f"""
 23|20.00|k|BaBa ZuLa|Forsa PSM||{KB}baba-zula-forsa-performans-sanatlari-merkezi-2026-12-23-biletinial
 23|20.30|s|Aksak Deliryum|Alan Kadıköy||{OG}aksak-deliryum
 23|20.30|s|Sanatçısı Belirsiz İvi Buradaydı|Arter||{OG}sanatcisi-belirsizivi-buradaydi
-24|21.30|k|Şebnem Ferah|Volkswagen Arena|₺1.550+|{KB}sebnem-ferah-volkswagen-arena-2026-12-24-biletix
+24|21.30|k|Şebnem Ferah|Volkswagen Arena|₺3.300+|{KB}sebnem-ferah-volkswagen-arena-2026-12-24-biletix
 24|20.00|s|Fındıkkıran: State Ballet of Georgia|Zorlu PSM|₺995+|https://biletsirasi.com/mekan/zorlu-psm-turkcell-sahnesi
 25|21.00|k|Mabel Matiz|Ülker Spor ve Etkinlik Salonu|₺1.750+|{KB}mabel-matiz-ulker-spor-ve-etkinlik-salonu-2026-12-25-biletix
 25|21.00|k|Kıraç|Jolly Joker Atakent|₺2.850+|{KB}kirac-jolly-joker-atakent-tema-2026-12-25-biletix
 25|20.30|s|Kapıyı Açma|Trump Sahne||{OG}kapiyi-acma-tiyatro-oyunu
 25|20.30|s|Bir Kadının Kavgaları ve Dönüşümleri|Moda Sahnesi||https://onedio.com/haber/aralik-2026-istanbul-tiyatro-rehberi-bu-ay-izleyebileceginiz-15-oyun-1399402
-26|21.00|k|Fazıl Say: Yıl Sonu Konseri|Volkswagen Arena|₺1.100+|{KB}fazil-say-geleneksel-yil-sonu-konseri-volkswagen-arena-2026-12-26-biletix
-26|21.00|k|Pinhani|IF Beşiktaş|₺2.000+|{KB}pinhani-konseri-if-performance-hall-besiktas-2026-12-26-bubilet-bubilet-id-276202
+26|21.00|k|Fazıl Say: Yıl Sonu Konseri|Volkswagen Arena|₺1.650+|{KB}fazil-say-geleneksel-yil-sonu-konseri-volkswagen-arena-2026-12-26-biletix
+26|21.00|k|Pinhani|IF Beşiktaş|₺1.500+|{KB}pinhani-konseri-if-performance-hall-besiktas-2026-12-26-bubilet-bubilet-id-276202
 26|20.30|s|12 Numaralı Adam|Kadıköy Eğitim Sahnesi||{OG}12-numarali-adam
 27|15.30|k|Türk Müziği: Yeni Yıl Konseri|Pera Müzesi||https://peramuzesi.org.tr/etkinlik/turk-muzigi-konserleri-yeni-yil-konseri/7756
 27|20.30|k|Can Kazaz|Bova Sahne|₺900+|{KB}can-kazaz-konseri-bova-sahne-2026-12-27-bubilet
@@ -256,7 +256,7 @@ for sehir, ad, yer, bas, bit, fiyat, url, y in SUREN:  # sayfa bunları açık o
                       bas=bas or "2026-12-01", bit=bit or "2027-12-31", **({"yildiz": 1} if y else {}), **({"kapali": 1} if "pazartesi kapalı" in ad else {})))
 out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
-meta = dict(guncelleme="2026-12-22", aylar=aylar)
+meta = dict(guncelleme="2026-12-23", aylar=aylar)
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")
