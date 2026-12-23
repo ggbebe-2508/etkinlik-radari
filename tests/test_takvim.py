@@ -31,6 +31,9 @@ def denetle(veri):
             hata.append(f"{ad}: bağlantı eksik")
         if any(y in e["url"].split("/")[2] for y in YASAK if e["url"].count("/") > 1):
             hata.append(f"{ad}: kullanılmayan siteye bağlantı")
+    for e in kayitlar:  # çocuk süzgeci: çocuk yapımı dışarıda, yetişkin sergisi içeride kalmasın
+        if ("(çocuk" in e["ad"] or "animasyon" in e["ad"] or "Rafadan" in e["ad"]) and not e.get("cocuk"):
+            hata.append(f"{e['ad']}: çocuk süzgecinde yok")
     for k, n in Counter((e["sehir"], e["tarih"], e.get("saat", ""), e["ad"], e["yer"]) for e in kayitlar).items():
         if n > 1:
             hata.append(f"yinelenen kayıt: {k}")

@@ -133,7 +133,7 @@ const guvenli=u=>/^https:\/\//.test(u)?u:'#';
 const uygun=e=>e.sehir===sehir&&acik.has(e.tur)&&(!yalnizYildiz||e.yildiz)&&(!yalnizCocuk||e.cocuk);
 // Geçen günler boş kalır. Önce o güne özel etkinlikler, sonra filmler ve sergiler gelir; her grupta Yıldızlar başta
 const her=e=>e.bas?2:e.her?1:0,acikMi=(e,t)=>e.bas<=t&&t<=e.bit&&!(e.kapali&&new Date(t+'T12:00').getDay()===1);
-const gunun=t=>t<bugun?[]:[...veri.filter(e=>e.tarih===t),...suren.filter(e=>acikMi(e,t))].filter(uygun).sort((a,b)=>her(a)-her(b)||(b.yildiz||0)-(a.yildiz||0)||(a.saat||'99').localeCompare(b.saat||'99'));
+const gunun=t=>t<bugun?[]:[...veri.filter(e=>e.tarih===t),...suren.filter(e=>acikMi(e,t))].filter(uygun).sort((a,b)=>(yalnizCocuk?(b.yildiz||0)-(a.yildiz||0):0)||her(a)-her(b)||(b.yildiz||0)-(a.yildiz||0)||(a.saat||'99').localeCompare(b.saat||'99'));
 const yildiz=()=>{const y=el('span','y','★');y.setAttribute('aria-label','Yıldızlar');return y};
 const uzun=t=>{const[y,m,g]=t.split('-').map(Number);return`${g} ${AY[m-1]}, ${GUN[new Date(y,m-1,g).getDay()]}`};
 const nokta=t=>{const n=el('span','n');n.dataset.t=t;return n};
@@ -199,7 +199,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#izgara',[...veri,...suren
 document.documentElement.dataset.sehir=sehir;koltuk(0);
 fetch('etkinlikler.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(L=>{const m=L[0];tumAy=m.aylar;veri=L.slice(1).filter(e=>e.tarih);suren=L.slice(1).filter(e=>!e.tarih);
  ay=bugun.slice(0,7);
- $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Konser bilgilerinin çoğu konserbilet.com’un günlük listelerinden, oyunlar ve filmler Biletinial’dan alındı; her kayıt kaynağına bağlanır. Bilgiler tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. Çocuk: çocuk oyunları, atölyeler, çocuk konserleri, animasyon filmleri, bale ve kar gösterileri, yılbaşı pazarları ve sergiler; yaş sınırını bağlantıdan kontrol et. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. Filmler gösterildiği, sergiler açık olduğu her güne yazılır. Müzelerin çoğu pazartesi kapalıdır; açık günleri bağlantıdan kontrol et.`;ciz()})
+ $('not').textContent=`Son güncelleme: ${uzun(m.guncelleme).split(',')[0]} ${m.guncelleme.slice(0,4)}. Konser bilgilerinin çoğu konserbilet.com’un günlük listelerinden, oyunlar ve filmler Biletinial’dan alındı; her kayıt kaynağına bağlanır. Bilgiler tek tek doğrulanmadı ve eksik olabilir. Bilet almadan önce günü, saati ve fiyatı bağlantıdan kontrol et. + başlangıç fiyatı, * koşullu fiyat. Çocuk: çocuk oyunları, atölyeler, çocuk konserleri, animasyon filmleri, bale ve kar gösterileri, aileye uygun yılbaşı festivalleri; yaş sınırını bağlantıdan kontrol et. ★ Yıldızlar: en büyük salonlardaki konserler, en çok izleyici yorumu alan oyunlar, haftanın büyük filmleri ve öne çıkan müze sergileri. Filmler gösterildiği, sergiler açık olduğu her güne yazılır. Müzelerin çoğu pazartesi kapalıdır; açık günleri bağlantıdan kontrol et.`;ciz()})
  .catch(()=>{$('bos').hidden=false;$('bos').textContent='Etkinlikler yüklenemedi. Sayfayı yenile.'});
 }
 </script></body></html>

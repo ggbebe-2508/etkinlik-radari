@@ -85,6 +85,7 @@ ISTANBUL = f"""
 IM = "https://www.istanbulmodern.org/sergi/"
 SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıcı), fiyat, bağlantı, yıldız mı)
     ("ankara", "Kuzey Masalı Kış Festivali", "Congresium", "", "2026-12-27", "₺650+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
+    ("ankara", "Ankara Kış Festivali (buz pisti)", "Bilkent Center", "2026-12-18", "2026-12-27", "₺750+", "https://fitifititunali.com/ankara-yilbasi-etkinlikleri/", 0),
     ("ankara", "Wonderluma Yılbaşı Köyü", "Cepa AVM", "", "2027-01-03", "₺400+", "https://konserbilet.com/takvim/aralik-2026/ankara", 1),
     ("ankara", "Inside Out", "CerModern", "", "2026-12-20", "", "https://www.cermodern.org/sinasi-bozatli-inside-out", 0),
     ("ankara", "CerModern Yılbaşı Pazarı", "CerModern", "2026-12-24", "2026-12-29", "", CM + "cermodern-yilbasi-pazari", 0),
@@ -120,7 +121,7 @@ SUREN = [  # süren sergiler: (şehir, ad, yer, ilk gün, son gün (boş: kalıc
 ]
 FILM = [  # yeni gelecek filmler, iki şehir: (tarih, ad, yıldız mı). Kaynak: paribucineverse.com/gelecek-filmler, boxofficeturkiye.com
     ("2026-12-25", "Rafadan Tayfa: Gordion", 1), ("2026-12-25", "Tebbet: Çarpılma", 0), ("2026-12-25", "Görünmezler: Cin Çarpması", 0), ("2027-01-01", "Kazım: Yarım Kalan", 1), ("2027-01-01", "Werwulf", 0), ("2027-01-01", "Cerrahpaşalılar", 0),
-    ("2027-01-08", "Pervaneler", 1), ("2027-01-08", "Behemoth!", 0), ("2027-01-15", "Arıcı: Ölüm Kovanı 2", 1), ("2027-01-15", "Kral Şakir: 1001 Gece", 1),
+    ("2027-01-08", "Pervaneler", 1), ("2027-01-08", "Behemoth!", 0), ("2027-01-15", "Arıcı: Ölüm Kovanı 2", 1), ("2027-01-15", "Kral Şakir: 1001 Gece", 1), ("2027-01-15", "Angry Birds Filmi 3", 1),
     ("2027-01-22", "Jumanji: Büyük Kaçış", 1), ("2027-02-05", "Buz Devri: Kaynama Noktası", 1), ("2027-02-12", "Operadaki Hayalet", 0), ("2027-02-26", "Dabbe 7: El-Nazar", 0),
 ]
 SALON = {k: v.split("=") for k, v in (x.split(":", 1) for x in """jja:Jolly Joker=jolly-joker-ankara;con:Congresium=congresium-ankara;csa:CSO Ada=cso-ada-ankara-ana-salon
@@ -159,8 +160,11 @@ def satirlar(dosya):
         return [ln.rstrip("\n").split("|") for ln in f if ln.strip() and not ln.startswith("#")]
 
 
-# Çocuk kuralı: adında çocuk ibaresi ya da animasyon olanlar ile adıyla çocuklara yönelik yapımlar
-COCUK = re.compile(r"\(çocuk|çocuk atölye|Çocuk Operası|Çocuk Şarkıları|Çocuk ve Caz|Caz Çocuk|Çocuk Orkestrası|\(animasyon\)|Fındıkkıran|Kuğu Gölü|Slava’s Snow|Yılbaşı Köyü|Yılbaşı Pazarı|Christmas Market|Winter Fair|Winter Wonder|Winter Town$|Winter Village|Yılbaşı Festivali|Kış Festivali|Wonder Village|Yılbaşı ağacı boyama|çocuk atölyesi|^(Kral Şakir|Rafadan Tayfa|KidConcerts|BabyConcerts|Bremen Mızıkacıları|Küçük Kurbağa|Dalí’den ilham)")
+# Çocuk kuralı: 1) adında "çocuk" ya da "animasyon" geçenler, 2) çocuklara yönelik bilinen yapımlar (konserde yalnız bunlar),
+# 3) ailece gidilen bale, kar gösterisi ve yılbaşı festivalleri. Yetişkin sergileri, bar partileri ve yetişkin konserleri girmez.
+COCUK = re.compile(r"(\(|^)çocuk|çocuk atölye|\bÇocuk (Oda )?(Opera|Şarkı|Koro|Orkestra|Konser)|Çocuk (ve|için)|Çocuklar için|animasyon|KidConcerts|BabyConcerts|Bremen Mızıkacıları|Küçük Kurbağa"
+                   r"|^Dalí’den ilham|ağacı boyama|Rafadan|Kral Şakir|Angry Birds|Buz Devri|HKÇKM")
+AILE = re.compile(r"Fındıkkıran|Nutcracker|Kuğu Gölü|Slava’s Snow|Yılbaşı Köyü|Zorlu Yılbaşı Festivali|Kış Festivali|Galataport|Winter (Town|Village|Wonder|Playland)|Fişekhane Winter Fair")
 out, suren = [], []
 
 
@@ -260,10 +264,8 @@ out.sort(key=lambda x: (x["tarih"], x["sehir"], x["saat"] or "99"))
 aylar = [f"2026-12"] + [f"2027-{a:02d}" for a in range(1, 12)]
 meta = dict(guncelleme="2026-12-23", aylar=aylar)
 for e in out + suren:
-    if COCUK.search(e["ad"]) or (e["tur"] == "g" and "bas" in e):  # süren sergi ve pazarlar ailece gezilebilir
-        # konserde yalnız çocuklara yönelik olanlar; yetişkin konseri, mekân adı yüzünden girmesin
-        if e["tur"] != "k" or re.search(r"çocuk|Çocuk|KidConcerts|BabyConcerts", e["ad"]):
-            e["cocuk"] = 1
+    if COCUK.search(e["ad"]) or (e["tur"] != "k" and AILE.search(e["ad"])):
+        e["cocuk"] = 1
 sat = lambda L: ",\n".join(json.dumps(x, ensure_ascii=False) for x in L)
 with open(os.path.join(BURADA, "etkinlikler.json"), "w", encoding="utf-8") as f:
     f.write("[\n" + sat([meta] + out + suren) + "\n]\n")

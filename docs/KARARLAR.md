@@ -11,7 +11,7 @@ Kullanıcının onayladıkları. İki şehir için de geçerlidir.
 ## Takvim
 5. Tasarım sabittir.
 6. Şehir seçilir. Günün üstüne gelince o günün etkinlikleri açılır. Telefonda dokununca pencere açılır, sayfa kaymaz; boşluğa dokununca kapanır.
-7. Türler: Konser, Tiyatro ve sahne, Sinema, Sergi ve sanat, Yıldızlar, Çocuk. Çocuk süzgeci adında çocuklara yönelik olduğu belli etkinlikleri ve animasyonları gösterir.
+7. Türler: Konser, Tiyatro ve sahne, Sinema, Sergi ve sanat, Yıldızlar, Çocuk. Çocuk süzgeci çocuk yapımlarını, animasyonları ve aileye uygun bale, kar gösterisi ve yılbaşı festivallerini gösterir; yetişkin sergi ve konserleri girmez. Çocuk seçiliyken Yıldızlar en üsttedir.
 8. Yıldızlar, her türün en çok ilgi görenleridir:
    - konser: şehrin en büyük salonları ve açık hava sahneleri;
    - oyun: Biletinial'da 900+ yorum ya da büyük uluslararası yapım;

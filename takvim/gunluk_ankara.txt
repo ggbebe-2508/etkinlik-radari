@@ -84,6 +84,8 @@
 21.45|Emre Nalbantoğlu|IF Performance Hall|599
 18.00|Şan Dersi Konseri: Gelenek|ODTÜ KKM|0
 #24
+20.00|Fındıkkıran (Ankara DOB, 7+)|Atatürk Sanat Merkezi|205|s|https://fitifititunali.com/ankara-yilbasi-etkinlikleri/
+|Hayal Dükkanı (çocuk, DT)|Küçük Tiyatro||s|https://biletinial.com/tr-tr/etkinlik-takvimi/708
 20.00|CSO Yeni Yıl Özel Konseri|CSO Ada|
 20.00|Dona Nobis Pacem: Devlet Çoksesli Korosu|CSO Ada Tarihi Salon|
 20.30|Gökhan Türkmen|Nazım Hikmet KM|3000
@@ -119,6 +121,9 @@
 18.00|ODTÜ Caz Orkestrası|ODTÜ KKM|0
 23.00|Terrace Christmas Market|Pixel|400|g
 #26
+14.00|Bilim Karnavalı (çocuk, 3+)|AKM Çukurambar|380|s|https://bulbi.co/tr/event/bilim-karnavali-6a9ab3c461f301ff20e2b88f
+15.00|Pamuk Prenses ve Sihirli Ayna (çocuk, 5+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/pamuk-prenses-ve-sihirli-ayna-6b16ac6dc7cf7f381fa2e354
+13.00|Küçük Prens (çocuk, 4+)|Çayyolu Sahne|450|s|https://bulbi.co/tr/event/kucuk-prens-6b16adddc7cf7f381fa33104
 13.00|Çocuklar için Müzik ve Opera (çocuk)|CSO Ada Mavi Salon||k|https://csoadaankara.gov.tr/tr/Event
 |Yaşam Döngüsü (çocuk, DT)|Küçük Tiyatro||s|https://biletinial.com/tr-tr/etkinlik-takvimi/708
 09.00|Vişnelik Christmas Market|ODTÜ MD Vişnelik||g
@@ -149,6 +154,9 @@
 20.00|Bahadır Özüşen: 30. Sanat Yılı|CSO Ada Tarihi Salon|0
 21.00|Sibel Köse Quintet|SAMM’s Bistro|900
 #27
+16.30|Afacanlar Sirki (çocuk, 2+)|AKM Sahne Kızılay|650|s|https://bulbi.co/tr/event/afacanlar-sirki-cocuk-tiyatrosu-akm-kizilay-6a9aabf461f301ff20e13f02
+13.00|Bam Bam Tam Çocuk Konseri (çocuk, 2+)|AKM Sahne Kızılay|290|k|https://bulbi.co/tr/event/bam-bam-tam-cocuk-konseri-6a9aad0c61f301ff20e155fe
+12.00|Bubble Show (çocuk, 2+)|AKM Çukurambar|650|s|https://bulbi.co/tr/event/bubble-show-6a9aa4ec61f301ff20e0a85c
 12.00|Capo Christmas Market|Capo Garden|550|g
 13.30|KidConcerts: Yeni Yılın Sihri|CSO Ada Mavi Salon|
 15.30|BabyConcerts: Yeni Yılın Sihri|CSO Ada Fuaye|
@@ -194,6 +202,7 @@
 #1
 19.30|2000’ler Türkçe Pop Partisi|Tepe Prime|
 #2
+13.00|Pamuk Prenses ve Sihirli Ayna (çocuk, 5+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/pamuk-prenses-ve-sihirli-ayna-6b16ac6dc7cf7f381fa2e354
 14.00|Adel Çocuk Oda Operası Korosu: Yeni Yıl|Ve Sahne Panora|
 19.00|Ferdi Tayfur Anma: Babalar Resitali|CSO Ada Mavi Salon|
 20.00|Türkçe Pop Partisi|Tepe Prime|
@@ -201,6 +210,7 @@
 21.00|Kerimcan Durmaz|Jolly Joker|
 22.00|Can Ozan|Holly Stone|900
 #3
+13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/rapunzel-6b16ade3c7cf7f381fa33176
 13.00|Musa Göçmen Çoksesli Gösteri|CSO Ada Mavi Salon|
 20.00|Barış Manço Tribute Show|CSO Ada Tarihi Salon|
 #4
@@ -226,6 +236,7 @@
 20.00|TED Senfoni: Yeni Yıl, Sonat Bağcan|TED Ata Sahne|300
 21.00|90’lar Türkçe Pop Partisi|IF Performance Hall|380
 #10
+13.00|Limon Amca Müzikali (çocuk, 3+)|AKM Sahne Kızılay|380|s|https://bulbi.co/tr/event/bam-bam-tam-limon-amca-muzikali-6b1bfb1e633538a5fe1f014b
 13.00|Sevgi Berberi (çocuk)|CSO Ada Mavi Salon||s
 18.00|PERMA|Nazım Hikmet KM|
 20.00|Abdullah Kaymak|CSO Ada Mavi Salon|
@@ -256,6 +267,7 @@
 21.30|Azize Show|Route|1250|s
 21.30|Boyalı Kuş: Erkin Koray Gecesi|Kült Sahne|
 #17
+13.00|Rapunzel (çocuk, 3+)|Çayyolu Sahne|350|s|https://bulbi.co/tr/event/rapunzel-6b16ade3c7cf7f381fa33176
 13.00|Kelimelerini Kaybeden Sanatçı (çocuk)|CSO Ada Mavi Salon||s
 20.00|Film Gibi Şarkılar 2|CSO Ada|
 20.00|Yeşilçam Türküleri|CSO Ada Mavi Salon|
@@ -292,6 +304,7 @@
 21.00|90’lar Türkçe Pop Partisi|IF Performance Hall|380
 21.30|Utku Akkaya|İnsula|300
 #24
+|Arı Maya Müzikali (çocuk)|CSO Ada Mavi Salon||s|https://biletinial.com/tr-tr/etkinlik-takvimi/714
 15.00|Ofest Ankara 2027|Milyon|670
 18.00|Muharrem Temiz ve Kutsal Evcimen|Nazım Hikmet KM|
 20.00|Rock Night Live Zone|IF Tepe Prime|350
